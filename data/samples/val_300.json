@@ -1,0 +1,4246 @@
+[
+ {
+  "qid": "NDQ_000202",
+  "lesson_id": "L_0007",
+  "lesson_name": "erosion and deposition by gravity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The rate of erosion by gravity",
+  "choices": {
+   "a": "is sudden and dramatic",
+   "b": "is very slow over long periods of time",
+   "c": "neither of these",
+   "d": "both of these"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_000204",
+  "lesson_id": "L_0007",
+  "lesson_name": "erosion and deposition by gravity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "When a rock falls from a cliff face, the agent of erosion is usually",
+  "choices": {
+   "a": "wind",
+   "b": "water",
+   "c": "gravity",
+   "d": "glaciers"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_000205",
+  "lesson_id": "L_0007",
+  "lesson_name": "erosion and deposition by gravity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Downhill creep",
+  "choices": {
+   "a": "results in curved tree trunks",
+   "b": "falls as a whole unit",
+   "c": "leaves large scars in the hillside",
+   "d": "cannot be noticed because it is so slow"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000225",
+  "lesson_id": "L_0007",
+  "lesson_name": "erosion and deposition by gravity",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Soil is lifted up when the ground freezes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000227",
+  "lesson_id": "L_0007",
+  "lesson_name": "erosion and deposition by gravity",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Landslides can cause earthquakes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000229",
+  "lesson_id": "L_0007",
+  "lesson_name": "erosion and deposition by gravity",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Landslides rarely cause much damage.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000832",
+  "lesson_id": "L_0021",
+  "lesson_name": "the atmosphere",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which property of air varies from sea level to the top of a high mountain?",
+  "choices": {
+   "a": "state",
+   "b": "pressure",
+   "c": "composition",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000844",
+  "lesson_id": "L_0021",
+  "lesson_name": "the atmosphere",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The atmosphere protects Earth from harmful solar rays.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000851",
+  "lesson_id": "L_0021",
+  "lesson_name": "the atmosphere",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Ozone is a type of oxygen.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000855",
+  "lesson_id": "L_0021",
+  "lesson_name": "the atmosphere",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Earths atmosphere consists mainly of oxygen.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000859",
+  "lesson_id": "L_0021",
+  "lesson_name": "the atmosphere",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Solid particles in the atmosphere may include dust and soil.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001011",
+  "lesson_id": "L_0025",
+  "lesson_name": "weather and water in the atmosphere",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Cumulus clouds may grow very tall because of high air pressure.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001429",
+  "lesson_id": "L_0035",
+  "lesson_name": "loss of soil",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Some of the soil from the Dust Bowl ended up in the Atlantic Ocean.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001432",
+  "lesson_id": "L_0035",
+  "lesson_name": "loss of soil",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Soil that is lost can never be replaced.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001902",
+  "lesson_id": "L_0046",
+  "lesson_name": "century tsunami",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the tsunami went around the indian ocean over the course of about one hour.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001907",
+  "lesson_id": "L_0046",
+  "lesson_name": "century tsunami",
+  "split": "val",
+  "kind": "tf",
+  "stem": "nearly all of japan experienced the tsunami to some degree.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002645",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "mc",
+  "stem": "What explains the phenomenon that Hubble discovered?",
+  "choices": {
+   "a": "the universe is becoming warmer",
+   "b": "the universe is becoming cooler",
+   "c": "the universe is expanding",
+   "d": "the universe is collapsing"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_002651",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "mc",
+  "stem": "What does it mean if light is red shifted?",
+  "choices": {
+   "a": "The object is moving away from the observer",
+   "b": "The object is moving towards the observer",
+   "c": "The object is slowing down",
+   "d": "The object is moving perpendicular to the observer"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002663",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The first matter to form in the universe consisted of protons, neutrons, and electrons.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002666",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Scientists think that stars and galaxies make up only a small part of the matter in the universe.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002667",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Scientists have proven conclusively that dark matter and dark energy exist.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_002669",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The nature of dark matter is unknown.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002677",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "mc",
+  "stem": "From our point of view in the Milky Way Galaxy, all other galaxies in the universe appear to be",
+  "choices": {
+   "a": "crowding closer together.",
+   "b": "moving away from us.",
+   "c": "getting dimmer.",
+   "d": "growing larger."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_002679",
+  "lesson_id": "L_0063",
+  "lesson_name": "the universe",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Most scientists who study dark matter think that it is",
+  "choices": {
+   "a": "a mix of ordinary matter and matter we havent yet discovered.",
+   "b": "matter that makes up black holes.",
+   "c": "just a tiny fraction of all the matter that exists in the universe.",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002704",
+  "lesson_id": "L_0064",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Protons and electrons are found in the nucleus of an atom.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_002707",
+  "lesson_id": "L_0064",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Halides (salts) make up the largest group of minerals on Earth.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_002712",
+  "lesson_id": "L_0064",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The largest mineral group is called the native elements.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_002721",
+  "lesson_id": "L_0064",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Examples of minerals include",
+  "choices": {
+   "a": "silver.",
+   "b": "table salt.",
+   "c": "quartz.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_002722",
+  "lesson_id": "L_0064",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "All minerals",
+  "choices": {
+   "a": "have a definite chemical makeup.",
+   "b": "are pure elements.",
+   "c": "form crystals.",
+   "d": "contain carbon."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002724",
+  "lesson_id": "L_0064",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The color of a minerals powder is its",
+  "choices": {
+   "a": "streak.",
+   "b": "luster.",
+   "c": "color.",
+   "d": "cleavage."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002729",
+  "lesson_id": "L_0065",
+  "lesson_name": "identification of minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "If the volume of a mineral is 6 and the mass is 3, what is its density?",
+  "choices": {
+   "a": "6",
+   "b": "3",
+   "c": "2",
+   "d": ".5"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_002733",
+  "lesson_id": "L_0065",
+  "lesson_name": "identification of minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which of the following is NOT a property used to identify a mineral?",
+  "choices": {
+   "a": "radioactivity",
+   "b": "cleavage",
+   "c": "reactivity",
+   "d": "number of electrons"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_002747",
+  "lesson_id": "L_0065",
+  "lesson_name": "identification of minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "To do a streak test, you scrape a mineral across a",
+  "choices": {
+   "a": "diamond crystal.",
+   "b": "piece of talc.",
+   "c": "porcelain plate.",
+   "d": "cleavage plane."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_002760",
+  "lesson_id": "L_0065",
+  "lesson_name": "identification of minerals",
+  "split": "val",
+  "kind": "tf",
+  "stem": "A mineral with a vitreous luster appears glassy.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002821",
+  "lesson_id": "L_0067",
+  "lesson_name": "mining and using minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Quartz can be found in",
+  "choices": {
+   "a": "electrical wiring",
+   "b": "soda cans",
+   "c": "sheet rock",
+   "d": "windows"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_002829",
+  "lesson_id": "L_0067",
+  "lesson_name": "mining and using minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "What is NOT true of placer minerals?",
+  "choices": {
+   "a": "placer minerals collect in stream gravels",
+   "b": "placer minerals were found in California in 1848",
+   "c": "placer minerals are deposited along rivers",
+   "d": "placer minerals are so small they often are not valuable"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_002844",
+  "lesson_id": "L_0067",
+  "lesson_name": "mining and using minerals",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Most minerals are a combination of metals and other elements.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_002856",
+  "lesson_id": "L_0067",
+  "lesson_name": "mining and using minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which mineral would be obtained from a quarry?",
+  "choices": {
+   "a": "gold",
+   "b": "silver",
+   "c": "gypsum",
+   "d": "diamond"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003182",
+  "lesson_id": "L_0075",
+  "lesson_name": "inside earth",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Heat in the mantle moves by",
+  "choices": {
+   "a": "radiation",
+   "b": "conduction",
+   "c": "convection",
+   "d": "heat flow"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003195",
+  "lesson_id": "L_0075",
+  "lesson_name": "inside earth",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The lithosphere is solid but it can flow.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003206",
+  "lesson_id": "L_0075",
+  "lesson_name": "inside earth",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Lava flows formed the oceanic crust.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003212",
+  "lesson_id": "L_0075",
+  "lesson_name": "inside earth",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Compared with the other layers of Earth, the crust is very",
+  "choices": {
+   "a": "thick.",
+   "b": "warm.",
+   "c": "brittle.",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003276",
+  "lesson_id": "L_0077",
+  "lesson_name": "seafloor spreading",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Echo sounders were first developed to",
+  "choices": {
+   "a": "map the ocean floor.",
+   "b": "locate enemy submarines.",
+   "c": "determine the depth of the ocean.",
+   "d": "find evidence for seafloor spreading."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003279",
+  "lesson_id": "L_0077",
+  "lesson_name": "seafloor spreading",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Two different plates of lithosphere lie on each side of the mid-ocean ridge.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003292",
+  "lesson_id": "L_0077",
+  "lesson_name": "seafloor spreading",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Magnetometers were first used on ships to search for submarines.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003296",
+  "lesson_id": "L_0077",
+  "lesson_name": "seafloor spreading",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The seafloor is older than the continents.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003333",
+  "lesson_id": "L_0078",
+  "lesson_name": "theory of plate tectonics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The youngest volcano in Hawaii is below sea level.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003341",
+  "lesson_id": "L_0078",
+  "lesson_name": "theory of plate tectonics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Geologic features called faults occur at divergent plate boundaries.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003397",
+  "lesson_id": "L_0080",
+  "lesson_name": "nature of earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The energy released by an earthquake travels in seismic waves.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003399",
+  "lesson_id": "L_0080",
+  "lesson_name": "nature of earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Earthquakes deep underground cause the most damage.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003406",
+  "lesson_id": "L_0080",
+  "lesson_name": "nature of earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Tsunamis are more common in the Atlantic Ocean than the Pacific Ocean.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003426",
+  "lesson_id": "L_0080",
+  "lesson_name": "nature of earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Surface waves that produce a rolling motion are",
+  "choices": {
+   "a": "P waves.",
+   "b": "S waves.",
+   "c": "love waves.",
+   "d": "Rayleigh waves."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003450",
+  "lesson_id": "L_0081",
+  "lesson_name": "measuring and predicting earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The intensity of an earthquake is directly related to its distance from the epicenter.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003457",
+  "lesson_id": "L_0081",
+  "lesson_name": "measuring and predicting earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The strength of an earthquake can be measured in several different ways.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003469",
+  "lesson_id": "L_0081",
+  "lesson_name": "measuring and predicting earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "When an earthquakes focus is close to the surface, the largest waves recorded on a seismogram are",
+  "choices": {
+   "a": "primary waves.",
+   "b": "surface waves.",
+   "c": "body waves.",
+   "d": "S waves."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003472",
+  "lesson_id": "L_0081",
+  "lesson_name": "measuring and predicting earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The moment magnitude of an earthquake is calculated from the",
+  "choices": {
+   "a": "length of the fault.",
+   "b": "distance the ground moves.",
+   "c": "amplitude of the seismic waves.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003473",
+  "lesson_id": "L_0081",
+  "lesson_name": "measuring and predicting earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Assume that an earthquake has a magnitude of 4 on the Richter scale. An earthquake that is 100 times stronger has a magnitude of",
+  "choices": {
+   "a": "5.",
+   "b": "6.",
+   "c": "40.",
+   "d": "400."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003476",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Earthquake-safe construction methods include",
+  "choices": {
+   "a": "making buildings out of stone.",
+   "b": "anchoring buildings to bedrock.",
+   "c": "making buildings without foundations.",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003479",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "If you want to be safe in an earthquake, build your house on",
+  "choices": {
+   "a": "soft sediments that absorb shock",
+   "b": "sediments that will undergo liquefaction",
+   "c": "solid bedrock",
+   "d": "any type of ground is fine, just build a solid house"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003483",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which of the following is something that you should NOT do during an earthquake.",
+  "choices": {
+   "a": "Take an elevator to the ground floor so that you can run outside.",
+   "b": "Stay away from things that can break or fall on you.",
+   "c": "Dive underneath a sturdy piece of furniture.",
+   "d": "Run to an open area if you are outside."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003493",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "In case of an earthquake, a one day supply of food and water is enough for a family.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003498",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The largest recorded earthquake was 12.3 on the Richter Scale",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003500",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The projected Mercalli Intensity scale for a future earthquake is used by city planners in earthquake",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003503",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "A stronger earthquake always causes more damage than a weaker earthquake.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003504",
+  "lesson_id": "L_0082",
+  "lesson_name": "staying safe in earthquakes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "An earthquake always causes more deaths in cities closer to the epicenter.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003521",
+  "lesson_id": "L_0083",
+  "lesson_name": "volcanic activity",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Many volcanoes occur along the mid-Atlantic Ridge.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003544",
+  "lesson_id": "L_0083",
+  "lesson_name": "volcanic activity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Volcanoes form at",
+  "choices": {
+   "a": "hot spots.",
+   "b": "divergent plate boundaries.",
+   "c": "convergent plate boundaries.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003553",
+  "lesson_id": "L_0084",
+  "lesson_name": "volcanic eruptions",
+  "split": "val",
+  "kind": "mc",
+  "stem": "A volcano that has had no activity for quite a long time is said to be",
+  "choices": {
+   "a": "active",
+   "b": "sleeping",
+   "c": "dormant",
+   "d": "extinct"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003558",
+  "lesson_id": "L_0084",
+  "lesson_name": "volcanic eruptions",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The chemistry of magma determines",
+  "choices": {
+   "a": "how it erupts.",
+   "b": "how thick it is.",
+   "c": "what type of igneous rock it forms.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003597",
+  "lesson_id": "L_0085",
+  "lesson_name": "types of volcanoes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Lava that is fluid and flows easily creates",
+  "choices": {
+   "a": "cinder cones",
+   "b": "pyroclastic flows",
+   "c": "composite cones",
+   "d": "shield volcanoes"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003613",
+  "lesson_id": "L_0085",
+  "lesson_name": "types of volcanoes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Composite volcanoes are common at",
+  "choices": {
+   "a": "divergent plate boundaries.",
+   "b": "subduction zones.",
+   "c": "mid-ocean ridges.",
+   "d": "hot spots."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003617",
+  "lesson_id": "L_0085",
+  "lesson_name": "types of volcanoes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "A shield volcano",
+  "choices": {
+   "a": "consists of layers of lav",
+   "b": "is relatively small.",
+   "c": "has very thick lava.",
+   "d": "two of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003626",
+  "lesson_id": "L_0085",
+  "lesson_name": "types of volcanoes",
+  "split": "val",
+  "kind": "tf",
+  "stem": "All volcanoes release ashes, gases, and pyroclasts.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003717",
+  "lesson_id": "L_0088",
+  "lesson_name": "soils",
+  "split": "val",
+  "kind": "mc",
+  "stem": "How does humus affect soil?",
+  "choices": {
+   "a": "It prevents soil from holding water.",
+   "b": "It binds together mineral particles in soil.",
+   "c": "It reduces the nitrogen content of soil.",
+   "d": "It makes soil less fertile for plant growth."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003740",
+  "lesson_id": "L_0088",
+  "lesson_name": "soils",
+  "split": "val",
+  "kind": "tf",
+  "stem": "All soils contain organic material.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003741",
+  "lesson_id": "L_0088",
+  "lesson_name": "soils",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The B horizon contains more organic material than the C horizon.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003844",
+  "lesson_id": "L_0097",
+  "lesson_name": "avoiding soil loss",
+  "split": "val",
+  "kind": "mc",
+  "stem": "soil is",
+  "choices": {
+   "a": "a renewable resource that takes a short amount of time to develop.",
+   "b": "a renewable resource, but it takes a really long amount of time to develop.",
+   "c": "a nonrenewable resource.",
+   "d": "not a resource."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003924",
+  "lesson_id": "L_0105",
+  "lesson_name": "cenozoic plate tectonics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "when the east pacific rise subducted beneath north america,",
+  "choices": {
+   "a": "the farallon plate split into two smaller plates.",
+   "b": "the pacific and north american plates met in a transform boundary.",
+   "c": "the san andreas fault formed.",
+   "d": "all of these."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003953",
+  "lesson_id": "L_0108",
+  "lesson_name": "chemical weathering",
+  "split": "val",
+  "kind": "mc",
+  "stem": "why do silicate minerals turn to clay at the surface?",
+  "choices": {
+   "a": "unlike silicates, clay is stable at surface temperatures and pressures.",
+   "b": "silicate minerals are unstable in the acid rain found at the surface.",
+   "c": "clay is what all minerals at the surface eventually turn to, silicates are just quicker.",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003954",
+  "lesson_id": "L_0108",
+  "lesson_name": "chemical weathering",
+  "split": "val",
+  "kind": "mc",
+  "stem": "hydrolysis is",
+  "choices": {
+   "a": "acid rain",
+   "b": "the process of removing dissolved minerals as they are carried to lower layers in soil",
+   "c": "hydrogen or hydroxide ions replace the cations in a mineral to change the mineral",
+   "d": "oxygen reacts with another element to create a metal oxide"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003960",
+  "lesson_id": "L_0108",
+  "lesson_name": "chemical weathering",
+  "split": "val",
+  "kind": "mc",
+  "stem": "how can plants cause chemical weathering?",
+  "choices": {
+   "a": "plant roots break apart the rock as they reach downward into it.",
+   "b": "plants take in ions from minerals as nutrients and so alter the rock.",
+   "c": "plants release carbonic acid that chemically alters the rock.",
+   "d": "a & b are correct."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003993",
+  "lesson_id": "L_0112",
+  "lesson_name": "clouds",
+  "split": "val",
+  "kind": "mc",
+  "stem": "clouds are classified by",
+  "choices": {
+   "a": "altitude",
+   "b": "height",
+   "c": "color",
+   "d": "water content"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003994",
+  "lesson_id": "L_0112",
+  "lesson_name": "clouds",
+  "split": "val",
+  "kind": "mc",
+  "stem": "fog forms when",
+  "choices": {
+   "a": "warm air meets cold ground or water.",
+   "b": "cold air meets warm ground or water.",
+   "c": "warm moist air cools below its dew point.",
+   "d": "all of these."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003995",
+  "lesson_id": "L_0112",
+  "lesson_name": "clouds",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what do you expect cumulonimbus clouds to be like?",
+  "choices": {
+   "a": "a high cloud made of ice crystals.",
+   "b": "a thick and broad cloud that is gray and precipitating.",
+   "c": "a cloud that is growing vertically and that is precipitating; a thundercloud.",
+   "d": "a low cloud that is thick and dark and that is bringing heavy rain or snow."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004040",
+  "lesson_id": "L_0117",
+  "lesson_name": "composition of the atmosphere",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what makes up 99% of the atmosphere?",
+  "choices": {
+   "a": "nitrogen",
+   "b": "oxygen",
+   "c": "carbon dioxide",
+   "d": "a & b"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004090",
+  "lesson_id": "L_0122",
+  "lesson_name": "dark matter",
+  "split": "val",
+  "kind": "mc",
+  "stem": "when light from a very distant bright source is bent there is",
+  "choices": {
+   "a": "a super-massive object.",
+   "b": "dark matter.",
+   "c": "gravitational lensing.",
+   "d": "all of the above."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004096",
+  "lesson_id": "L_0122",
+  "lesson_name": "dark matter",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the rate that the universe is expanding is increasing.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004160",
+  "lesson_id": "L_0129",
+  "lesson_name": "divergent plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "_______________ happens at a divergent plate boundary to break up a continent.",
+  "choices": {
+   "a": "continental rifting",
+   "b": "sea-floor spreading",
+   "c": "subduction",
+   "d": "a transform fault"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004161",
+  "lesson_id": "L_0129",
+  "lesson_name": "divergent plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "when a continent first starts to break apart,",
+  "choices": {
+   "a": "magma rises beneath the continent.",
+   "b": "the continent becomes thinner.",
+   "c": "the continent undergoes faulting and splits.",
+   "d": "all of the above."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004162",
+  "lesson_id": "L_0129",
+  "lesson_name": "divergent plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "after the continent has split a bit,",
+  "choices": {
+   "a": "the crust drops down to form an ocean basin.",
+   "b": "a basin is created that is filled with water.",
+   "c": "the process ends since the pressure has been released.",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004164",
+  "lesson_id": "L_0129",
+  "lesson_name": "divergent plate boundaries",
+  "split": "val",
+  "kind": "tf",
+  "stem": "as time goes on, the gulf of california will shrink.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004165",
+  "lesson_id": "L_0129",
+  "lesson_name": "divergent plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the final stage of continental rifting is a(n) __________.",
+  "choices": {
+   "a": "ocean, like the atlantic",
+   "b": "ocean, like the pacific",
+   "c": "gulf, like the indian",
+   "d": "gulf, like the sea of cortez"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004213",
+  "lesson_id": "L_0134",
+  "lesson_name": "earthquake characteristics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the theory that stress builds up in rocks until they can no longer bend so they break, causing an earthquake is",
+  "choices": {
+   "a": "continental drift theory",
+   "b": "plate tectonics theory",
+   "c": "elastic rebound theory",
+   "d": "earthquake action theory"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004214",
+  "lesson_id": "L_0134",
+  "lesson_name": "earthquake characteristics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "shearing is the stress that causes an earthquake.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004215",
+  "lesson_id": "L_0134",
+  "lesson_name": "earthquake characteristics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "scientists call the energy from earthquakes",
+  "choices": {
+   "a": "electromagnetic waves",
+   "b": "earthquake waves",
+   "c": "radiant waves",
+   "d": "seismic waves"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004223",
+  "lesson_id": "L_0135",
+  "lesson_name": "earthquake damage",
+  "split": "val",
+  "kind": "tf",
+  "stem": "solid rock vibrates more than soft sediments in an earthquake.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004231",
+  "lesson_id": "L_0136",
+  "lesson_name": "earthquake safe structures",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what type of ground is best for the large structures to be on?",
+  "choices": {
+   "a": "mud",
+   "b": "sand",
+   "c": "bedrock",
+   "d": "loose gravel"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004245",
+  "lesson_id": "L_0137",
+  "lesson_name": "earthquake zones",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these locations did not have an earthquake of a magnitude of 9 or greater since 1960?",
+  "choices": {
+   "a": "kamchatka, alaska",
+   "b": "san francisco, california",
+   "c": "tohoku, japan",
+   "d": "valdivia, chile"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004253",
+  "lesson_id": "L_0138",
+  "lesson_name": "earthquakes at convergent plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the cascades are created",
+  "choices": {
+   "a": "when an oceanic and continental plate converge",
+   "b": "when two continental plates converge",
+   "c": "when two oceanic plates converge",
+   "d": "when two oceanic plates diverge"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004260",
+  "lesson_id": "L_0139",
+  "lesson_name": "earthquakes at transform plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "this is the type of stress at a transform boundary, which causes an earthquake.",
+  "choices": {
+   "a": "convergent",
+   "b": "divergent",
+   "c": "shearing",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004263",
+  "lesson_id": "L_0139",
+  "lesson_name": "earthquakes at transform plate boundaries",
+  "split": "val",
+  "kind": "tf",
+  "stem": "transform boundaries have shallow focus earthquakes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004282",
+  "lesson_id": "L_0141",
+  "lesson_name": "earths crust",
+  "split": "val",
+  "kind": "mc",
+  "stem": "oceanic crust is",
+  "choices": {
+   "a": "basalt lava on top of gabbro.",
+   "b": "a granitic layer with sediments on top.",
+   "c": "almost all formed from basalt lava.",
+   "d": "almost all formed from granitic rock."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004289",
+  "lesson_id": "L_0141",
+  "lesson_name": "earths crust",
+  "split": "val",
+  "kind": "tf",
+  "stem": "crust is thick relative to earths radius.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004303",
+  "lesson_id": "L_0143",
+  "lesson_name": "earths layers",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these statements is not true about the mantle?",
+  "choices": {
+   "a": "the mantle is extremely hot.",
+   "b": "it is about 68% of earths mass",
+   "c": "the entire mantle can be divided into two parts, lithosphere and asthenosphere.",
+   "d": "it is made of ultramafic rock."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004324",
+  "lesson_id": "L_0145",
+  "lesson_name": "earths mantle",
+  "split": "val",
+  "kind": "tf",
+  "stem": "scientists know that the mantle is extremely hot because heat flows out of it.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004343",
+  "lesson_id": "L_0147",
+  "lesson_name": "earths tectonic plates",
+  "split": "val",
+  "kind": "mc",
+  "stem": "how does the sinking side of a convection cell affect the seafloor?",
+  "choices": {
+   "a": "it creates seafloor at a mid-ocean ridge.",
+   "b": "it creates a transform fault in the seafloor.",
+   "c": "it drags seafloor into the mantle at a trench.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004466",
+  "lesson_id": "L_0159",
+  "lesson_name": "evolution of simple cells",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the organisms referred to as luca was",
+  "choices": {
+   "a": "was a prokaryote with dna as its genetic replicator.",
+   "b": "the last universal common ancestor.",
+   "c": "the point at which all evolutionary lineages of all organisms converge.",
+   "d": "all of these."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004534",
+  "lesson_id": "L_0166",
+  "lesson_name": "finding and mining ores",
+  "split": "val",
+  "kind": "tf",
+  "stem": "a valuable concentration of minerals may be considered an ore deposit one day but not the next.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004537",
+  "lesson_id": "L_0166",
+  "lesson_name": "finding and mining ores",
+  "split": "val",
+  "kind": "mc",
+  "stem": "an open pit mining that takes the high portion of a hill is",
+  "choices": {
+   "a": "strip mining",
+   "b": "mountain top removal",
+   "c": "shaft mining",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004539",
+  "lesson_id": "L_0166",
+  "lesson_name": "finding and mining ores",
+  "split": "val",
+  "kind": "mc",
+  "stem": "when miners blast and tunnel into rock to gain access to ores, this is called ____________.",
+  "choices": {
+   "a": "underground mining",
+   "b": "surface mining",
+   "c": "mine blowing",
+   "d": "strip mining"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004960",
+  "lesson_id": "L_0209",
+  "lesson_name": "intraplate activity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "loihi is actively erupting and is not an island yet, kilauea is actively erupting, mauna loa erupts some, and mauna kea erupts rarely. why the difference?",
+  "choices": {
+   "a": "loihi and kilauea are on the hotspot, mauna loa is moving off, and mauna kea has",
+   "b": "this pattern is random and will change over time.",
+   "c": "the volcanoes that are erupting less are on the hotspot and loihi and kilauea are moving off the hotspot.",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004962",
+  "lesson_id": "L_0209",
+  "lesson_name": "intraplate activity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "a plume of hot material that results in intraplate volcanic activity is a",
+  "choices": {
+   "a": "mantle plume",
+   "b": "geyser",
+   "c": "volcanic eruption",
+   "d": "pyroclastic flow"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004976",
+  "lesson_id": "L_0210",
+  "lesson_name": "intraplate earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "supercontinents",
+  "choices": {
+   "a": "experience earthquakes as they come together.",
+   "b": "do not experience earthquakes as they break apart.",
+   "c": "have few earthquakes.",
+   "d": "all of these."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005013",
+  "lesson_id": "L_0214",
+  "lesson_name": "landforms from erosion and deposition by gravity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the best way to be safe from landslides is",
+  "choices": {
+   "a": "never get on a sloped surface.",
+   "b": "be aware of the natural world and changes that might occur.",
+   "c": "cut the trees around a house on a hill to keep the slope in place.",
+   "d": "build a wall on the uphill side of your house to catch the dirt as it comes down."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005014",
+  "lesson_id": "L_0214",
+  "lesson_name": "landforms from erosion and deposition by gravity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following is not true about landslides?",
+  "choices": {
+   "a": "landslides are most likely to happen in a wet year that was proceeded by dry years.",
+   "b": "landslides may destroy a small community.",
+   "c": "landslides may move so fast because they ride on a cushion of air.",
+   "d": "landslides are most common in forested regions."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005019",
+  "lesson_id": "L_0214",
+  "lesson_name": "landforms from erosion and deposition by gravity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "conditions that will lead to landslides include",
+  "choices": {
+   "a": "slopes that are undercut.",
+   "b": "layers of weak rock, such as clay.",
+   "c": "a lot of water, or no water.",
+   "d": "all of these."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005057",
+  "lesson_id": "L_0218",
+  "lesson_name": "lithosphere and asthenosphere",
+  "split": "val",
+  "kind": "mc",
+  "stem": "why do scientists need the terms crust, mantle and core, and also lithosphere and asthenosphere?",
+  "choices": {
+   "a": "the first are based on composition, the second are based on mechanical properties.",
+   "b": "the first divide mafic materials and the second divide felsic materials.",
+   "c": "the first are based on knowledge from seismic waves and the second from meteorites.",
+   "d": "to make it sound more scientific."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005058",
+  "lesson_id": "L_0218",
+  "lesson_name": "lithosphere and asthenosphere",
+  "split": "val",
+  "kind": "tf",
+  "stem": "stresses on the lithosphere may cause it to break and cause an earthquake.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005072",
+  "lesson_id": "L_0220",
+  "lesson_name": "locating earthquake epicenters",
+  "split": "val",
+  "kind": "tf",
+  "stem": "p-waves arrive before s-waves.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005079",
+  "lesson_id": "L_0220",
+  "lesson_name": "locating earthquake epicenters",
+  "split": "val",
+  "kind": "mc",
+  "stem": "if you could only get epicenter distances from two seismic stations, how could you find the epicenter?",
+  "choices": {
+   "a": "you would need to look at rock types to see where a quake would be more likely to happen geologically.",
+   "b": "you would need to look for earthquake damage near both points of intersection to see",
+   "c": "you would need to look at where the earthquake faults are.",
+   "d": "its not possible to do this."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005151",
+  "lesson_id": "L_0228",
+  "lesson_name": "materials humans use",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which common object is made mostly or entirely from renewable resources?",
+  "choices": {
+   "a": "houses",
+   "b": "paper",
+   "c": "electricity",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005213",
+  "lesson_id": "L_0234",
+  "lesson_name": "mesozoic plate tectonics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "as pangaea broke apart,",
+  "choices": {
+   "a": "seafloor spreading was so vigorous that there was a marine transgression.",
+   "b": "the panthalassa ocean split into several separate and unconnected oceans.",
+   "c": "the pacific ocean basin formed between africa and south america.",
+   "d": "all of the above."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005224",
+  "lesson_id": "L_0235",
+  "lesson_name": "metabolism and replication",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the chemical reactions that drive metabolism",
+  "choices": {
+   "a": "are very different in different life forms.",
+   "b": "evolved when multicellular organisms evolved.",
+   "c": "have been around for millions of years.",
+   "d": "none of these."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005228",
+  "lesson_id": "L_0235",
+  "lesson_name": "metabolism and replication",
+  "split": "val",
+  "kind": "tf",
+  "stem": "for an organism to be alive it must replicate itself.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005292",
+  "lesson_id": "L_0242",
+  "lesson_name": "mineral groups",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the most common minerals are quartz and feldspar.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005294",
+  "lesson_id": "L_0242",
+  "lesson_name": "mineral groups",
+  "split": "val",
+  "kind": "mc",
+  "stem": "fools gold can easily be distinguished from real gold because",
+  "choices": {
+   "a": "fools gold is more dense than gold",
+   "b": "real gold does not grow in perfect cubes like fools gold",
+   "c": "fools gold reacts with acid",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005299",
+  "lesson_id": "L_0242",
+  "lesson_name": "mineral groups",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the silicate structure can be combined in different shapes to form different minerals.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005305",
+  "lesson_id": "L_0243",
+  "lesson_name": "mineral identification",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the way light reflects off of a minerals surface is its",
+  "choices": {
+   "a": "cleavage",
+   "b": "streak",
+   "c": "luster",
+   "d": "color"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_005309",
+  "lesson_id": "L_0243",
+  "lesson_name": "mineral identification",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these descriptions does not identify gold?",
+  "choices": {
+   "a": "high density",
+   "b": "shiny surfaces",
+   "c": "reacts with acid",
+   "d": "distinctive color"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_005317",
+  "lesson_id": "L_0244",
+  "lesson_name": "minerals",
+  "split": "val",
+  "kind": "mc",
+  "stem": "mass per volume is",
+  "choices": {
+   "a": "fracture",
+   "b": "density",
+   "c": "luster",
+   "d": "streak"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005345",
+  "lesson_id": "L_0247",
+  "lesson_name": "mountain building",
+  "split": "val",
+  "kind": "mc",
+  "stem": "if you looked deep beneath the himalaya mountains you would find",
+  "choices": {
+   "a": "ancient oceanic crust",
+   "b": "ancient continental crust",
+   "c": "a lava ocean",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005541",
+  "lesson_id": "L_0267",
+  "lesson_name": "plate tectonics through earth history",
+  "split": "val",
+  "kind": "mc",
+  "stem": "plate tectonics explains",
+  "choices": {
+   "a": "why mountain ranges are located where they are.",
+   "b": "why certain regions may have deadly, mild, or no volcanic eruptions.",
+   "c": "why many ore deposits are located where they are.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005601",
+  "lesson_id": "L_0273",
+  "lesson_name": "predicting earthquakes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what do scientists know when it comes to predicting an earthquake?",
+  "choices": {
+   "a": "where earthquakes have taken place.",
+   "b": "where plate boundaries are.",
+   "c": "where faults are active.",
+   "d": "all of the above."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005612",
+  "lesson_id": "L_0274",
+  "lesson_name": "predicting volcanic eruptions",
+  "split": "val",
+  "kind": "mc",
+  "stem": "magma and gas building up in a magma chamber before an eruption cause",
+  "choices": {
+   "a": "ground deformation",
+   "b": "dome formation",
+   "c": "lava flows",
+   "d": "all of these"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005613",
+  "lesson_id": "L_0274",
+  "lesson_name": "predicting volcanic eruptions",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these geological tools would not be useful for determining if a volcano might erupt?",
+  "choices": {
+   "a": "tiltmeter",
+   "b": "compass",
+   "c": "satellite",
+   "d": "seismograph"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005945",
+  "lesson_id": "L_0307",
+  "lesson_name": "soil characteristics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these organisms can help change rock into soil?",
+  "choices": {
+   "a": "earthworms",
+   "b": "bacteria",
+   "c": "fungi",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005947",
+  "lesson_id": "L_0307",
+  "lesson_name": "soil characteristics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "soil is classified by its proportions of sand, silt and loam.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005952",
+  "lesson_id": "L_0308",
+  "lesson_name": "soil erosion",
+  "split": "val",
+  "kind": "mc",
+  "stem": "how do grazing animals increase soil erosion?",
+  "choices": {
+   "a": "they eat plants to the ground and expose soil.",
+   "b": "their hooves churn up the ground.",
+   "c": "their hooves pull plant out by the roots.",
+   "d": "all of the above."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006091",
+  "lesson_id": "L_0322",
+  "lesson_name": "surface ocean currents",
+  "split": "val",
+  "kind": "mc",
+  "stem": "surface currents are a result of",
+  "choices": {
+   "a": "global wind patterns",
+   "b": "earths rotation",
+   "c": "shape of ocean basins",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006092",
+  "lesson_id": "L_0322",
+  "lesson_name": "surface ocean currents",
+  "split": "val",
+  "kind": "mc",
+  "stem": "coriolis effect is",
+  "choices": {
+   "a": "the apparent motion of freely moving objects as earth rotates beneath them.",
+   "b": "the force of earths rotation pushing on freely moving objects.",
+   "c": "what happens when freely moving objects, like air and water, meet high and low pressure cells.",
+   "d": "none of these."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006094",
+  "lesson_id": "L_0322",
+  "lesson_name": "surface ocean currents",
+  "split": "val",
+  "kind": "mc",
+  "stem": "wind in the global wind belts",
+  "choices": {
+   "a": "forms a gyre, like the surface ocean currents below it.",
+   "b": "blows around the planet, with alternating bands blowing in opposite directions.",
+   "c": "blow west to east around the planet.",
+   "d": "blow west to east in the northern hemisphere and east to west in the southern hemisphere."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006202",
+  "lesson_id": "L_0333",
+  "lesson_name": "transform plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what type of boundary is found at the san andreas fault?",
+  "choices": {
+   "a": "divergent",
+   "b": "convergent",
+   "c": "transform",
+   "d": "normal"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006279",
+  "lesson_id": "L_0340",
+  "lesson_name": "types of soils",
+  "split": "val",
+  "kind": "tf",
+  "stem": "where there is intense weathering, soils may be thick and nutrient-rich.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006281",
+  "lesson_id": "L_0340",
+  "lesson_name": "types of soils",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following is not true about pedalfers soils?",
+  "choices": {
+   "a": "they are the soils of deciduous forests.",
+   "b": "they are not good for growing crops.",
+   "c": "they are rich in aluminum and iron.",
+   "d": "they have been leached of soluble minerals."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006283",
+  "lesson_id": "L_0341",
+  "lesson_name": "types of volcanoes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these are characteristics of composite volcanoes?",
+  "choices": {
+   "a": "always have a pointy top, like a classic volcano.",
+   "b": "are not associated with cinder cones.",
+   "c": "eruptions often explosive.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006287",
+  "lesson_id": "L_0341",
+  "lesson_name": "types of volcanoes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "this is the largest shield volcano on earth.",
+  "choices": {
+   "a": "mt. everest",
+   "b": "mauna kea",
+   "c": "mt. shasta",
+   "d": "mt. fuji"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006338",
+  "lesson_id": "L_0346",
+  "lesson_name": "volcanic landforms",
+  "split": "val",
+  "kind": "mc",
+  "stem": "shiprock in new mexico is this type of landform.",
+  "choices": {
+   "a": "volcanic dome",
+   "b": "volcanic neck",
+   "c": "volcano",
+   "d": "volcanic plateau"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006343",
+  "lesson_id": "L_0347",
+  "lesson_name": "volcano characteristics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "volcanoes are located around these type of boundaries.",
+  "choices": {
+   "a": "divergent and convergent",
+   "b": "convergent and transform",
+   "c": "transform and divergent",
+   "d": "divergent, convergent and transform"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006344",
+  "lesson_id": "L_0347",
+  "lesson_name": "volcano characteristics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "a volcano on the hawaii hotspot is __________; a volcano that has just moved off the hotspot is __________; a volcano that is far from the hotspot is __________.",
+  "choices": {
+   "a": "dormant; extinct; active",
+   "b": "extinct; active; dormant",
+   "c": "active; extinct; dormant",
+   "d": "active; dormant; extinct"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006348",
+  "lesson_id": "L_0347",
+  "lesson_name": "volcano characteristics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "only volcanoes that form a cone of some sort can erupt.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006352",
+  "lesson_id": "L_0348",
+  "lesson_name": "volcanoes at hotspots",
+  "split": "val",
+  "kind": "mc",
+  "stem": "hotspot volcanoes are made by ________________.",
+  "choices": {
+   "a": "two plates converging",
+   "b": "two plates diverging",
+   "c": "two plates moving past each other in opposite directions",
+   "d": "a plate moving over a mantle plume"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006356",
+  "lesson_id": "L_0348",
+  "lesson_name": "volcanoes at hotspots",
+  "split": "val",
+  "kind": "tf",
+  "stem": "most hotspots are located beneath continental crust, like yellowstone.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006357",
+  "lesson_id": "L_0348",
+  "lesson_name": "volcanoes at hotspots",
+  "split": "val",
+  "kind": "mc",
+  "stem": "eruptions of hotspots beneath continents are extremely explosive because",
+  "choices": {
+   "a": "the eruptions occur frequently.",
+   "b": "the eruptions release enormous amounts of felsic lava.",
+   "c": "a massive plume massive enough to penetrate continental crust is very hot.",
+   "d": "both a and c."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006360",
+  "lesson_id": "L_0348",
+  "lesson_name": "volcanoes at hotspots",
+  "split": "val",
+  "kind": "mc",
+  "stem": "how does melting take place at a mantle plume?",
+  "choices": {
+   "a": "added heat to raise the temperature.",
+   "b": "pressure release to lower the melting temperature.",
+   "c": "added water to lower the melting temperature.",
+   "d": "both a and c"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006370",
+  "lesson_id": "L_0349",
+  "lesson_name": "volcanoes at plate boundaries",
+  "split": "val",
+  "kind": "mc",
+  "stem": "these mountains are a chain of volcanoes made by convergent boundaries.",
+  "choices": {
+   "a": "himalayas",
+   "b": "hawaiian islands",
+   "c": "appalachians",
+   "d": "the cascades"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006892",
+  "lesson_id": "L_0369",
+  "lesson_name": "sponges and cnidarians",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Reef sponges have symbiotic relationships with other species for which they provide",
+  "choices": {
+   "a": "shelter",
+   "b": "nutrients",
+   "c": "food",
+   "d": "water"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008003",
+  "lesson_id": "L_0395",
+  "lesson_name": "characteristics of living organisms",
+  "split": "val",
+  "kind": "mc",
+  "stem": "How many cells make up your body?",
+  "choices": {
+   "a": "hundreds",
+   "b": "thousands",
+   "c": "millions",
+   "d": "trillions"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_008004",
+  "lesson_id": "L_0395",
+  "lesson_name": "characteristics of living organisms",
+  "split": "val",
+  "kind": "mc",
+  "stem": "An example of a producer is a(n)",
+  "choices": {
+   "a": "tree",
+   "b": "raccoon",
+   "c": "mushroom",
+   "d": "earthworm"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008264",
+  "lesson_id": "L_0403",
+  "lesson_name": "first two lines of defense",
+  "split": "val",
+  "kind": "tf",
+  "stem": "It is very difficult for pathogens to penetrate the epidermis.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008280",
+  "lesson_id": "L_0403",
+  "lesson_name": "first two lines of defense",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Most pathogens cannot survive in the stomach because it is too",
+  "choices": {
+   "a": "wet.",
+   "b": "warm.",
+   "c": "acidi",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008328",
+  "lesson_id": "L_0404",
+  "lesson_name": "immune system defenses",
+  "split": "val",
+  "kind": "tf",
+  "stem": "B cells respond to pathogens that are inside infected cells.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_008334",
+  "lesson_id": "L_0404",
+  "lesson_name": "immune system defenses",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Vaccines have been developed to prevent measles, mumps, and chicken pox.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008336",
+  "lesson_id": "L_0404",
+  "lesson_name": "immune system defenses",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Lymph is moved through lymphatic vessels by the force of gravity.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009025",
+  "lesson_id": "L_0421",
+  "lesson_name": "lifes building blocks",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The cells of all living things have",
+  "choices": {
+   "a": "a cell membrane.",
+   "b": "cytoplasm.",
+   "c": "ribosomes.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009036",
+  "lesson_id": "L_0421",
+  "lesson_name": "lifes building blocks",
+  "split": "val",
+  "kind": "tf",
+  "stem": "______Only eukaryotic cells contain DNA.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009044",
+  "lesson_id": "L_0421",
+  "lesson_name": "lifes building blocks",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Some cells lack DNA.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009049",
+  "lesson_id": "L_0421",
+  "lesson_name": "lifes building blocks",
+  "split": "val",
+  "kind": "tf",
+  "stem": "As a cell gets bigger, its surface area increases more quickly than its volume.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009085",
+  "lesson_id": "L_0422",
+  "lesson_name": "cell structures",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which type of organelle is not surrounded by a membrane?",
+  "choices": {
+   "a": "mitochondrion",
+   "b": "ribosome",
+   "c": "centriole",
+   "d": "Golgi apparatus"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009088",
+  "lesson_id": "L_0422",
+  "lesson_name": "cell structures",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Organelles used for storage include",
+  "choices": {
+   "a": "vesicles",
+   "b": "vacuoles",
+   "c": "leucoplasts",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009089",
+  "lesson_id": "L_0422",
+  "lesson_name": "cell structures",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The tails of phospholipid molecules are hydrophilic.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009125",
+  "lesson_id": "L_0423",
+  "lesson_name": "transport",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Molecules that pass through cell membranes by facilitated diffusion include",
+  "choices": {
+   "a": "large molecules.",
+   "b": "hydrophobic molecules.",
+   "c": "oxygen molecules.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009130",
+  "lesson_id": "L_0423",
+  "lesson_name": "transport",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The surface of a cell membrane that faces the interior of the cell is hydrophobic.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009137",
+  "lesson_id": "L_0423",
+  "lesson_name": "transport",
+  "split": "val",
+  "kind": "tf",
+  "stem": "_______A substance naturally moves from an area of lower to higher concentration.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009246",
+  "lesson_id": "L_0426",
+  "lesson_name": "cell division",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The two main stages of the cell cycle in a eukaryotic cell are interphase and",
+  "choices": {
+   "a": "prophase",
+   "b": "synthesis phase",
+   "c": "growth phase",
+   "d": "mitotic phase"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009304",
+  "lesson_id": "L_0427",
+  "lesson_name": "reproduction",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Yeast cells can reproduce by budding.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009315",
+  "lesson_id": "L_0427",
+  "lesson_name": "reproduction",
+  "split": "val",
+  "kind": "mc",
+  "stem": "How does genetic variation arise during sexual reproduction?",
+  "choices": {
+   "a": "crossing over",
+   "b": "random union of gametes",
+   "c": "independent assortment",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009320",
+  "lesson_id": "L_0427",
+  "lesson_name": "reproduction",
+  "split": "val",
+  "kind": "tf",
+  "stem": "___A new sea star can form from a single arm.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009702",
+  "lesson_id": "L_0436",
+  "lesson_name": "introduction to prokaryotes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Prokaryote domains include",
+  "choices": {
+   "a": "Prokary",
+   "b": "Eukarya.",
+   "c": "Archaea.",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009705",
+  "lesson_id": "L_0436",
+  "lesson_name": "introduction to prokaryotes",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The cell membrane of a prokaryotic cell",
+  "choices": {
+   "a": "helps the cell hold onto surfaces.",
+   "b": "makes the cell stronger and more rigid.",
+   "c": "provides a site for cellular respiration.",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009794",
+  "lesson_id": "L_0439",
+  "lesson_name": "protists",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Most protists",
+  "choices": {
+   "a": "can move on their own",
+   "b": "have a complex life cycle",
+   "c": "live in a wet environment",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009797",
+  "lesson_id": "L_0439",
+  "lesson_name": "protists",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The three main groups of protists differ in",
+  "choices": {
+   "a": "the presence or absence of a nucleus in their cells",
+   "b": "whether or not they have specialized cells",
+   "c": "how they get carbon and energy",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009798",
+  "lesson_id": "L_0439",
+  "lesson_name": "protists",
+  "split": "val",
+  "kind": "mc",
+  "stem": "How do plant-like protists resemble plants?",
+  "choices": {
+   "a": "Their cells contain chloroplasts",
+   "b": "They have leaves, stems, and roots.",
+   "c": "None of them have the ability to move",
+   "d": "two of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009835",
+  "lesson_id": "L_0439",
+  "lesson_name": "protists",
+  "split": "val",
+  "kind": "tf",
+  "stem": "_Protists called protozoa are probably ancestors of plants.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009859",
+  "lesson_id": "L_0440",
+  "lesson_name": "fungi",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Some fungi cause human diseases.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009861",
+  "lesson_id": "L_0440",
+  "lesson_name": "fungi",
+  "split": "val",
+  "kind": "tf",
+  "stem": "People have used fungi to produce antibiotics.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009880",
+  "lesson_id": "L_0441",
+  "lesson_name": "active transport",
+  "split": "val",
+  "kind": "tf",
+  "stem": "active transport requires atp.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010001",
+  "lesson_id": "L_0453",
+  "lesson_name": "asexual vs. sexual reproduction",
+  "split": "val",
+  "kind": "tf",
+  "stem": "only single-celled organisms reproduce asexually.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010037",
+  "lesson_id": "L_0456",
+  "lesson_name": "bacteria characteristics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which best describes bacterial dna?",
+  "choices": {
+   "a": "one round chromosome",
+   "b": "one long chromosome",
+   "c": "23 pairs of chromosomes",
+   "d": "46 chromosomes"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010061",
+  "lesson_id": "L_0459",
+  "lesson_name": "bacteria reproduction",
+  "split": "val",
+  "kind": "tf",
+  "stem": "bacteria can exchange dna.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010065",
+  "lesson_id": "L_0459",
+  "lesson_name": "bacteria reproduction",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what is the process in which dna is transferred from one bacterium to another?",
+  "choices": {
+   "a": "conjugation",
+   "b": "transformation",
+   "c": "transduction",
+   "d": "dna transfer"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010067",
+  "lesson_id": "L_0459",
+  "lesson_name": "bacteria reproduction",
+  "split": "val",
+  "kind": "mc",
+  "stem": "in asexual reproduction, how does the new cell compare to the parental cell?",
+  "choices": {
+   "a": "they are the same size",
+   "b": "they are genetically identical",
+   "c": "they have the same organelles",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010068",
+  "lesson_id": "L_0459",
+  "lesson_name": "bacteria reproduction",
+  "split": "val",
+  "kind": "mc",
+  "stem": "if binary fission takes 20 minutes, starting with 10 bacteria, how many are there after 3 hours?",
+  "choices": {
+   "a": "80",
+   "b": "640",
+   "c": "5,120",
+   "d": "10,240"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010121",
+  "lesson_id": "L_0465",
+  "lesson_name": "blood diseases",
+  "split": "val",
+  "kind": "tf",
+  "stem": "teenage girls need more iron than boys.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010127",
+  "lesson_id": "L_0465",
+  "lesson_name": "blood diseases",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following can be causes of anemia?",
+  "choices": {
+   "a": "a lack of red blood cell production.",
+   "b": "the destruction of red blood cells.",
+   "c": "a loss of blood from a bleeding wound.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010220",
+  "lesson_id": "L_0475",
+  "lesson_name": "cell biology",
+  "split": "val",
+  "kind": "tf",
+  "stem": "most organisms are composed of cells, is part of the cell theory.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010225",
+  "lesson_id": "L_0475",
+  "lesson_name": "cell biology",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following is in the correct order?",
+  "choices": {
+   "a": "organ system organ organelle - organism",
+   "b": "organism organ organelle - cell",
+   "c": "tissue cell organelle - compound",
+   "d": "tissue organelle cell - atom"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010230",
+  "lesson_id": "L_0476",
+  "lesson_name": "cell cycle",
+  "split": "val",
+  "kind": "tf",
+  "stem": "dna replication is part of the cell cycle.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010237",
+  "lesson_id": "L_0476",
+  "lesson_name": "cell cycle",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what is the outcome of mitosis and cytokinesis?",
+  "choices": {
+   "a": "two cells",
+   "b": "two genetically identical cells",
+   "c": "two genetically identical nuclei",
+   "d": "a cell ready for cell division"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010239",
+  "lesson_id": "L_0476",
+  "lesson_name": "cell cycle",
+  "split": "val",
+  "kind": "mc",
+  "stem": "interphase consists of what part of the cell cycle?",
+  "choices": {
+   "a": "g1, s, g2 and the mitotic phase",
+   "b": "g1 and g2",
+   "c": "g1, s and g2",
+   "d": "the s and mitotic phase"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010259",
+  "lesson_id": "L_0478",
+  "lesson_name": "cell membrane",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the phospholipid has a __________ head and two __________ tails.",
+  "choices": {
+   "a": "semipermeable, cytoplasm",
+   "b": "hydrophobic, hydrophilic",
+   "c": "hydrophilic, hydrophobic",
+   "d": "cytosol, cytoplasm"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010279",
+  "lesson_id": "L_0480",
+  "lesson_name": "cell transport",
+  "split": "val",
+  "kind": "mc",
+  "stem": "one important feature of the semipermeable membrane is that",
+  "choices": {
+   "a": "semipermeability keeps the cell intact.",
+   "b": "semipermeability helps the cell maintain homeostasis.",
+   "c": "semipermeability makes the bilayer form.",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010310",
+  "lesson_id": "L_0484",
+  "lesson_name": "characteristics of life",
+  "split": "val",
+  "kind": "tf",
+  "stem": "maintaining a stable internal temperature is an example of homeostasis.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010378",
+  "lesson_id": "L_0490",
+  "lesson_name": "cloning",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which organisms can naturally create clones of themselves?",
+  "choices": {
+   "a": "bacteria",
+   "b": "single-celled protists",
+   "c": "some plants",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010470",
+  "lesson_id": "L_0500",
+  "lesson_name": "diffusion",
+  "split": "val",
+  "kind": "tf",
+  "stem": "diffusion does not require energy.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010509",
+  "lesson_id": "L_0504",
+  "lesson_name": "dna structure and replication",
+  "split": "val",
+  "kind": "tf",
+  "stem": "dna is replicated in a semiconservative manner.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010658",
+  "lesson_id": "L_0519",
+  "lesson_name": "fertilization",
+  "split": "val",
+  "kind": "tf",
+  "stem": "fertilization usually occurs in the uterus.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010769",
+  "lesson_id": "L_0530",
+  "lesson_name": "fungi structure",
+  "split": "val",
+  "kind": "tf",
+  "stem": "a mushroom is a fruiting body.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010786",
+  "lesson_id": "L_0531",
+  "lesson_name": "fungus like protists",
+  "split": "val",
+  "kind": "mc",
+  "stem": "a mold living as a parasite on marine organisms would probably be",
+  "choices": {
+   "a": "a slime mold.",
+   "b": "a water mold.",
+   "c": "an ocean mold.",
+   "d": "a fish mold."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011433",
+  "lesson_id": "L_0596",
+  "lesson_name": "meiosis",
+  "split": "val",
+  "kind": "mc",
+  "stem": "during meiosis, when do the chromosomes line up one on top of the next?",
+  "choices": {
+   "a": "prophase ii",
+   "b": "metaphase i",
+   "c": "metaphase ii",
+   "d": "anaphase i"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011587",
+  "lesson_id": "L_0612",
+  "lesson_name": "nerve cells and nerve impulses",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which neurons carry nerve impulses from the central nervous system to organs, glands, and muscles?",
+  "choices": {
+   "a": "sensory neurons",
+   "b": "muscle neurons",
+   "c": "action neurons",
+   "d": "motor neurons"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011616",
+  "lesson_id": "L_0615",
+  "lesson_name": "non mendelian inheritance",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what will be the phenotype of an iai individual?",
+  "choices": {
+   "a": "type a blood",
+   "b": "type b blood",
+   "c": "type o blood",
+   "d": "type i blood"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011641",
+  "lesson_id": "L_0618",
+  "lesson_name": "organelles",
+  "split": "val",
+  "kind": "tf",
+  "stem": "most organelles are found in all cells.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011770",
+  "lesson_id": "L_0630",
+  "lesson_name": "plant cell structures",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which organelle turns solar energy into chemical energy?",
+  "choices": {
+   "a": "the chloroplast",
+   "b": "the mitochondria",
+   "c": "the golgi apparatus",
+   "d": "the endoplasmic reticulum"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011940",
+  "lesson_id": "L_0648",
+  "lesson_name": "prokaryotic and eukaryotic cells",
+  "split": "val",
+  "kind": "tf",
+  "stem": "all prokaryotes are single-celled organisms.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011957",
+  "lesson_id": "L_0649",
+  "lesson_name": "protein synthesis and gene expression",
+  "split": "val",
+  "kind": "mc",
+  "stem": "why do different cells have different functions?",
+  "choices": {
+   "a": "because different cells have different dna.",
+   "b": "because different cells have different genes.",
+   "c": "because different cells have different proteins.",
+   "d": "all cells have the same functions."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011958",
+  "lesson_id": "L_0649",
+  "lesson_name": "protein synthesis and gene expression",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what does it mean by cells turn on different genes?",
+  "choices": {
+   "a": "cells will only turn on, or express, the genes whose proteins are needed.",
+   "b": "all cells turn on different genes, giving them different functions.",
+   "c": "all cells have different genes, giving them different functions.",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011959",
+  "lesson_id": "L_0649",
+  "lesson_name": "protein synthesis and gene expression",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following statements is true?",
+  "choices": {
+   "a": "genes are made of amino acids.",
+   "b": "dna is made out of genes.",
+   "c": "gene expression and protein synthesis can be considered the same.",
+   "d": "all of the above statements are true."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_012544",
+  "lesson_id": "L_0708",
+  "lesson_name": "viruses",
+  "split": "val",
+  "kind": "mc",
+  "stem": "viruses cause which of the following human diseases?",
+  "choices": {
+   "a": "the flu, aids and bubonic plague",
+   "b": "the flu, aids, and cold sores",
+   "c": "aids, cold sores and athletes foot",
+   "d": "the flu, aids and athletes foot"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012671",
+  "lesson_id": "L_0714",
+  "lesson_name": "introduction to solutions",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Particles of solute dissolved in a solution are too small to see.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012681",
+  "lesson_id": "L_0714",
+  "lesson_name": "introduction to solutions",
+  "split": "val",
+  "kind": "tf",
+  "stem": "A solute changes the chemical properties of a solvent.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012711",
+  "lesson_id": "L_0714",
+  "lesson_name": "introduction to solutions",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Dissolving occurs more quickly if the",
+  "choices": {
+   "a": "solvent has a lower temperature.",
+   "b": "solute has less surface area.",
+   "c": "solution is stirred or shaken.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_012736",
+  "lesson_id": "L_0715",
+  "lesson_name": "solubility and concentration",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Soda fizzes as you open the can because",
+  "choices": {
+   "a": "carbon dioxide evaporates from the sod",
+   "b": "pressure decreases on carbon dioxide in the soda.",
+   "c": "the soda suddenly dissolves more carbon dioxide.",
+   "d": "the soda gets warmer and releases carbon dioxide."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012756",
+  "lesson_id": "L_0715",
+  "lesson_name": "solubility and concentration",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Less oxygen can dissolve in warm water than in cold water.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014620",
+  "lesson_id": "L_0757",
+  "lesson_name": "electric charge",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Electric field lines around a negatively charged particle",
+  "choices": {
+   "a": "point away from the particle.",
+   "b": "circle around the particle.",
+   "c": "point toward the particle.",
+   "d": "repel the particle."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014621",
+  "lesson_id": "L_0757",
+  "lesson_name": "electric charge",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The strength of electric force is determined by the",
+  "choices": {
+   "a": "amount of electric charge.",
+   "b": "conservation of electric charge.",
+   "c": "distance between charged particles.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014647",
+  "lesson_id": "L_0758",
+  "lesson_name": "electric current",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Car batteries contain wet cells.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014648",
+  "lesson_id": "L_0758",
+  "lesson_name": "electric current",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Greater resistance always results in more current.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014653",
+  "lesson_id": "L_0758",
+  "lesson_name": "electric current",
+  "split": "val",
+  "kind": "tf",
+  "stem": "A battery with six electrodes contains six chemical cells.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014665",
+  "lesson_id": "L_0758",
+  "lesson_name": "electric current",
+  "split": "val",
+  "kind": "mc",
+  "stem": "For an electric charge to move from one position to another, there must be a difference between the two positions in",
+  "choices": {
+   "a": "electrical conductivity.",
+   "b": "electric potential energy.",
+   "c": "kinetic energy of particles.",
+   "d": "resistance to electric charges."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014676",
+  "lesson_id": "L_0759",
+  "lesson_name": "electric circuits",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Electric power is expressed in the SI unit called the",
+  "choices": {
+   "a": "watt.",
+   "b": "ohm.",
+   "c": "amp.",
+   "d": "volt."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014677",
+  "lesson_id": "L_0759",
+  "lesson_name": "electric circuits",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which of the following symbols represents a battery in a circuit diagram?",
+  "choices": {
+   "a": "12 kilowatts",
+   "b": "1.2 kilowatts",
+   "c": "0.2 kilowatts",
+   "d": "0.1 kilowatts"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014679",
+  "lesson_id": "L_0759",
+  "lesson_name": "electric circuits",
+  "split": "val",
+  "kind": "mc",
+  "stem": "The power of an electric device can be calculated if you know the circuits",
+  "choices": {
+   "a": "resistance.",
+   "b": "voltage.",
+   "c": "current.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014682",
+  "lesson_id": "L_0759",
+  "lesson_name": "electric circuits",
+  "split": "val",
+  "kind": "mc",
+  "stem": "A ground-fault circuit interrupter is found in",
+  "choices": {
+   "a": "almost all electrical devices.",
+   "b": "the main breaker box in a house.",
+   "c": "some electrical outlets.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014702",
+  "lesson_id": "L_0759",
+  "lesson_name": "electric circuits",
+  "split": "val",
+  "kind": "tf",
+  "stem": "A more powerful electric device changes electric current to another form of energy in less time.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014708",
+  "lesson_id": "L_0759",
+  "lesson_name": "electric circuits",
+  "split": "val",
+  "kind": "tf",
+  "stem": "A less powerful electric device uses less energy in the same amount of time as a more powerful device.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014722",
+  "lesson_id": "L_0760",
+  "lesson_name": "electronics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Which type of electronic component contains semiconductors?",
+  "choices": {
+   "a": "diodes.",
+   "b": "transistors.",
+   "c": "integrated circuits.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014746",
+  "lesson_id": "L_0760",
+  "lesson_name": "electronics",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Examples of electronic devices include",
+  "choices": {
+   "a": "computers.",
+   "b": "cell phones.",
+   "c": "microphones.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014753",
+  "lesson_id": "L_0760",
+  "lesson_name": "electronics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Electronic devices change electric current to other forms of energy.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014754",
+  "lesson_id": "L_0760",
+  "lesson_name": "electronics",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Microphones encode sounds as digital signals.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014857",
+  "lesson_id": "L_0763",
+  "lesson_name": "electricity and magnetism",
+  "split": "val",
+  "kind": "mc",
+  "stem": "To use the right hand rule, you should point your thumb in the same direction as the",
+  "choices": {
+   "a": "voltage source.",
+   "b": "magnetic field.",
+   "c": "electric current.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014878",
+  "lesson_id": "L_0763",
+  "lesson_name": "electricity and magnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Oersted discovered electromagnetism when he placed a compass near a battery.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014879",
+  "lesson_id": "L_0763",
+  "lesson_name": "electricity and magnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The direction of the magnetic field around a wire is parallel to the direction of the current through the wire.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014880",
+  "lesson_id": "L_0763",
+  "lesson_name": "electricity and magnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The direction of the magnetic field around a wire carrying current is the same as the direction of the current.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014886",
+  "lesson_id": "L_0763",
+  "lesson_name": "electricity and magnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The right hand rule states that you should always hold a compass in your right hand.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014893",
+  "lesson_id": "L_0764",
+  "lesson_name": "using electromagnetism",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Factors that affect the strength of a solenoids magnetic field include the",
+  "choices": {
+   "a": "amount of current flowing through the wire.",
+   "b": "direction in which the current flows.",
+   "c": "number of turns in the wire.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014895",
+  "lesson_id": "L_0764",
+  "lesson_name": "using electromagnetism",
+  "split": "val",
+  "kind": "mc",
+  "stem": "In an electromagnet, the solenoid magnetizes the iron bar by",
+  "choices": {
+   "a": "reversing the direction of the current.",
+   "b": "repeatedly turning the current on and off.",
+   "c": "aligning the magnetic domains of the iron.",
+   "d": "causing electric current to flow through the bar."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014901",
+  "lesson_id": "L_0764",
+  "lesson_name": "using electromagnetism",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Why do the poles of the electromagnet in an electric motor keep reversing?",
+  "choices": {
+   "a": "The shaft keeps rotating.",
+   "b": "The permanent magnets keep moving.",
+   "c": "The current keeps changing direction.",
+   "d": "The voltage source keeps turning off and on."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014933",
+  "lesson_id": "L_0764",
+  "lesson_name": "using electromagnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The clapper of an electric doorbell is an electromagnet.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014945",
+  "lesson_id": "L_0765",
+  "lesson_name": "generating and using electricity",
+  "split": "val",
+  "kind": "tf",
+  "stem": "An electric generator contains a magnet and a rotating coil of wire.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014970",
+  "lesson_id": "L_0765",
+  "lesson_name": "generating and using electricity",
+  "split": "val",
+  "kind": "mc",
+  "stem": "What happens if a magnetic field and an electric conductor move relative to one another?",
+  "choices": {
+   "a": "The magnetic field becomes stronger.",
+   "b": "The conductor becomes an electromagnet.",
+   "c": "The conductor becomes an electric insulator.",
+   "d": "Electric current flows through the conductor."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014997",
+  "lesson_id": "L_0766",
+  "lesson_name": "properties of matter",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Sound is a form of matter.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_015008",
+  "lesson_id": "L_0766",
+  "lesson_name": "properties of matter",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Physical properties include the ability to conduct heat.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_015140",
+  "lesson_id": "L_0769",
+  "lesson_name": "solids liquids gases and plasmas",
+  "split": "val",
+  "kind": "mc",
+  "stem": "An example of an amorphous solid is",
+  "choices": {
+   "a": "candle wax.",
+   "b": "table salt.",
+   "c": "cellulose.",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_015151",
+  "lesson_id": "L_0769",
+  "lesson_name": "solids liquids gases and plasmas",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Particles of amorphous solids have no definite pattern.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_015158",
+  "lesson_id": "L_0769",
+  "lesson_name": "solids liquids gases and plasmas",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Water has greater viscosity than any other liquid.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_015220",
+  "lesson_id": "L_0771",
+  "lesson_name": "changes of state",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Melting point is the temperature at which matter changes to a",
+  "choices": {
+   "a": "gas.",
+   "b": "liquid.",
+   "c": "solid.",
+   "d": "plasma."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_015222",
+  "lesson_id": "L_0771",
+  "lesson_name": "changes of state",
+  "split": "val",
+  "kind": "mc",
+  "stem": "Snow sublimates to form",
+  "choices": {
+   "a": "ice.",
+   "b": "liquid water.",
+   "c": "water vapor.",
+   "d": "plasma."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_015227",
+  "lesson_id": "L_0771",
+  "lesson_name": "changes of state",
+  "split": "val",
+  "kind": "tf",
+  "stem": "Matter rarely changes state.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_015234",
+  "lesson_id": "L_0771",
+  "lesson_name": "changes of state",
+  "split": "val",
+  "kind": "tf",
+  "stem": "All matter has the same freezing and boiling points.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_015235",
+  "lesson_id": "L_0771",
+  "lesson_name": "changes of state",
+  "split": "val",
+  "kind": "tf",
+  "stem": "The boiling point of water is 100 F.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016235",
+  "lesson_id": "L_0805",
+  "lesson_name": "atoms",
+  "split": "val",
+  "kind": "tf",
+  "stem": "atoms of different elements may be the same or different.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016304",
+  "lesson_id": "L_0812",
+  "lesson_name": "boiling",
+  "split": "val",
+  "kind": "mc",
+  "stem": "a big pot of water is boiling on a stove. the air in the kitchen is steamy. what process is the direct cause of steam forming in the air?",
+  "choices": {
+   "a": "vaporization",
+   "b": "evaporation",
+   "c": "condensation",
+   "d": "melting"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_016311",
+  "lesson_id": "L_0812",
+  "lesson_name": "boiling",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following substances has the highest boiling point?",
+  "choices": {
+   "a": "hydrogen",
+   "b": "nitrogen",
+   "c": "water",
+   "d": "aluminum"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_016435",
+  "lesson_id": "L_0825",
+  "lesson_name": "changes of state",
+  "split": "val",
+  "kind": "mc",
+  "stem": "processes involved in changes of state include",
+  "choices": {
+   "a": "evaporating.",
+   "b": "tarnishing.",
+   "c": "combusting.",
+   "d": "two of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016453",
+  "lesson_id": "L_0827",
+  "lesson_name": "chemical and solar cells",
+  "split": "val",
+  "kind": "tf",
+  "stem": "electric current requires a source of voltage.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016458",
+  "lesson_id": "L_0827",
+  "lesson_name": "chemical and solar cells",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which statement about how a chemical cell works is false?",
+  "choices": {
+   "a": "the electrodes react chemically with the electrolyte.",
+   "b": "both electrodes give up electrons.",
+   "c": "electrons flow through the electrolyte.",
+   "d": "one electrode is negative and one is positive."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016474",
+  "lesson_id": "L_0829",
+  "lesson_name": "chemical change",
+  "split": "val",
+  "kind": "mc",
+  "stem": "an example of a property that could change only if a chemical change occurs is",
+  "choices": {
+   "a": "size.",
+   "b": "shape.",
+   "c": "volume.",
+   "d": "flammability."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_016478",
+  "lesson_id": "L_0829",
+  "lesson_name": "chemical change",
+  "split": "val",
+  "kind": "mc",
+  "stem": "all of the following are chemical changes except",
+  "choices": {
+   "a": "iron rusting.",
+   "b": "ice cubes melting.",
+   "c": "pennies tarnishing.",
+   "d": "food spoiling."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016624",
+  "lesson_id": "L_0844",
+  "lesson_name": "conservation of mass",
+  "split": "val",
+  "kind": "tf",
+  "stem": "mass is conserved in physical but not chemical changes in matter.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016627",
+  "lesson_id": "L_0844",
+  "lesson_name": "conservation of mass",
+  "split": "val",
+  "kind": "tf",
+  "stem": "an astronaut weighs much less on the moon than on earth because he has much less mass on the moon.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016737",
+  "lesson_id": "L_0855",
+  "lesson_name": "density",
+  "split": "val",
+  "kind": "mc",
+  "stem": "if a 60-g object has a volume of 30 cm3, what is its density?",
+  "choices": {
+   "a": "2 g/cm3",
+   "b": "0.5 cm3/g",
+   "c": "1800 g cm3",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016768",
+  "lesson_id": "L_0858",
+  "lesson_name": "direct and alternating current",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the electric current that flows through a flashlight is alternating current.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016784",
+  "lesson_id": "L_0860",
+  "lesson_name": "discovery of electromagnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the discovery described in question 2 was made by accident.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016785",
+  "lesson_id": "L_0860",
+  "lesson_name": "discovery of electromagnetism",
+  "split": "val",
+  "kind": "mc",
+  "stem": "electromagnetism was discovered when a scientist was trying to show that electricity and magnetism",
+  "choices": {
+   "a": "are the same thing.",
+   "b": "are closely related.",
+   "c": "are unrelated.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_016789",
+  "lesson_id": "L_0860",
+  "lesson_name": "discovery of electromagnetism",
+  "split": "val",
+  "kind": "mc",
+  "stem": "what did michael faraday discover?",
+  "choices": {
+   "a": "electricity",
+   "b": "magnetism",
+   "c": "electromagnetism",
+   "d": "electromagnetic induction"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_016791",
+  "lesson_id": "L_0860",
+  "lesson_name": "discovery of electromagnetism",
+  "split": "val",
+  "kind": "tf",
+  "stem": "electromagnetism is no longer commonly used.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016857",
+  "lesson_id": "L_0867",
+  "lesson_name": "electric charge and electric force",
+  "split": "val",
+  "kind": "mc",
+  "stem": "for which pair of particles is there electric attraction between particles?",
+  "choices": {
+   "a": "proton and proton",
+   "b": "electron and electron",
+   "c": "electron and proton",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_016882",
+  "lesson_id": "L_0870",
+  "lesson_name": "electric current",
+  "split": "val",
+  "kind": "tf",
+  "stem": "electric current is measured as the amount of charge that flows past a given point in a certain amount of time.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016884",
+  "lesson_id": "L_0870",
+  "lesson_name": "electric current",
+  "split": "val",
+  "kind": "tf",
+  "stem": "electric current always flows in just one direction.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016896",
+  "lesson_id": "L_0871",
+  "lesson_name": "electric fields",
+  "split": "val",
+  "kind": "mc",
+  "stem": "electric field lines around a negatively charged particle show that force is directed",
+  "choices": {
+   "a": "away from the particle.",
+   "b": "toward the particle.",
+   "c": "in a circle around the particle.",
+   "d": "none of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016897",
+  "lesson_id": "L_0871",
+  "lesson_name": "electric fields",
+  "split": "val",
+  "kind": "tf",
+  "stem": "when charged particles are close enough to exert force on each other, their electric fields interact.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016915",
+  "lesson_id": "L_0873",
+  "lesson_name": "electric power and electrical energy use",
+  "split": "val",
+  "kind": "tf",
+  "stem": "one kilowatt equals 100 watts.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016956",
+  "lesson_id": "L_0877",
+  "lesson_name": "electrical grid",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the voltage of current that leaves a power plant is increased",
+  "choices": {
+   "a": "after the current has been transmitted to homes.",
+   "b": "near the power plant by step-down transformers.",
+   "c": "for the purpose of reducing current in transmission lines.",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_016959",
+  "lesson_id": "L_0877",
+  "lesson_name": "electrical grid",
+  "split": "val",
+  "kind": "tf",
+  "stem": "electric substations may distribute electricity from a few high-voltage lines to several lower-voltage lines.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017034",
+  "lesson_id": "L_0885",
+  "lesson_name": "electronic component",
+  "split": "val",
+  "kind": "tf",
+  "stem": "a semiconductor is a solid crystal of boron or phosphorus.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_017057",
+  "lesson_id": "L_0887",
+  "lesson_name": "electronic signal",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of the following statements about analog signals is false?",
+  "choices": {
+   "a": "they were the first electronic signals invented.",
+   "b": "they are subject to noise.",
+   "c": "they are still the most commonly used electronic signals.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_017215",
+  "lesson_id": "L_0903",
+  "lesson_name": "freezing",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which of these substances has the highest freezing point?",
+  "choices": {
+   "a": "lead",
+   "b": "helium",
+   "c": "oxygen",
+   "d": "nitrogen"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017600",
+  "lesson_id": "L_0941",
+  "lesson_name": "liquids",
+  "split": "val",
+  "kind": "tf",
+  "stem": "surface tension and viscosity are unique properties of liquids.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017931",
+  "lesson_id": "L_0975",
+  "lesson_name": "ohms law",
+  "split": "val",
+  "kind": "tf",
+  "stem": "a source of voltage is required for an electric current to flow.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017994",
+  "lesson_id": "L_0981",
+  "lesson_name": "physical change",
+  "split": "val",
+  "kind": "mc",
+  "stem": "physical changes can be brought about by",
+  "choices": {
+   "a": "cutting.",
+   "b": "bending.",
+   "c": "dissolving.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_017996",
+  "lesson_id": "L_0981",
+  "lesson_name": "physical change",
+  "split": "val",
+  "kind": "mc",
+  "stem": "all of the following processes cause physical changes in matter except",
+  "choices": {
+   "a": "burning.",
+   "b": "melting.",
+   "c": "freezing.",
+   "d": "boiling."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_018286",
+  "lesson_id": "L_1010",
+  "lesson_name": "saturation",
+  "split": "val",
+  "kind": "mc",
+  "stem": "which saltwater solution is unsaturated?",
+  "choices": {
+   "a": "358 g of salt in 1 l of water at 20 c",
+   "b": "359 g of salt in 1 l of water at 20 c",
+   "c": "360 g of salt in 1 l of water at 20 c",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_018332",
+  "lesson_id": "L_1015",
+  "lesson_name": "scientific measuring devices",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the amount of matter in an object is its volume.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_018335",
+  "lesson_id": "L_1015",
+  "lesson_name": "scientific measuring devices",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the lowest point on the curved surface of a liquid is called the",
+  "choices": {
+   "a": "fill line.",
+   "b": "beam.",
+   "c": "meniscus.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_018337",
+  "lesson_id": "L_1015",
+  "lesson_name": "scientific measuring devices",
+  "split": "val",
+  "kind": "mc",
+  "stem": "in science, volume may be measured in",
+  "choices": {
+   "a": "cups.",
+   "b": "milliliters.",
+   "c": "centimeters.",
+   "d": "kilograms."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_018474",
+  "lesson_id": "L_1029",
+  "lesson_name": "solute and solvent",
+  "split": "val",
+  "kind": "mc",
+  "stem": "in the solution called air, the solvent is",
+  "choices": {
+   "a": "oxygen.",
+   "b": "carbon dioxide.",
+   "c": "water vapor.",
+   "d": "nitrogen."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_018486",
+  "lesson_id": "L_1030",
+  "lesson_name": "solution concentration",
+  "split": "val",
+  "kind": "mc",
+  "stem": "a 2000-g sugar-water solution contains 200 g of sugar. the concentration of the solution is",
+  "choices": {
+   "a": "1 percent.",
+   "b": "9 percent.",
+   "c": "10 percent.",
+   "d": "12 percent."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_018526",
+  "lesson_id": "L_1034",
+  "lesson_name": "specific heat",
+  "split": "val",
+  "kind": "tf",
+  "stem": "lead has a very low specific heat.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_018553",
+  "lesson_id": "L_1037",
+  "lesson_name": "states of matter",
+  "split": "val",
+  "kind": "mc",
+  "stem": "the only state in which matter has a fixed shape is",
+  "choices": {
+   "a": "gas.",
+   "b": "solid.",
+   "c": "liquid.",
+   "d": "plasma."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_018657",
+  "lesson_id": "L_1047",
+  "lesson_name": "temperature",
+  "split": "val",
+  "kind": "tf",
+  "stem": "the temperature 10 c equals 42 f.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ }
+]

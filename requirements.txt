@@ -1,0 +1,19 @@
+# Core (CPU is enough for these: data loading, BM25, metrics, tests)
+numpy>=1.24
+rank_bm25>=0.2.2
+tqdm>=4.66
+
+# Dense retrieval
+sentence-transformers>=3.0
+
+# Local LLM (Colab T4). Qwen3 needs transformers >= 4.51.
+torch>=2.2
+transformers>=4.51
+accelerate>=0.30
+bitsandbytes>=0.43   # only needed with --load-in-4bit
+
+# Optional: API judge / reference model
+anthropic>=0.40
+
+# Tests
+pytest>=7

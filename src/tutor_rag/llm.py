@@ -1,0 +1,136 @@
+"""Chat model wrappers. Everything downstream only needs `generate(conversations) -> List[str]`.
+
+  HFChatLLM         local Hugging Face model (Qwen3-4B by default) for the tutor; batched; thinking mode off
+  AnthropicChatLLM  optional API model for the LLM judge or a reference baseline
+  ScriptedLLM       canned replies for tests and dry runs (no GPU)
+"""
+from __future__ import annotations
+
+import re
+from typing import Callable, Dict, List, Optional
+
+from . import config
+
+Message = Dict[str, str]  # {"role": "system"|"user"|"assistant", "content": str}
+_THINK = re.compile(r"<think>.*?</think>", re.S)
+
+
+class ChatLLM:
+    name = "base"
+
+    def generate(self, conversations: List[List[Message]], max_new_tokens: int = 256,
+                 temperature: float = 0.0) -> List[str]:
+        raise NotImplementedError
+
+    def chat(self, messages: List[Message], **kw) -> str:
+        return self.generate([messages], **kw)[0]
+
+
+class HFChatLLM(ChatLLM):
+    """Qwen3 on a Colab T4.
+
+    T4 has no fast bf16, so we load in fp16 (4B params ~ 8 GB, fits in 16 GB).
+    If outputs look degenerate (fp16 overflow), pass load_in_4bit=True instead.
+    Thinking mode is disabled via the chat template to save tokens.
+    """
+
+    def __init__(self, model_id: str = config.TUTOR_MODEL, load_in_4bit: bool = False,
+                 batch_size: int = 8, enable_thinking: bool = False):
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        self.name = model_id
+        self.batch_size = batch_size
+        self.enable_thinking = enable_thinking
+        self.tok = AutoTokenizer.from_pretrained(model_id, padding_side="left")
+        if self.tok.pad_token is None:
+            self.tok.pad_token = self.tok.eos_token
+        kw = {"device_map": "auto"}
+        if load_in_4bit:
+            from transformers import BitsAndBytesConfig
+
+            kw["quantization_config"] = BitsAndBytesConfig(
+                load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
+        else:
+            kw["torch_dtype"] = torch.float16
+        self.model = AutoModelForCausalLM.from_pretrained(model_id, **kw).eval()
+        self._torch = torch
+
+    def _render(self, msgs: List[Message]) -> str:
+        try:
+            return self.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True,
+                                                enable_thinking=self.enable_thinking)
+        except TypeError:  # non-Qwen templates don't take enable_thinking
+            return self.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+
+    def generate(self, conversations, max_new_tokens=256, temperature=0.0):
+        outs: List[str] = []
+        for i in range(0, len(conversations), self.batch_size):
+            prompts = [self._render(m) for m in conversations[i:i + self.batch_size]]
+            enc = self.tok(prompts, return_tensors="pt", padding=True).to(self.model.device)
+            gen_kw = dict(max_new_tokens=max_new_tokens, pad_token_id=self.tok.pad_token_id)
+            if temperature > 0:
+                gen_kw.update(do_sample=True, temperature=temperature, top_p=0.8)
+            else:
+                gen_kw.update(do_sample=False, temperature=None, top_p=None, top_k=None)
+            with self._torch.no_grad():
+                ids = self.model.generate(**enc, **gen_kw)
+            for row in ids[:, enc["input_ids"].shape[1]:]:
+                outs.append(_THINK.sub("", self.tok.decode(row, skip_special_tokens=True)).strip())
+        return outs
+
+
+class AnthropicChatLLM(ChatLLM):
+    """Claude via the Anthropic SDK. Reads credentials from ANTHROPIC_API_KEY (or an `ant auth login` profile).
+
+    Uses the server-side refusal fallback so a rare safety-classifier refusal is retried on
+    another model instead of failing the run.
+    """
+
+    def __init__(self, model: str = config.JUDGE_MODEL):
+        import anthropic
+
+        self.client = anthropic.Anthropic()
+        self.name = model
+
+    def generate(self, conversations, max_new_tokens=1024, temperature=0.0):
+        outs = []
+        for msgs in conversations:
+            system = "\n\n".join(m["content"] for m in msgs if m["role"] == "system")
+            rest = [m for m in msgs if m["role"] != "system"]
+            kw = {"system": system} if system else {}
+            resp = self.client.beta.messages.create(
+                model=self.name,
+                max_tokens=max(max_new_tokens, 1024),
+                messages=rest,
+                betas=["server-side-fallback-2026-07-01"],
+                fallbacks="default",
+                **kw,
+            )
+            if resp.stop_reason == "refusal":
+                outs.append("")
+                continue
+            outs.append("".join(b.text for b in resp.content if b.type == "text").strip())
+        return outs
+
+
+class ScriptedLLM(ChatLLM):
+    """Returns `fn(messages)` for each conversation. For tests and pipeline dry runs."""
+
+    name = "scripted"
+
+    def __init__(self, fn: Optional[Callable[[List[Message]], str]] = None):
+        self.fn = fn or (lambda msgs: "A")
+
+    def generate(self, conversations, max_new_tokens=256, temperature=0.0):
+        return [self.fn(m) for m in conversations]
+
+
+def build_llm(backend: str, **kw) -> ChatLLM:
+    if backend == "hf":
+        return HFChatLLM(**kw)
+    if backend == "anthropic":
+        return AnthropicChatLLM(**kw)
+    if backend == "scripted":
+        return ScriptedLLM()
+    raise ValueError(f"unknown backend {backend!r}")

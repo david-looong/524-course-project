@@ -1,0 +1,28 @@
+{
+ "retriever": "bm25",
+ "chunking": "window",
+ "n_chunks": 6730,
+ "n_questions": 500,
+ "query_choices": true,
+ "recall@1": {
+  "mean": 0.622,
+  "lo": 0.58,
+  "hi": 0.664
+ },
+ "recall@3": {
+  "mean": 0.786,
+  "lo": 0.746,
+  "hi": 0.818
+ },
+ "recall@5": {
+  "mean": 0.852,
+  "lo": 0.82,
+  "hi": 0.882
+ },
+ "recall@10": {
+  "mean": 0.904,
+  "lo": 0.878,
+  "hi": 0.928
+ },
+ "mrr": 0.7190793650793649
+}

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tutor_rag"
+version = "0.1.0"
+description = "COSC 524 course project: a retrieval-augmented tutor over TQA course material"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]

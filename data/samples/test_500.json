@@ -1,0 +1,7080 @@
+[
+ {
+  "qid": "NDQ_000002",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Why do scientists call the Big Bang a theory?",
+  "choices": {
+   "a": "It is probably unlikely and therefore not a fact.",
+   "b": "A very well respected scientist proved it to be true.",
+   "c": "Many scientists have agreed upon this explanation after repeated experiments and models have shown it",
+   "d": "All possible answers to a scientific idea are called theories."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_000003",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The data collected in an experiment should always be",
+  "choices": {
+   "a": "labeled.",
+   "b": "recorded.",
+   "c": "reported.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_000004",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following is not a scientific model?",
+  "choices": {
+   "a": "A cross section of an apple that mimics the layers of the Earth.",
+   "b": "A chart with nutritional information about food we eat.",
+   "c": "A computer simulation that can show what will happen to algae in a pond over 10 years given conditions",
+   "d": "An explanation for the extinction of the dinosaurs that takes into account volcanic activity, climate, space"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000010",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Conclusions in an experiment",
+  "choices": {
+   "a": "Improve with greater and more accurate dat.",
+   "b": "Often lead a researcher to new scientific questions",
+   "c": "Can agree or disagree with the hypothesis.",
+   "d": "All of the above."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_000020",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The scientific method is used to answer any question that one can think of.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000037",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A scientific hypothesis is useful only if it is proven to be true.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000039",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A scientific investigation always begins with a theory.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000040",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "An example of a scientific hypothesis is that angels dance on the head of a pin.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000041",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "An example of a scientific theory is the theory of plate tectonics.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000042",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A globe is a physical model of planet Earth.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000044",
+  "lesson_id": "L_0001",
+  "lesson_name": "the nature of science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "You should wear a hoodie to protect your hair when you work in a science lab.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000141",
+  "lesson_id": "L_0005",
+  "lesson_name": "erosion and deposition by wind",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Particles that the wind moves by traction stay on the ground.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000147",
+  "lesson_id": "L_0005",
+  "lesson_name": "erosion and deposition by wind",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Wind erosion can be reduced by planting rows of trees around fields.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000148",
+  "lesson_id": "L_0005",
+  "lesson_name": "erosion and deposition by wind",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Fences are used to help prevent erosion of sand dunes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000156",
+  "lesson_id": "L_0005",
+  "lesson_name": "erosion and deposition by wind",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Wind drops the sediment it is carrying when it",
+  "choices": {
+   "a": "slows down.",
+   "b": "is very moist.",
+   "c": "arrives at a beach.",
+   "d": "reaches a certain altitude."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000160",
+  "lesson_id": "L_0005",
+  "lesson_name": "erosion and deposition by wind",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Loess deposits consist of",
+  "choices": {
+   "a": "sand and silt.",
+   "b": "silt and clay.",
+   "c": "clay and gravel.",
+   "d": "gravel and san"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000477",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The Cambrian is best known for",
+  "choices": {
+   "a": "a huge mass extinction",
+   "b": "the swamps that produced massive coal deposits",
+   "c": "an incredible increase in the number of species",
+   "d": "the origin of life"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_000501",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "More than a million species are known to live on Earth today.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000502",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Almost all existing species have now been discovered.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000503",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All organisms have a unique set of traits.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000506",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All organisms alive today evolved from earlier life forms.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000513",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which answer best completes the following sentence? Adaptations help an organism survive ...",
+  "choices": {
+   "a": "without new mutations.",
+   "b": "in a specific environment.",
+   "c": "during a given geologic eon.",
+   "d": "in any ecosystem on Earth."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000514",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Cacti have traits that help them survive in a",
+  "choices": {
+   "a": "tropical rainforest.",
+   "b": "very cold climate.",
+   "c": "desert.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_000517",
+  "lesson_id": "L_0013",
+  "lesson_name": "history of earths life forms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about the Cambrian Period is false?",
+  "choices": {
+   "a": "It began about 540 million years ago.",
+   "b": "It had a warm, humid tropical climate.",
+   "c": "It had an explosion of living things.",
+   "d": "It ended with the Permian mass extinction."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_000947",
+  "lesson_id": "L_0024",
+  "lesson_name": "air movement",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Rising air creates an area of",
+  "choices": {
+   "a": "high pressure on the surface.",
+   "b": "low pressure near the ground.",
+   "c": "high wind in the stratosphere.",
+   "d": "low temperature close to the surface."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000948",
+  "lesson_id": "L_0024",
+  "lesson_name": "air movement",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A low pressure zone forms where",
+  "choices": {
+   "a": "warm air rises",
+   "b": "cold air rises",
+   "c": "water evaporates",
+   "d": "cold and warm air rapidly mix"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000951",
+  "lesson_id": "L_0024",
+  "lesson_name": "air movement",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Examples of local winds include",
+  "choices": {
+   "a": "easterlies.",
+   "b": "westerlies.",
+   "c": "monsoons.",
+   "d": "trade winds."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_000969",
+  "lesson_id": "L_0024",
+  "lesson_name": "air movement",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Cool air sinking creates a high pressure zone at the ground.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_000978",
+  "lesson_id": "L_0024",
+  "lesson_name": "air movement",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Land breezes blow when the land is warmer than the ocean.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_000983",
+  "lesson_id": "L_0024",
+  "lesson_name": "air movement",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The strongest jet streams are the polar jets.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001025",
+  "lesson_id": "L_0026",
+  "lesson_name": "changing weather",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A warm front occurs when",
+  "choices": {
+   "a": "a cold air mass slides over a warm air mass",
+   "b": "a warm air mass slides over a cold air mass",
+   "c": "two warm air masses meet",
+   "d": "two cold air masses meet"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001030",
+  "lesson_id": "L_0026",
+  "lesson_name": "changing weather",
+  "split": "test",
+  "kind": "mc",
+  "stem": "After a cold front passes, the cold air mass is over you and you can expect",
+  "choices": {
+   "a": "thunderstorms or snow showers",
+   "b": "a squall line passing overhead",
+   "c": "cold weather and clear or partly cloudy skies",
+   "d": "tornadoes and thunderstorms"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_001045",
+  "lesson_id": "L_0026",
+  "lesson_name": "changing weather",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Fronts usually have fair weather.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001051",
+  "lesson_id": "L_0026",
+  "lesson_name": "changing weather",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A front is the meeting of two air masses that have different densities and do not easily mix.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001054",
+  "lesson_id": "L_0026",
+  "lesson_name": "changing weather",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Cyclones bring fair, dry weather.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001070",
+  "lesson_id": "L_0027",
+  "lesson_name": "storms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A strong thunderstorm may have",
+  "choices": {
+   "a": "heavy rain.",
+   "b": "high winds.",
+   "c": "hail.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_001077",
+  "lesson_id": "L_0027",
+  "lesson_name": "storms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Hurricanes form over",
+  "choices": {
+   "a": "Florid",
+   "b": "coastal states.",
+   "c": "South America.",
+   "d": "warm ocean water."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_001087",
+  "lesson_id": "L_0027",
+  "lesson_name": "storms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Thunder is caused by clouds rubbing together.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001089",
+  "lesson_id": "L_0027",
+  "lesson_name": "storms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Severe thunderstorms may produce tornadoes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001091",
+  "lesson_id": "L_0027",
+  "lesson_name": "storms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Tornadoes may be hundreds of kilometers wide.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001098",
+  "lesson_id": "L_0027",
+  "lesson_name": "storms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "If there were no thunderstorms in Kansas, there would be no tornadoes there either.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001121",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "mc",
+  "stem": "To get a picture of a storm, meteorologists use",
+  "choices": {
+   "a": "satellites",
+   "b": "weather maps",
+   "c": "radar",
+   "d": "none of these"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001122",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "mc",
+  "stem": "To create a weather model, scientists",
+  "choices": {
+   "a": "compile weather data",
+   "b": "put the data into a computer",
+   "c": "analyze the data",
+   "d": "all of these"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_001125",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Humidity is measured by a",
+  "choices": {
+   "a": "anemometer",
+   "b": "rain gauge",
+   "c": "hydrometer",
+   "d": "none of these"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_001143",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All weather data is collected using computerized devices.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001150",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Weather data are collected in the atmosphere by",
+  "choices": {
+   "a": "radar.",
+   "b": "satellites.",
+   "c": "balloons.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_001158",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Weather predictions have become more accurate in recent decades.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001160",
+  "lesson_id": "L_0028",
+  "lesson_name": "weather forecasting",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A weather map always shows temperature and precipitation.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001162",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The most solar radiation over a year strikes",
+  "choices": {
+   "a": "the north and south pole",
+   "b": "the tropic of cancer and tropic of capricorn",
+   "c": "the equator",
+   "d": "the north pole"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_001166",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The prevailing winds are",
+  "choices": {
+   "a": "where air in the circulation cells ascends or descends.",
+   "b": "affected by local climate.",
+   "c": "the ground level portion of one of the circulation cells.",
+   "d": "all of these."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_001183",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "In the polar regions, a lot of sunlight reflects back into space.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001186",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The most snowfall is at the poles.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001188",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Precipitation falls on mountains because air cools and can hold less moisture at higher elevations.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001189",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The latitude of a region affects how much solar radiation it receives.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001194",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "mc",
+  "stem": "In most of the U.S., air masses usually move from",
+  "choices": {
+   "a": "northeast to southwest.",
+   "b": "southwest to northeast.",
+   "c": "north to south.",
+   "d": "south to north."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001198",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Ice and snow absorb a lot of sunlight.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001204",
+  "lesson_id": "L_0029",
+  "lesson_name": "climate and its causes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Ocean currents always bring warm water to cold regions.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001302",
+  "lesson_id": "L_0032",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following is NOT a habitat?",
+  "choices": {
+   "a": "A hole in a cactus",
+   "b": "Under a leaf in a forest",
+   "c": "Within the intestines of a shark",
+   "d": "All of the above are habitats"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_001329",
+  "lesson_id": "L_0032",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All ecosystems have living things that play the same basic roles.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_001339",
+  "lesson_id": "L_0032",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which grouping includes only members of the same species?",
+  "choices": {
+   "a": "ecosystem",
+   "b": "population",
+   "c": "community",
+   "d": "none of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_001340",
+  "lesson_id": "L_0032",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Producers make food by",
+  "choices": {
+   "a": "photosynthesis.",
+   "b": "decomposition.",
+   "c": "chemosynthesis.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003802",
+  "lesson_id": "L_0093",
+  "lesson_name": "air masses",
+  "split": "test",
+  "kind": "mc",
+  "stem": "air masses form primarily in",
+  "choices": {
+   "a": "high pressure, temperate zones.",
+   "b": "low pressure, polar and tropical zones.",
+   "c": "high pressure, polar and tropical zones.",
+   "d": "low pressure, temperate zones."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003805",
+  "lesson_id": "L_0093",
+  "lesson_name": "air masses",
+  "split": "test",
+  "kind": "tf",
+  "stem": "cold air masses tend to flow toward the poles and warm air masses tend to flow toward the equator.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003807",
+  "lesson_id": "L_0093",
+  "lesson_name": "air masses",
+  "split": "test",
+  "kind": "mc",
+  "stem": "temperate zones tend to have interesting weather because",
+  "choices": {
+   "a": "air masses form over them.",
+   "b": "air masses with different characteristics move over them.",
+   "c": "1000 km",
+   "d": "1600 km"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003871",
+  "lesson_id": "L_0100",
+  "lesson_name": "biological communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "all the individuals of a single species that live together in a particular location are a(n)",
+  "choices": {
+   "a": "ecosystem",
+   "b": "habitat",
+   "c": "community",
+   "d": "population"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003874",
+  "lesson_id": "L_0100",
+  "lesson_name": "biological communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "all the populations that live together in a particular location are a(n)",
+  "choices": {
+   "a": "ecosystem",
+   "b": "habitat",
+   "c": "community",
+   "d": "system"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003877",
+  "lesson_id": "L_0100",
+  "lesson_name": "biological communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a habitat is",
+  "choices": {
+   "a": "the individuals of a single species that exist together in a time and place.",
+   "b": "where an organism lives.",
+   "c": "the living organisms in a community and the nonliving things they need.",
+   "d": "all of these."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_003882",
+  "lesson_id": "L_0101",
+  "lesson_name": "blizzards",
+  "split": "test",
+  "kind": "mc",
+  "stem": "blizzards are usually part of a ___________________.",
+  "choices": {
+   "a": "hurricane",
+   "b": "squall line",
+   "c": "mid-latitude cyclone",
+   "d": "tornado"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_003883",
+  "lesson_id": "L_0101",
+  "lesson_name": "blizzards",
+  "split": "test",
+  "kind": "tf",
+  "stem": "blizzards happen when cold northern air contacts warmer semitropical air.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003886",
+  "lesson_id": "L_0101",
+  "lesson_name": "blizzards",
+  "split": "test",
+  "kind": "tf",
+  "stem": "when a moisture-filled air mass moves over very cold land it is very unstable and a tremendous amount of snow will fall.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003890",
+  "lesson_id": "L_0101",
+  "lesson_name": "blizzards",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a blizzard is different from a snowstorm because it",
+  "choices": {
+   "a": "is colder.",
+   "b": "has stronger winds.",
+   "c": "has so much snow that visibility is severely restricted.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_003893",
+  "lesson_id": "L_0102",
+  "lesson_name": "branches of earth science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "weather predictions have become much more accurate in recent years due to radar and satellites.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_003895",
+  "lesson_id": "L_0102",
+  "lesson_name": "branches of earth science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "included in the science of __________ is how weather affects the ocean; included in the science of __________ is how the ocean affects climate.",
+  "choices": {
+   "a": "climatology; meteorology",
+   "b": "meteorology; meteorology",
+   "c": "climatology; climatology",
+   "d": "meteorology; climatology"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004020",
+  "lesson_id": "L_0115",
+  "lesson_name": "collecting weather data",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a ________________ measures air pressure.",
+  "choices": {
+   "a": "thermometer",
+   "b": "barometer",
+   "c": "radiosonde",
+   "d": "radar"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004021",
+  "lesson_id": "L_0115",
+  "lesson_name": "collecting weather data",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a weather forecast takes into account",
+  "choices": {
+   "a": "air temperature.",
+   "b": "air pressure.",
+   "c": "humidity.",
+   "d": "all of the above."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004130",
+  "lesson_id": "L_0126",
+  "lesson_name": "development of theories",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a theory",
+  "choices": {
+   "a": "has major inconsistencies",
+   "b": "must be tested and have no significant evidence against it",
+   "c": "is not reliable",
+   "d": "has conflicting data"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004132",
+  "lesson_id": "L_0126",
+  "lesson_name": "development of theories",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a law is an explanation of why something happens.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004368",
+  "lesson_id": "L_0149",
+  "lesson_name": "effect of continental position on climate",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why is the ocean off of san francisco cooler than the ocean off of virginia beach?",
+  "choices": {
+   "a": "the california current and upwelling cool down the california coast.",
+   "b": "the gulf stream warms up the eastern seaboard.",
+   "c": "the pacific ocean is much cooler than the atlantic ocean.",
+   "d": "a & b"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004392",
+  "lesson_id": "L_0152",
+  "lesson_name": "effects of air pollution on the environment",
+  "split": "test",
+  "kind": "tf",
+  "stem": "particulates in the air may reduce photosynthesis.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004395",
+  "lesson_id": "L_0152",
+  "lesson_name": "effects of air pollution on the environment",
+  "split": "test",
+  "kind": "mc",
+  "stem": "increased particulates in the air may",
+  "choices": {
+   "a": "increase precipitation.",
+   "b": "decrease precipitation.",
+   "c": "create a whitish grey pollutant haze.",
+   "d": "create a blue pollutant haze."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004473",
+  "lesson_id": "L_0160",
+  "lesson_name": "evolution plate tectonics and climate change",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the mechanism for evolution where traits are favored causing change in species.",
+  "choices": {
+   "a": "evolution",
+   "b": "natural selection",
+   "c": "tectonics",
+   "d": "climate change"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004474",
+  "lesson_id": "L_0160",
+  "lesson_name": "evolution plate tectonics and climate change",
+  "split": "test",
+  "kind": "mc",
+  "stem": "natural selection favored the dark peppered moth when the industrial revolution made the environment grayer. what theory explains this phenomenon?",
+  "choices": {
+   "a": "evolution",
+   "b": "plate tectonics",
+   "c": "climate change",
+   "d": "continental drift"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004476",
+  "lesson_id": "L_0160",
+  "lesson_name": "evolution plate tectonics and climate change",
+  "split": "test",
+  "kind": "tf",
+  "stem": "theories can never be tested because they are solid.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004519",
+  "lesson_id": "L_0164",
+  "lesson_name": "extinction and radiation of life",
+  "split": "test",
+  "kind": "mc",
+  "stem": "after the dinosaurs went extinct, what happened to mammals?",
+  "choices": {
+   "a": "different species evolved into niches previously filled by reptiles.",
+   "b": "they underwent adaptive radiation.",
+   "c": "they became the dominant life form.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_004695",
+  "lesson_id": "L_0182",
+  "lesson_name": "global wind belts",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the variable weather of much of north america and europe is caused by",
+  "choices": {
+   "a": "the meeting of warm moist air from the south and cold, dry air from the north.",
+   "b": "the meeting of warm dry air from the south and cold wet air from the north.",
+   "c": "the meeting of the polar jet stream and the sub-tropical jet stream.",
+   "d": "the meeting of the sub-tropical jet stream and the tropical jet stream."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004803",
+  "lesson_id": "L_0193",
+  "lesson_name": "history of cenozoic life",
+  "split": "test",
+  "kind": "mc",
+  "stem": "mammals are so well adapted to the environment that they can",
+  "choices": {
+   "a": "outcompete reptiles on land and birds in the air.",
+   "b": "stay warm with fur or features.",
+   "c": "swim, fly, run, and walk for transportation.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004811",
+  "lesson_id": "L_0194",
+  "lesson_name": "history of mesozoic life",
+  "split": "test",
+  "kind": "tf",
+  "stem": "there was more oxygen in the mesozoic atmosphere than there is today.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_004822",
+  "lesson_id": "L_0195",
+  "lesson_name": "history of paleozoic life",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the cambrian saw a tremendous diversification in life forms because",
+  "choices": {
+   "a": "marine regressions opened up many habitats on land.",
+   "b": "competition with the ediacara fauna caused rapid evolution of cambrian organisms.",
+   "c": "the extent of shallow seas opened up many marine habitats.",
+   "d": "all of these."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_004823",
+  "lesson_id": "L_0195",
+  "lesson_name": "history of paleozoic life",
+  "split": "test",
+  "kind": "mc",
+  "stem": "most of the fossil fuels we burn today originated in __________ swamps, dominated by __________ plants.",
+  "choices": {
+   "a": "cambrian; flowering plants.",
+   "b": "carboniferous; seed-bearing",
+   "c": "carboniferous; flowering",
+   "d": "cambrian; seed-bearing"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004825",
+  "lesson_id": "L_0195",
+  "lesson_name": "history of paleozoic life",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the only mass extinction in the paleozoic was the one at the end of the permian period.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004828",
+  "lesson_id": "L_0195",
+  "lesson_name": "history of paleozoic life",
+  "split": "test",
+  "kind": "mc",
+  "stem": "in the end-of-permian mass extinction",
+  "choices": {
+   "a": "about 55% of marine organisms went extinct.",
+   "b": "species composed of calcium carbonate went extinct at a greater rate than others.",
+   "c": "about 35% of terrestrial vertebrate species went extinct.",
+   "d": "all of these."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_004829",
+  "lesson_id": "L_0195",
+  "lesson_name": "history of paleozoic life",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the organisms that died off in the greatest mass extinction in earth history all died within days or weeks.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005060",
+  "lesson_id": "L_0219",
+  "lesson_name": "local winds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the most important thing to remember about winds is that they blow",
+  "choices": {
+   "a": "from low pressure cells to high pressure cells.",
+   "b": "from high pressure cells to low pressure cells.",
+   "c": "from west to east.",
+   "d": "with the global wind belts."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005266",
+  "lesson_id": "L_0239",
+  "lesson_name": "mid latitude cyclones",
+  "split": "test",
+  "kind": "tf",
+  "stem": "in the southern hemisphere a cyclone would rotate clockwise.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005322",
+  "lesson_id": "L_0245",
+  "lesson_name": "modern biodiversity",
+  "split": "test",
+  "kind": "tf",
+  "stem": "each organism is adapted to survive in a specific environment.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005325",
+  "lesson_id": "L_0245",
+  "lesson_name": "modern biodiversity",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is true?",
+  "choices": {
+   "a": "about 1 million species are currently alive on earth.",
+   "b": "about 1 million species are estimated to exist but not have been discovered.",
+   "c": "the amount of biodiversity decreased through earth history.",
+   "d": "all of the above."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005410",
+  "lesson_id": "L_0254",
+  "lesson_name": "observations and experiments",
+  "split": "test",
+  "kind": "mc",
+  "stem": "to test a hypothesis, we can",
+  "choices": {
+   "a": "figure out what we believe to be true.",
+   "b": "do experiments with multiple independent variables.",
+   "c": "gather data using scientific method.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_005411",
+  "lesson_id": "L_0254",
+  "lesson_name": "observations and experiments",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which tools do scientists use to observe other planets?",
+  "choices": {
+   "a": "satellites",
+   "b": "microscopes",
+   "c": "magnifying glasses",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005417",
+  "lesson_id": "L_0254",
+  "lesson_name": "observations and experiments",
+  "split": "test",
+  "kind": "mc",
+  "stem": "if i want to do an experiment to test whether vitamin c helps prevent colds, the control group must",
+  "choices": {
+   "a": "get double the dose of vitamin c",
+   "b": "get half the dose of vitamin c",
+   "c": "get vitamin c every other day",
+   "d": "not be given vitamin c"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005630",
+  "lesson_id": "L_0275",
+  "lesson_name": "predicting weather",
+  "split": "test",
+  "kind": "tf",
+  "stem": "weather getting projected further into the future because we have more and better data and supercomputers to do the modeling.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005634",
+  "lesson_id": "L_0276",
+  "lesson_name": "pressure and density of the atmosphere",
+  "split": "test",
+  "kind": "mc",
+  "stem": "your ears pop when you ascend in an airplane because",
+  "choices": {
+   "a": "your inner ear holds air at higher atmospheric pressure than the air outside your ear.",
+   "b": "the air inside your ear is pushed through to equalize the pressure.",
+   "c": "your inner ear holds air at a lower atmospheric pressure than the air outside your ear.",
+   "d": "a & b"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_005771",
+  "lesson_id": "L_0290",
+  "lesson_name": "roles in an ecosystem",
+  "split": "test",
+  "kind": "tf",
+  "stem": "coral have a symbiotic relationship with zooxanthellae in which the coral provide food and the zooxanthellae provide a safe home.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005780",
+  "lesson_id": "L_0290",
+  "lesson_name": "roles in an ecosystem",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a tapeworm living in the stomach of a human is a type of which symbiosis:",
+  "choices": {
+   "a": "commensalism",
+   "b": "mutualism",
+   "c": "parasitism",
+   "d": "both a and b"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_005831",
+  "lesson_id": "L_0296",
+  "lesson_name": "scientific community",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a hypothesis will not be fully accepted unless it is supported by nearly all scientists.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_005851",
+  "lesson_id": "L_0298",
+  "lesson_name": "scientific method",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the scientific method is a linear process with one step leading to another in the same way each time.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_005852",
+  "lesson_id": "L_0298",
+  "lesson_name": "scientific method",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of these is a good scientific question?",
+  "choices": {
+   "a": "what happens when we die?",
+   "b": "is shailene woodley a good actress?",
+   "c": "would your best friend enjoy being a lawyer or a flight attendant more?",
+   "d": "do humans and chimpanzees share a common ancestor?"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006124",
+  "lesson_id": "L_0325",
+  "lesson_name": "temperature of the atmosphere",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why does warm air rise?",
+  "choices": {
+   "a": "cool gas molecules move less and take up more space so they become less dense.",
+   "b": "the higher pressure on air at sea level pushes it up higher in the atmosphere.",
+   "c": "the temperature gradient of warm air is higher than that of cold air.",
+   "d": "warm gas molecules move more and take up more space so they become less dense."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006125",
+  "lesson_id": "L_0325",
+  "lesson_name": "temperature of the atmosphere",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which layer does the weather occur in?",
+  "choices": {
+   "a": "troposphere",
+   "b": "stratosphere",
+   "c": "mesosphere",
+   "d": "thermosphere"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006200",
+  "lesson_id": "L_0332",
+  "lesson_name": "tornadoes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "when a tornado warning is issued it accurately tells when and where the tornado will hit.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006265",
+  "lesson_id": "L_0339",
+  "lesson_name": "types of marine organisms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "nearly all marine invertebrates have hard shells for protection.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006268",
+  "lesson_id": "L_0339",
+  "lesson_name": "types of marine organisms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "most marine organisms live",
+  "choices": {
+   "a": "in the photic zone.",
+   "b": "close to shore.",
+   "c": "in the deep sea.",
+   "d": "in the middle depths."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006270",
+  "lesson_id": "L_0339",
+  "lesson_name": "types of marine organisms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what adaptations do fish have for life in the oceans?",
+  "choices": {
+   "a": "they have a swim bladder for changing depth.",
+   "b": "they are ectotherms so they are the same temperature as the water.",
+   "c": "they have gills for extracting oxygen from the water.",
+   "d": "all of these."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006394",
+  "lesson_id": "L_0352",
+  "lesson_name": "weather fronts",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a stationary front will",
+  "choices": {
+   "a": "remain in place until another front pushes it out of the way.",
+   "b": "decrease in density and move by rising over a barrier.",
+   "c": "break apart after several days.",
+   "d": "remain in place until its barrier erodes away."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006395",
+  "lesson_id": "L_0352",
+  "lesson_name": "weather fronts",
+  "split": "test",
+  "kind": "tf",
+  "stem": "in a stationary front, winds blow parallel to the front but in opposite directions.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006397",
+  "lesson_id": "L_0352",
+  "lesson_name": "weather fronts",
+  "split": "test",
+  "kind": "mc",
+  "stem": "if a cold front occurred in the spring, this type of weather would occur.",
+  "choices": {
+   "a": "thunderstorms",
+   "b": "strong rain",
+   "c": "snow",
+   "d": "strong winds"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006402",
+  "lesson_id": "L_0353",
+  "lesson_name": "weather maps",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is not shown graphically on a weather map?",
+  "choices": {
+   "a": "height of cloud base",
+   "b": "amount of precipitation in the last 6 hours",
+   "c": "cloud type",
+   "d": "barometric pressure at the elevation of each location"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006405",
+  "lesson_id": "L_0353",
+  "lesson_name": "weather maps",
+  "split": "test",
+  "kind": "mc",
+  "stem": "isotachs can be used to locate",
+  "choices": {
+   "a": "thunderstorms",
+   "b": "jet streams",
+   "c": "temperature gradients",
+   "d": "droughts"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006408",
+  "lesson_id": "L_0353",
+  "lesson_name": "weather maps",
+  "split": "test",
+  "kind": "mc",
+  "stem": "where isotherms indicate a steep gradient, there is likely to be",
+  "choices": {
+   "a": "a tornado",
+   "b": "precipitation",
+   "c": "a front",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006409",
+  "lesson_id": "L_0353",
+  "lesson_name": "weather maps",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a zone of low barometric pressure may have a value of 1009, while a zone of high pressure may be around 1032.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006421",
+  "lesson_id": "L_0354",
+  "lesson_name": "weather versus climate",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the most important factor determining the climate of a region is",
+  "choices": {
+   "a": "the average amount of precipitation it gets over a year.",
+   "b": "the amount of solar radiation it gets.",
+   "c": "the average air temperature over a year.",
+   "d": "the amount of wind it gets and where the wind comes from."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006442",
+  "lesson_id": "L_0357",
+  "lesson_name": "wind power",
+  "split": "test",
+  "kind": "mc",
+  "stem": "air moving by _______________ creates wind.",
+  "choices": {
+   "a": "radiation",
+   "b": "convection",
+   "c": "conduction",
+   "d": "gravity"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006451",
+  "lesson_id": "L_0357",
+  "lesson_name": "wind power",
+  "split": "test",
+  "kind": "tf",
+  "stem": "wind power is the fastest growing renewable energy source in the world.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006467",
+  "lesson_id": "L_0359",
+  "lesson_name": "scientific ways of thinking",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following is the best example of doing science?",
+  "choices": {
+   "a": "memorizing the processes of the water cycle",
+   "b": "learning how to identify trees from their leaves",
+   "c": "learning the names of all the bones in the human body",
+   "d": "making observations of wildlife while hiking in the woods"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006469",
+  "lesson_id": "L_0359",
+  "lesson_name": "scientific ways of thinking",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Scientists must have an open mind because scientific knowledge is always",
+  "choices": {
+   "a": "hard to understand.",
+   "b": "controversial.",
+   "c": "theoretical.",
+   "d": "evolving."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006470",
+  "lesson_id": "L_0359",
+  "lesson_name": "scientific ways of thinking",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A scientist develops a new idea based on her observations of nature. What should she do next?",
+  "choices": {
+   "a": "think of a way to test the idea",
+   "b": "claim that she has discovered a new theory",
+   "c": "reject any evidence that conflicts with the idea",
+   "d": "look only for evidence that supports the idea"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006500",
+  "lesson_id": "L_0359",
+  "lesson_name": "scientific ways of thinking",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__________Once an idea becomes a scientific theory, it can never be rejected or changed.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006504",
+  "lesson_id": "L_0359",
+  "lesson_name": "scientific ways of thinking",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__________A questioning attitude is part of what it means to think like a scientist.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006505",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "How many species of living things are alive on Earth today?",
+  "choices": {
+   "a": "100 500",
+   "b": "1,000 500,000",
+   "c": "500,000 1,000,000",
+   "d": "more than 1,000,000"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006506",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All organisms have",
+  "choices": {
+   "a": "at least one cell.",
+   "b": "multiple cells.",
+   "c": "red blood cells.",
+   "d": "white blood cells."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006507",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The type of life scientist who studies fossils and evolution is a(n)",
+  "choices": {
+   "a": "entomologist.",
+   "b": "epidemiologist.",
+   "c": "paleontologist.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006508",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Microbiology is the study of organisms such as",
+  "choices": {
+   "a": "plants.",
+   "b": "animals.",
+   "c": "bacteria.",
+   "d": "insects."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006509",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Theories basic to all of the life sciences include the",
+  "choices": {
+   "a": "cell theory.",
+   "b": "theory of evolution by natural selection.",
+   "c": "germ theory of disease.",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006510",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "An example of basic science research is",
+  "choices": {
+   "a": "studying yeast cells to learn how they divide.",
+   "b": "researching materials to make stronger cars.",
+   "c": "studying rain forest plants to find medical drugs.",
+   "d": "developing artificial drugs to treat cancer."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006511",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The aim of applied scientific research is best stated as",
+  "choices": {
+   "a": "finding solutions to practical problems.",
+   "b": "discovering new scientific knowledge.",
+   "c": "developing a better understanding of the natural world.",
+   "d": "providing knowledge for basic science research."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006522",
+  "lesson_id": "L_0360",
+  "lesson_name": "what is life science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__________Physiology is the study of the interactions of organisms with each other and their environment.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006533",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A scientific investigation follows a general plan referred to as the scientific",
+  "choices": {
+   "a": "rule.",
+   "b": "method.",
+   "c": "regulation.",
+   "d": "flow chart."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006535",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Observations can be made with the sense(s) of",
+  "choices": {
+   "a": "sight",
+   "b": "hearing",
+   "c": "touch",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006536",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A scientific hypothesis must be",
+  "choices": {
+   "a": "true.",
+   "b": "false.",
+   "c": "tested.",
+   "d": "testable."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006544",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "mc",
+  "stem": "If the results of an experiment agree with the predicted outcome, they",
+  "choices": {
+   "a": "prove that the hypothesis is a theory.",
+   "b": "provide support for the hypothesis.",
+   "c": "prove that the hypothesis is false.",
+   "d": "two of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006546",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Methods used by scientists to communicate the results of their research include",
+  "choices": {
+   "a": "presenting posters.",
+   "b": "reading papers.",
+   "c": "publishing papers.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006547",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__________An experiment investigates the effects of the dependent variable on the independent variable.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006559",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__________You could apply the scientific method to answering a question in your daily life.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006560",
+  "lesson_id": "L_0361",
+  "lesson_name": "the scientific method",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Scientists may use posters to communicate with each other about their research.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006634",
+  "lesson_id": "L_0363",
+  "lesson_name": "safety in life science research",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__________Fieldwork is any research that is carried out in an open field.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006643",
+  "lesson_id": "L_0363",
+  "lesson_name": "safety in life science research",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following is not a proper lab safety rule?",
+  "choices": {
+   "a": "If you work in the lab alone, let someone know where you are.",
+   "b": "Fan vapors toward your nose rather than smelling them directly.",
+   "c": "Always add acid to water, never the other way around.",
+   "d": "leave it on the counter"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006652",
+  "lesson_id": "L_0364",
+  "lesson_name": "introduction to plants",
+  "split": "test",
+  "kind": "tf",
+  "stem": "________Each plant organ generally contains just one of the major types of plant tissues.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006657",
+  "lesson_id": "L_0364",
+  "lesson_name": "introduction to plants",
+  "split": "test",
+  "kind": "tf",
+  "stem": "________After plant cells become specialized, they can no longer divide.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006659",
+  "lesson_id": "L_0364",
+  "lesson_name": "introduction to plants",
+  "split": "test",
+  "kind": "tf",
+  "stem": "________Most modern plants spend the majority of their life in the haploid generation.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006683",
+  "lesson_id": "L_0364",
+  "lesson_name": "introduction to plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Cuticle in plants is secreted by cells of",
+  "choices": {
+   "a": "ground tissue",
+   "b": "meristem",
+   "c": "dermal tissue",
+   "d": "vascular tissue"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006686",
+  "lesson_id": "L_0364",
+  "lesson_name": "introduction to plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The life cycle of all plants includes",
+  "choices": {
+   "a": "alternation of generations",
+   "b": "sexual and asexual reproduction",
+   "c": "haploid and diploid generations",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006698",
+  "lesson_id": "L_0365",
+  "lesson_name": "evolution and classification of plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Modern nonvascular plants include",
+  "choices": {
+   "a": "ferns",
+   "b": "mosses",
+   "c": "algae",
+   "d": "two of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006706",
+  "lesson_id": "L_0365",
+  "lesson_name": "evolution and classification of plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Having a dominant sporophyte generation was an important adaptation for land plants because a sporophyte",
+  "choices": {
+   "a": "is haploid",
+   "b": "needs less water",
+   "c": "has a back-up copy of each gene",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006714",
+  "lesson_id": "L_0365",
+  "lesson_name": "evolution and classification of plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "What is a function of flower petals?",
+  "choices": {
+   "a": "making seeds",
+   "b": "attracting pollinators",
+   "c": "forming fruits",
+   "d": "producing spores"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006717",
+  "lesson_id": "L_0365",
+  "lesson_name": "evolution and classification of plants",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Modern seed plants are called spermatophytes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006725",
+  "lesson_id": "L_0365",
+  "lesson_name": "evolution and classification of plants",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Plants were the first organisms to colonize Earths land surfaces.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006735",
+  "lesson_id": "L_0366",
+  "lesson_name": "plant responses and special adaptations",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Willow trees produce salicylic acid to",
+  "choices": {
+   "a": "stimulate growth",
+   "b": "stimulate dormancy",
+   "c": "kill bacteria",
+   "d": "warn other plants"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_006743",
+  "lesson_id": "L_0366",
+  "lesson_name": "plant responses and special adaptations",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_A saguaro cactus uses its thick stem to store water.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006754",
+  "lesson_id": "L_0366",
+  "lesson_name": "plant responses and special adaptations",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Aquatic plants must have thick layer of cuticle to waterproof their stems and leaves.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006759",
+  "lesson_id": "L_0366",
+  "lesson_name": "plant responses and special adaptations",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Carnivorous plants do not need sunlight.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006778",
+  "lesson_id": "L_0367",
+  "lesson_name": "what are animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All animals are",
+  "choices": {
+   "a": "eukaryotes",
+   "b": "multicellular",
+   "c": "heterotrophs",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006779",
+  "lesson_id": "L_0367",
+  "lesson_name": "what are animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A caterpillar is a(n)",
+  "choices": {
+   "a": "insect embryo",
+   "b": "insect larva",
+   "c": "adult worm",
+   "d": "juvenile worm"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006782",
+  "lesson_id": "L_0367",
+  "lesson_name": "what are animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following animals are placed in the same phylum as human beings?",
+  "choices": {
+   "a": "earthworms",
+   "b": "sea stars",
+   "c": "spiders",
+   "d": "snakes"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006792",
+  "lesson_id": "L_0367",
+  "lesson_name": "what are animals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Virtually all animals have internal digestion of food.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006798",
+  "lesson_id": "L_0367",
+  "lesson_name": "what are animals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_The larval form of an animal looks just like the adult form except smaller.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006819",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_The earliest animals were aquatic invertebrates.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006820",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Modern animals with just two embryonic cell layers include flatworms.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006822",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following animal traits first evolved in invertebrates?",
+  "choices": {
+   "a": "organs",
+   "b": "mesoderm",
+   "c": "notochord",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_006825",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which animal lacks body symmetry?",
+  "choices": {
+   "a": "sponge",
+   "b": "insect",
+   "c": "jellyfish",
+   "d": "flatworm"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006826",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Body segmentation increases an animals flexibility and range of motion.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_006840",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Some animals lack specialized cells.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006842",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The first type of symmetry to evolve was bilateral symmetry.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_006858",
+  "lesson_id": "L_0368",
+  "lesson_name": "how animals evolved",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A notochord is adaptive because it gives the body",
+  "choices": {
+   "a": "shape",
+   "b": "support",
+   "c": "a place for muscles to attach",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007011",
+  "lesson_id": "L_0372",
+  "lesson_name": "insects and other arthropods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "More than half of all known organisms are insects.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007013",
+  "lesson_id": "L_0372",
+  "lesson_name": "insects and other arthropods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about insect diversity is false?",
+  "choices": {
+   "a": "Insects are the most diverse animals in the world",
+   "b": "More than half of all known organisms are insects",
+   "c": "Most insect species have already been identified",
+   "d": "There may be more than 10 million insect species in the world"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_007021",
+  "lesson_id": "L_0372",
+  "lesson_name": "insects and other arthropods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Arthropods have special breathing organs.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007055",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Some echinoderms live in moist soil.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007061",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "There are only about 25 species of living lancelets.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007063",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_There are about 600 living species of echinoderms.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007066",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "_Chordates have a central nervous system.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007069",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Echinoderms include",
+  "choices": {
+   "a": "sea stars",
+   "b": "sea squirts",
+   "c": "sea urchins",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007070",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Echinoderms can use their tube feet to",
+  "choices": {
+   "a": "stick to surfaces",
+   "b": "pry open shells",
+   "c": "crawl",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007073",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "At least during the embryonic stage, all chordates have",
+  "choices": {
+   "a": "a post-anal tail",
+   "b": "a hollow nerve cord",
+   "c": "pharyngeal slits",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007075",
+  "lesson_id": "L_0373",
+  "lesson_name": "echinoderms and invertebrate chordates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about lancelets is false?",
+  "choices": {
+   "a": "They are chordates",
+   "b": "They are invertebrates",
+   "c": "They lose their notochord as adults",
+   "d": "They are filter feeders as adults"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_007162",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Amphibians were the first vertebrates to evolve",
+  "choices": {
+   "a": "scaly skin",
+   "b": "four legs",
+   "c": "lobe fins",
+   "d": "two of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007181",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The respiratory and reproductive systems of amphibians share a single body cavity.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007182",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Frogs have a larynx that allows them to make sounds.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007185",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Amphibians are oviparous.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007187",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Amphibian parents typically guard their eggs and defend their larvae from predators.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007190",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Amphibians produce amniotic eggs that do not dry out.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007199",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about amphibian reproduction is true?",
+  "choices": {
+   "a": "Most amphibians reproduce asexually as well as sexually",
+   "b": "Fertilization may take place inside or outside the body",
+   "c": "Amphibian embryos develop inside the mothers body",
+   "d": "Amphibians produce amniotic eggs that do not dry out"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007202",
+  "lesson_id": "L_0376",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The only continent where amphibians do not live is",
+  "choices": {
+   "a": "Australia",
+   "b": "Antarctica",
+   "c": "Africa",
+   "d": "South America"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007212",
+  "lesson_id": "L_0377",
+  "lesson_name": "reptiles",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All of the following reptiles may live in water except",
+  "choices": {
+   "a": "snakes",
+   "b": "turtles",
+   "c": "lizards",
+   "d": "alligators"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_007214",
+  "lesson_id": "L_0377",
+  "lesson_name": "reptiles",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which choice correctly matches a reptile with a food it would eat?",
+  "choices": {
+   "a": "snake - grasses",
+   "b": "turtle - leaves",
+   "c": "alligator - algae",
+   "d": "tuatara - fruit"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007226",
+  "lesson_id": "L_0377",
+  "lesson_name": "reptiles",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Reptiles have a circulatory system with a heart that pumps blood.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007233",
+  "lesson_id": "L_0377",
+  "lesson_name": "reptiles",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Tuataras are the least specialized of all living reptiles.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007237",
+  "lesson_id": "L_0377",
+  "lesson_name": "reptiles",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The only reptile order that includes animals without legs is the",
+  "choices": {
+   "a": "Crocodilia Order",
+   "b": "Sphenodontia Order",
+   "c": "Squamata Order",
+   "d": "Testudines Order"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_007249",
+  "lesson_id": "L_0378",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Birds",
+  "choices": {
+   "a": "have two limbs",
+   "b": "are bipedal",
+   "c": "have two pairs of wings",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007253",
+  "lesson_id": "L_0378",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All birds have",
+  "choices": {
+   "a": "a beak",
+   "b": "feathers",
+   "c": "air sacs",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007262",
+  "lesson_id": "L_0378",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The largest bird is about 2 meters tall.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007271",
+  "lesson_id": "L_0378",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Only mother birds take care of the eggs and hatchlings.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007272",
+  "lesson_id": "L_0378",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The vertebrate class with the fewest species is birds.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007276",
+  "lesson_id": "L_0378",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Birds have a relatively large heart and a rapid heart rate.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007295",
+  "lesson_id": "L_0379",
+  "lesson_name": "mammals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Mammals can generate body heat by",
+  "choices": {
+   "a": "producing sweat",
+   "b": "increasing their metabolic rate",
+   "c": "increasing blood flow to the body surface",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007308",
+  "lesson_id": "L_0379",
+  "lesson_name": "mammals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The limbs of most mammals are specialized for a particular way of moving.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007310",
+  "lesson_id": "L_0379",
+  "lesson_name": "mammals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Compared with the cells of other animals, the cells have mammals have more nuclei.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007318",
+  "lesson_id": "L_0379",
+  "lesson_name": "mammals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A female platypus has a cloaca instead of a uterus.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007334",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which animal is not a primate?",
+  "choices": {
+   "a": "vervet",
+   "b": "squirrel monkey",
+   "c": "flying squirrel",
+   "d": "lemur"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_007338",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "For the majority of primates, the most important sense is",
+  "choices": {
+   "a": "hearing",
+   "b": "vision",
+   "c": "smelling",
+   "d": "tasting"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007339",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Humans are the only primates that have color vision.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007340",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Primates have relatively slow rates of development compared with other mammals of a similar size.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007342",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Most modern primates live in trees at least some of the time.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007347",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Human beings are the only primates that can make and use tools.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007358",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Except for human beings, most modern primates live in tropical climates.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007374",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about prosimians is false?",
+  "choices": {
+   "a": "They are generally smaller than other primates",
+   "b": "They are thought to be similar to the earliest primates",
+   "c": "They include New World and Old World monkeys",
+   "d": "There are fewer of them than non-prosimian primates"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_007375",
+  "lesson_id": "L_0380",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "An opposable thumb can be brought into opposition with the",
+  "choices": {
+   "a": "thumb on the opposite hand",
+   "b": "other fingers on the same hand",
+   "c": "wrist above the thumb",
+   "d": "palm of the opposite hand"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007381",
+  "lesson_id": "L_0381",
+  "lesson_name": "understanding animal behavior",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The big advantage of learned behaviors over innate behaviors is that learned behaviors are",
+  "choices": {
+   "a": "longer lasting.",
+   "b": "more flexible.",
+   "c": "less complex.",
+   "d": "two of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007390",
+  "lesson_id": "L_0381",
+  "lesson_name": "understanding animal behavior",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which types of animals have been observed making and using tools to solve problems?",
+  "choices": {
+   "a": "only humans",
+   "b": "only primates",
+   "c": "only mammals",
+   "d": "both mammals and birds"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007405",
+  "lesson_id": "L_0381",
+  "lesson_name": "understanding animal behavior",
+  "split": "test",
+  "kind": "tf",
+  "stem": "When young animals play, they may be learning important skills they will need as adults.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007422",
+  "lesson_id": "L_0382",
+  "lesson_name": "types of animal behavior",
+  "split": "test",
+  "kind": "tf",
+  "stem": "In a honeybee colony, most of the adult bees are drones.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007423",
+  "lesson_id": "L_0382",
+  "lesson_name": "types of animal behavior",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Ants mark a trail to a food source with chemicals so other",
+  "choices": {
+   "a": "ants will stay away from it.",
+   "b": "ants will be able to find it.",
+   "c": "insects will avoid it.",
+   "d": "insects will leave it alone."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007427",
+  "lesson_id": "L_0382",
+  "lesson_name": "types of animal behavior",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Humans communicate with each other using",
+  "choices": {
+   "a": "symbols.",
+   "b": "facial expressions.",
+   "c": "gestures.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007444",
+  "lesson_id": "L_0382",
+  "lesson_name": "types of animal behavior",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Most species of bees and ants are highly social animals.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007459",
+  "lesson_id": "L_0382",
+  "lesson_name": "types of animal behavior",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Social animals include",
+  "choices": {
+   "a": "bees.",
+   "b": "ants.",
+   "c": "wolves.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007681",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following is a proper guideline for using MyPlate?",
+  "choices": {
+   "a": "Fill half of your plate fruits and vegetables.",
+   "b": "Eat only one meal a day.",
+   "c": "Make a third of your grains whole grains.",
+   "d": "Put potato chips in the vegetables group."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007699",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Cheese is placed in the protein food group.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007707",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "There is no food group on MyPlate for foods such as cookies and potato chips.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007709",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The protein food group includes only foods that come from animals.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_007711",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The percent daily values on a nutrition facts label are based on a 2000-Calorie-per-day diet.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007713",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Getting regular exercise may help improve your mood as well as your physical health.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007714",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which two food groups half fill MyPlate?",
+  "choices": {
+   "a": "fruits and vegetables",
+   "b": "grains and dairy",
+   "c": "fruits and protein",
+   "d": "protein and dairy"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_007716",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Guidelines for using MyPlate recommend avoiding",
+  "choices": {
+   "a": "sugary drinks.",
+   "b": "high-sodium foods.",
+   "c": "full-fat milk.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_007720",
+  "lesson_id": "L_0388",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Tools that can help you choose the most nutritious foods and eat balanced meals include",
+  "choices": {
+   "a": "MyPlate.",
+   "b": "nutrition facts labels.",
+   "c": "ingredients lists.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_008593",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Types of community interactions include",
+  "choices": {
+   "a": "predation.",
+   "b": "competition.",
+   "c": "symbiosis.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_008596",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Males in the same population may fight each other for mates. This is an example of",
+  "choices": {
+   "a": "commensalism.",
+   "b": "interspecific competition.",
+   "c": "intraspecific competition.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008600",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Competition can occur",
+  "choices": {
+   "a": "between members of the same species.",
+   "b": "between members of different species.",
+   "c": "over food, water, or space.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_008601",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about parasitism is false?",
+  "choices": {
+   "a": "Parasitism is a symbiotic relationship.",
+   "b": "A parasite generally lives in or on its host.",
+   "c": "The host is not harmed by the relationship.",
+   "d": "Most species of animals are hosts to one or more parasites."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008605",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "mc",
+  "stem": "An example of a commensal relationship is the relationship between",
+  "choices": {
+   "a": "cattle egrets and cattle.",
+   "b": "wolves and moose.",
+   "c": "hookworms and humans.",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008621",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Camouflage is a common adaptation in both predator and prey species.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008622",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A symbiotic relationship may not be beneficial to either species.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_008627",
+  "lesson_id": "L_0411",
+  "lesson_name": "communities",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Predator adaptations help them escape from prey.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_008635",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Matter that is recycled through ecosystems includes",
+  "choices": {
+   "a": "carbon.",
+   "b": "nitrogen.",
+   "c": "water.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_008639",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about ecosystems is false?",
+  "choices": {
+   "a": "Most ecosystems get energy from the sun.",
+   "b": "Ecosystems are units of nature.",
+   "c": "Ecosystems are closed systems.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008644",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which organisms have the most similar niches?",
+  "choices": {
+   "a": "grasses and deer",
+   "b": "wolves and moose",
+   "c": "moose and deer",
+   "d": "frogs and trees"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008659",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Features of a habitat depend mainly on biotic factors.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_008667",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A niche is the role in an ecosystem of a(n)",
+  "choices": {
+   "a": "individual.",
+   "b": "species.",
+   "c": "community.",
+   "d": "none of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_008670",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All of the following are recycled through ecosystems except",
+  "choices": {
+   "a": "energy.",
+   "b": "carbon.",
+   "c": "nitrogen.",
+   "d": "water."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008671",
+  "lesson_id": "L_0412",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "tf",
+  "stem": "An ecosystem is a unit of nature.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008740",
+  "lesson_id": "L_0414",
+  "lesson_name": "flow of energy",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Chemoautotrophs include archaea and certain bacteria.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008742",
+  "lesson_id": "L_0414",
+  "lesson_name": "flow of energy",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Higher trophic levels have less biomass than lower trophic levels.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008747",
+  "lesson_id": "L_0414",
+  "lesson_name": "flow of energy",
+  "split": "test",
+  "kind": "tf",
+  "stem": "There are rarely more than four trophic levels in a food chain or food web.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008759",
+  "lesson_id": "L_0414",
+  "lesson_name": "flow of energy",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All of the following are decomposers except",
+  "choices": {
+   "a": "scavengers.",
+   "b": "detritivores.",
+   "c": "autotrophs.",
+   "d": "saprotrophs."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008816",
+  "lesson_id": "L_0416",
+  "lesson_name": "ecosystem change",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about climax communities is false?",
+  "choices": {
+   "a": "They are stable.",
+   "b": "They rarely occur.",
+   "c": "They are the same for all ecosystems.",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_008827",
+  "lesson_id": "L_0416",
+  "lesson_name": "ecosystem change",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Plants can grow in an area only after soil has formed.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_008835",
+  "lesson_id": "L_0416",
+  "lesson_name": "ecosystem change",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Primary succession occurs more quickly than secondary succession.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_008839",
+  "lesson_id": "L_0416",
+  "lesson_name": "ecosystem change",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which statement about secondary succession is false?",
+  "choices": {
+   "a": "It is faster than primary succession.",
+   "b": "The soil is already in place.",
+   "c": "Pioneer species include plants.",
+   "d": "none of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009003",
+  "lesson_id": "L_0420",
+  "lesson_name": "biodiversity and extinction",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Microorganisms purify water and decompose organic matter.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009004",
+  "lesson_id": "L_0420",
+  "lesson_name": "biodiversity and extinction",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Amphibians are particularly sensitive to environmental toxins because of their permeable skin.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009369",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "mc",
+  "stem": "In Mendels first set of experiments, he",
+  "choices": {
+   "a": "studied two traits at a time",
+   "b": "let the P generation self-pollinate",
+   "c": "experimented with just two generations",
+   "d": "none of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009373",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "mc",
+  "stem": "All of the traits that Mendel studied in pea plants",
+  "choices": {
+   "a": "are easy to observe",
+   "b": "exist in three different forms",
+   "c": "are needed for sexual reproduction",
+   "d": "two of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009393",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "tf",
+  "stem": "In Mendels second set of experiments, all of the F1 plants had wrinkled, green seeds.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009396",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Mendels laws form the basis of the science of genetics.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009397",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__In Mendels second set of experiments, the F2 generation always had traits in the ratio 9:3:3:1.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009400",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Mendel determined that one out of four F2 plants inherits two recessive factors for a given trait.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009402",
+  "lesson_id": "L_0429",
+  "lesson_name": "mendels discoveries",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Mendel made his discoveries in the",
+  "choices": {
+   "a": "1600s",
+   "b": "1700s",
+   "c": "1800s",
+   "d": "1900s"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009410",
+  "lesson_id": "L_0430",
+  "lesson_name": "introduction to genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "At a given locus on homologous chromosomes, you would always find the same",
+  "choices": {
+   "a": "alleles",
+   "b": "genes",
+   "c": "genotypes",
+   "d": "autosomes"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009412",
+  "lesson_id": "L_0430",
+  "lesson_name": "introduction to genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The position of a gene on a chromosome is its",
+  "choices": {
+   "a": "autosome",
+   "b": "genotype",
+   "c": "allele",
+   "d": "locus"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009413",
+  "lesson_id": "L_0430",
+  "lesson_name": "introduction to genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following represents a homozygous genotype?",
+  "choices": {
+   "a": "AA",
+   "b": "Aa",
+   "c": "aa",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009420",
+  "lesson_id": "L_0430",
+  "lesson_name": "introduction to genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The A and B alleles for the ABO blood type trait are",
+  "choices": {
+   "a": "both dominant to the O allele",
+   "b": "codominant with each other",
+   "c": "both recessive to the O allele",
+   "d": "two of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009431",
+  "lesson_id": "L_0430",
+  "lesson_name": "introduction to genetics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All of the traits Mendel studied were polygenic traits.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009452",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The Human Genome Project was launched in",
+  "choices": {
+   "a": "1900",
+   "b": "1990",
+   "c": "2000",
+   "d": "2003"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009455",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which type of trait is cystic fibrosis?",
+  "choices": {
+   "a": "autosomal dominant",
+   "b": "sex-linked dominant",
+   "c": "autosomal recessive",
+   "d": "sex-linked recessive"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009469",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which type of trait is sickle cell anemia?",
+  "choices": {
+   "a": "X-linked recessive",
+   "b": "X-linked dominant",
+   "c": "autosomal recessive",
+   "d": "autosomal dominant"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009475",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The Human Genome Project was completed in",
+  "choices": {
+   "a": "1900",
+   "b": "1990",
+   "c": "2003",
+   "d": "2010"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009480",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The polymerase chain reaction is a technique for making many copies of a gene.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009481",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Knowledge of the human genome helps us understand how the human species evolved.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009482",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Dominant genetic disorders are more common than recessive genetic disorders.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009484",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Most chromosomal disorders involve the sex chromosomes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009485",
+  "lesson_id": "L_0431",
+  "lesson_name": "advances in genetics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Biotechnology is also referred to as genetic engineering.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009754",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Water with extremes of heat and acidity is found",
+  "choices": {
+   "a": "in Mono Lake",
+   "b": "in drainage from an acid mine",
+   "c": "around a hydrothermal vent",
+   "d": "in the Dead Sea"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009755",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The type of archaean you would find in the environment in question 2 is a(n)",
+  "choices": {
+   "a": "hyperthermoacidophile",
+   "b": "alkalithermophile",
+   "c": "acidophile",
+   "d": "halophile"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009772",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All archaeans live in extreme environments.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009776",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Bodies of water that are saltier than the ocean include",
+  "choices": {
+   "a": "Mono Lake.",
+   "b": "Great Salt Lake.",
+   "c": "Dead Sea.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009779",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Archaeans make up about 20 percent of the total mass of organisms on Earth.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009780",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Archaeans were placed in their own domain in the late 1970s.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009781",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Scientists now know a lot about the Archaea Domain.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009785",
+  "lesson_id": "L_0438",
+  "lesson_name": "archaea",
+  "split": "test",
+  "kind": "tf",
+  "stem": "__Archaeans are very common in the ocean.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009916",
+  "lesson_id": "L_0444",
+  "lesson_name": "amphibians",
+  "split": "test",
+  "kind": "mc",
+  "stem": "where would you most likely find amphibians?",
+  "choices": {
+   "a": "the beach, lakes and swamps",
+   "b": "forests, streams and rivers",
+   "c": "the beach and ocean",
+   "d": "any water-based habitat"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009927",
+  "lesson_id": "L_0445",
+  "lesson_name": "angiosperms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what part of the flower becomes the seed(s)?",
+  "choices": {
+   "a": "the ovule",
+   "b": "the style",
+   "c": "the carpel",
+   "d": "the ovary"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009940",
+  "lesson_id": "L_0447",
+  "lesson_name": "animal communication",
+  "split": "test",
+  "kind": "tf",
+  "stem": "all animals communicate with sound.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009945",
+  "lesson_id": "L_0447",
+  "lesson_name": "animal communication",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is not an example of communication with sight?",
+  "choices": {
+   "a": "a peacock using his tail feathers to communicate.",
+   "b": "a chimpanzee showing fear by making a face.",
+   "c": "male frogs croaking to attract female frogs.",
+   "d": "humans shaking their heads."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009957",
+  "lesson_id": "L_0448",
+  "lesson_name": "animal like protists",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which protists move using a tail that rotates in a propeller-like fashion?",
+  "choices": {
+   "a": "flagellates",
+   "b": "ciliates",
+   "c": "sporozoans",
+   "d": "protozoa"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_009959",
+  "lesson_id": "L_0448",
+  "lesson_name": "animal like protists",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which structures help an amoeba move?",
+  "choices": {
+   "a": "cilia",
+   "b": "flagella",
+   "c": "pseudopodia",
+   "d": "foot"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009971",
+  "lesson_id": "L_0450",
+  "lesson_name": "arachnids",
+  "split": "test",
+  "kind": "tf",
+  "stem": "like all arthropods, arachnids have three body segments.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_009975",
+  "lesson_id": "L_0450",
+  "lesson_name": "arachnids",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what arachnid is characterized by a tail with six segments, the last bearing a pair of venom glands and a venom-injecting barb?",
+  "choices": {
+   "a": "spiders",
+   "b": "daddy-long-legs",
+   "c": "scorpions",
+   "d": "mites"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_009979",
+  "lesson_id": "L_0450",
+  "lesson_name": "arachnids",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which statement is associated with arachnids?",
+  "choices": {
+   "a": "arachnids mostly feed on the pre-digested bodies of insects and other small animals.",
+   "b": "arachnids have a trachea or a book lung.",
+   "c": "arachnids usually lay eggs, which hatch into smaller versions of the adult.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_009990",
+  "lesson_id": "L_0452",
+  "lesson_name": "arthropods",
+  "split": "test",
+  "kind": "tf",
+  "stem": "arthropods means jointed legs.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010080",
+  "lesson_id": "L_0461",
+  "lesson_name": "basic and applied science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the goal of basic science is to solve practical problems.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010090",
+  "lesson_id": "L_0462",
+  "lesson_name": "biotechnology in agriculture",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the majority of corn is a transgenic crop.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010091",
+  "lesson_id": "L_0462",
+  "lesson_name": "biotechnology in agriculture",
+  "split": "test",
+  "kind": "tf",
+  "stem": "developing drought resistant crops is beneficial to humans.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010095",
+  "lesson_id": "L_0462",
+  "lesson_name": "biotechnology in agriculture",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is not a benefit of biotechnology in agriculture?",
+  "choices": {
+   "a": "improved yield from crops.",
+   "b": "increased nutritional qualities of food crops.",
+   "c": "improved appearance of food.",
+   "d": "increased dependence on fertilizers."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010100",
+  "lesson_id": "L_0463",
+  "lesson_name": "bird reproduction",
+  "split": "test",
+  "kind": "tf",
+  "stem": "all birds lay eggs.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010101",
+  "lesson_id": "L_0463",
+  "lesson_name": "bird reproduction",
+  "split": "test",
+  "kind": "tf",
+  "stem": "in birds, first the female lays her eggs, then the males fertilize them.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010107",
+  "lesson_id": "L_0463",
+  "lesson_name": "bird reproduction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which statement is associated with a bird egg?",
+  "choices": {
+   "a": "the egg has an amnion around the developing embryo.",
+   "b": "the hard-shelled develops around the egg after fertilization.",
+   "c": "the egg is fertilized inside the female.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010108",
+  "lesson_id": "L_0463",
+  "lesson_name": "bird reproduction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "in many birds species,",
+  "choices": {
+   "a": "the two parents both incubate the eggs.",
+   "b": "only the male defends the nest site.",
+   "c": "only the female feeds the young birds.",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010119",
+  "lesson_id": "L_0464",
+  "lesson_name": "birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why did flightless birds evolve?",
+  "choices": {
+   "a": "because some birds lived on isolated islands.",
+   "b": "because some birds did not have predators trying to kill them.",
+   "c": "because of limited resources.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010136",
+  "lesson_id": "L_0466",
+  "lesson_name": "blood pressure",
+  "split": "test",
+  "kind": "mc",
+  "stem": "ways to maintain a healthy blood pressure include",
+  "choices": {
+   "a": "getting enough exercise.",
+   "b": "eating properly.",
+   "c": "not smoking.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010291",
+  "lesson_id": "L_0482",
+  "lesson_name": "centipedes and millipedes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "most myriapods are decomposers, breaking down decaying plant material.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010335",
+  "lesson_id": "L_0486",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "myplate guidelines tell you",
+  "choices": {
+   "a": "how to balance calories.",
+   "b": "to increase eating certain foods.",
+   "c": "reduce eating certain foods.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010339",
+  "lesson_id": "L_0486",
+  "lesson_name": "choosing healthy foods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which activity burns the most calories?",
+  "choices": {
+   "a": "an hour of playing basketball",
+   "b": "an hour of jumping rope",
+   "c": "an hour of walking",
+   "d": "an hour of playing soccer"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010349",
+  "lesson_id": "L_0487",
+  "lesson_name": "chordates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which chordate has a notochord and nerve cord but no backbone?",
+  "choices": {
+   "a": "the tunicate",
+   "b": "the lancelet",
+   "c": "bony fish",
+   "d": "sharks"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010381",
+  "lesson_id": "L_0491",
+  "lesson_name": "cnidarians",
+  "split": "test",
+  "kind": "tf",
+  "stem": "cnidarians, like sponges, have radial symmetry.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010385",
+  "lesson_id": "L_0491",
+  "lesson_name": "cnidarians",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what do sea anemones and corals have in common?",
+  "choices": {
+   "a": "both have a limestone skeleton.",
+   "b": "both have a medusa body form.",
+   "c": "both have a polyp body form.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010390",
+  "lesson_id": "L_0492",
+  "lesson_name": "competition",
+  "split": "test",
+  "kind": "tf",
+  "stem": "during exponential growth, there is no competition.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010399",
+  "lesson_id": "L_0492",
+  "lesson_name": "competition",
+  "split": "test",
+  "kind": "mc",
+  "stem": "competition between a lion and a cheetah over prey would be",
+  "choices": {
+   "a": "interspecific competition.",
+   "b": "intraspecific competition.",
+   "c": "character displacement.",
+   "d": "natural selection."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010419",
+  "lesson_id": "L_0495",
+  "lesson_name": "consumers and decomposers",
+  "split": "test",
+  "kind": "tf",
+  "stem": "decomposers are consumers.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010427",
+  "lesson_id": "L_0495",
+  "lesson_name": "consumers and decomposers",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following depicts a carnivore?",
+  "choices": {
+   "a": "an animal that eats other animals.",
+   "b": "your dog that eats all table scraps, including rice and french fries.",
+   "c": "a person that eats a hamburger topped with ketchup, lettuce and tomato.",
+   "d": "an animal such as a caterpillar that eats leaves."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010434",
+  "lesson_id": "L_0496",
+  "lesson_name": "control of insects",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following are parasitic insects?",
+  "choices": {
+   "a": "mosquitoes and flies",
+   "b": "locusts and weevils",
+   "c": "mosquitoes, lice, and bed bugs",
+   "d": "termites"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010440",
+  "lesson_id": "L_0497",
+  "lesson_name": "crustaceans",
+  "split": "test",
+  "kind": "tf",
+  "stem": "not all crustaceans live in water.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010445",
+  "lesson_id": "L_0497",
+  "lesson_name": "crustaceans",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which crustacean does not have appendages?",
+  "choices": {
+   "a": "the shrimp",
+   "b": "the lobster",
+   "c": "the crab",
+   "d": "the barnacle"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010446",
+  "lesson_id": "L_0497",
+  "lesson_name": "crustaceans",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which best describes the crustacean brain?",
+  "choices": {
+   "a": "a network of connected nerve cells.",
+   "b": "a ganglia surrounded by a carapace.",
+   "c": "nerves attached to a brain area in the head region.",
+   "d": "nerves attached to a spinal cord."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010448",
+  "lesson_id": "L_0497",
+  "lesson_name": "crustaceans",
+  "split": "test",
+  "kind": "mc",
+  "stem": "crabs and lobsters belong to what class of crustaceans?",
+  "choices": {
+   "a": "branchiopoda",
+   "b": "remipedia",
+   "c": "maxillopoda",
+   "d": "malacostraca"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010455",
+  "lesson_id": "L_0498",
+  "lesson_name": "cyclic behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what organisms are known to migrate long distances?",
+  "choices": {
+   "a": "zebra, wildebeest and lions",
+   "b": "whales, birds and fish",
+   "c": "birds, insects and whales",
+   "d": "insects, zebra and lions"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010456",
+  "lesson_id": "L_0498",
+  "lesson_name": "cyclic behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following statements about migration is true?",
+  "choices": {
+   "a": "migration is an innate behavior that is triggered by changes in the",
+   "b": "animals migrate when the days get longer in the fall.",
+   "c": "migration is most common in birds, amphibians, and insects.",
+   "d": "all of the above are true."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010457",
+  "lesson_id": "L_0498",
+  "lesson_name": "cyclic behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "while migrating, how do animals know where to go?",
+  "choices": {
+   "a": "some animals follow rivers or coastlines.",
+   "b": "some animals are guided by the position of the sun.",
+   "c": "some animals are guided by the direction of the wind.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010504",
+  "lesson_id": "L_0503",
+  "lesson_name": "diversity of birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "examples of diurnal raptors include",
+  "choices": {
+   "a": "cockatoos, parrots, and parakeets.",
+   "b": "the owls.",
+   "c": "falcons, eagles and hawks.",
+   "d": "chickens and turkeys."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010505",
+  "lesson_id": "L_0503",
+  "lesson_name": "diversity of birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "birds with sharp, hooked beaks include",
+  "choices": {
+   "a": "the hummingbird.",
+   "b": "parrots.",
+   "c": "eagles and hawks.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010506",
+  "lesson_id": "L_0503",
+  "lesson_name": "diversity of birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "a brightly colored bird found in the tropics would be",
+  "choices": {
+   "a": "a cockatoo.",
+   "b": "an eagle.",
+   "c": "an owl.",
+   "d": "a penguin."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010549",
+  "lesson_id": "L_0508",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "tf",
+  "stem": "energy flows through ecosystems in one direction. matter and nutrients are recycled.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010553",
+  "lesson_id": "L_0508",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "water is an example of",
+  "choices": {
+   "a": "a biotic factor.",
+   "b": "an abiotic factor.",
+   "c": "a producer.",
+   "d": "life."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010554",
+  "lesson_id": "L_0508",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "energy enters an ecosystem through",
+  "choices": {
+   "a": "consumers.",
+   "b": "an abiotic factor.",
+   "c": "photosynthesis.",
+   "d": "the sun."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010555",
+  "lesson_id": "L_0508",
+  "lesson_name": "ecosystems",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the flow of energy within an ecosystem refers to",
+  "choices": {
+   "a": "the recycling of nutrients.",
+   "b": "who is eaten by whom.",
+   "c": "photosynthesis.",
+   "d": "biogeochemical cycles."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010668",
+  "lesson_id": "L_0520",
+  "lesson_name": "fields in the life sciences",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the life sciences include cell biology, molecular chemistry and genetics.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010673",
+  "lesson_id": "L_0520",
+  "lesson_name": "fields in the life sciences",
+  "split": "test",
+  "kind": "mc",
+  "stem": "ecology examines how various organisms interact with ____________.",
+  "choices": {
+   "a": "other organisms living in oceans",
+   "b": "populations of microorganisms",
+   "c": "their environment",
+   "d": "nucleic acids and proteins"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010708",
+  "lesson_id": "L_0524",
+  "lesson_name": "food webs",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a food chain can go on for 7 or 8 levels.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010709",
+  "lesson_id": "L_0524",
+  "lesson_name": "food webs",
+  "split": "test",
+  "kind": "tf",
+  "stem": "food chains depict the flow of energy through an ecosystem.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010714",
+  "lesson_id": "L_0524",
+  "lesson_name": "food webs",
+  "split": "test",
+  "kind": "mc",
+  "stem": "an owl receives its energy from",
+  "choices": {
+   "a": "a snake.",
+   "b": "a mouse.",
+   "c": "a frog.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010717",
+  "lesson_id": "L_0524",
+  "lesson_name": "food webs",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what could obtain its energy from the arctic cod?",
+  "choices": {
+   "a": "a polar bear",
+   "b": "a seal",
+   "c": "an arctic bird",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010734",
+  "lesson_id": "L_0526",
+  "lesson_name": "frogs and toads",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is a characteristic of an adult frog?",
+  "choices": {
+   "a": "long hind legs",
+   "b": "a short body without a tail",
+   "c": "webbed finger-like parts",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010737",
+  "lesson_id": "L_0526",
+  "lesson_name": "frogs and toads",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is special about a frogs tongue?",
+  "choices": {
+   "a": "they are attached to the front of the frogs mouth.",
+   "b": "they use a sticky substance to trap their prey.",
+   "c": "they can easily reach 12 inches long.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010747",
+  "lesson_id": "L_0527",
+  "lesson_name": "fungi",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which eukaryotes are heterotrophs?",
+  "choices": {
+   "a": "plants and animals",
+   "b": "plants and fungi",
+   "c": "fungi and animals",
+   "d": "fungi and protists"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010749",
+  "lesson_id": "L_0528",
+  "lesson_name": "fungi classification",
+  "split": "test",
+  "kind": "tf",
+  "stem": "like plants, fungi are autotrophs.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010767",
+  "lesson_id": "L_0529",
+  "lesson_name": "fungi reproduction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why reproduce sexually when asexual reproduction is much quicker?",
+  "choices": {
+   "a": "sexual reproduction produces more offspring.",
+   "b": "sexual reproduction produces better fungi.",
+   "c": "sexual reproduction brings together traits from two parents.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_010808",
+  "lesson_id": "L_0534",
+  "lesson_name": "gymnosperms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the root word of gymnosperms means naked.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010809",
+  "lesson_id": "L_0534",
+  "lesson_name": "gymnosperms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "gymnosperms have seeds but no fruit.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010813",
+  "lesson_id": "L_0534",
+  "lesson_name": "gymnosperms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the fruit of which gymnosperm is carried on the fur of animals?",
+  "choices": {
+   "a": "pine trees",
+   "b": "sego palms",
+   "c": "ephedra",
+   "d": "gymnosperms do not make fruits"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010816",
+  "lesson_id": "L_0534",
+  "lesson_name": "gymnosperms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the fir trees and cedars belong to which phylum of gymnosperms?",
+  "choices": {
+   "a": "conifers",
+   "b": "cycads",
+   "c": "ginkgoes",
+   "d": "gnetophytes"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_010819",
+  "lesson_id": "L_0535",
+  "lesson_name": "habitat and niche",
+  "split": "test",
+  "kind": "tf",
+  "stem": "only 2 species at the most can have the same habitat.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010825",
+  "lesson_id": "L_0535",
+  "lesson_name": "habitat and niche",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what primarily determines the plants that can live in a specific habitat?",
+  "choices": {
+   "a": "the animals of the habitat",
+   "b": "the abiotic factors of the habitat",
+   "c": "the biotic factors of the habitat",
+   "d": "the temperature of the habitat"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010826",
+  "lesson_id": "L_0535",
+  "lesson_name": "habitat and niche",
+  "split": "test",
+  "kind": "mc",
+  "stem": "once a niche is left vacant, what happens?",
+  "choices": {
+   "a": "species compete for the vacant niche",
+   "b": "a new species evolves to fill the niche",
+   "c": "the niche adapts for an existing species",
+   "d": "the niche disappears"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_010827",
+  "lesson_id": "L_0535",
+  "lesson_name": "habitat and niche",
+  "split": "test",
+  "kind": "mc",
+  "stem": "causes of habitat destruction include",
+  "choices": {
+   "a": "man-made situations.",
+   "b": "pest and weed invasion.",
+   "c": "poor fire management.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_010835",
+  "lesson_id": "L_0536",
+  "lesson_name": "habitat destruction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "causes of habitat destruction include",
+  "choices": {
+   "a": "poor fire management and storm damage.",
+   "b": "mining and pollution.",
+   "c": "overfishing.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011018",
+  "lesson_id": "L_0555",
+  "lesson_name": "human vision",
+  "split": "test",
+  "kind": "tf",
+  "stem": "human beings and other primates depend on vision more than many other animals.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011023",
+  "lesson_id": "L_0555",
+  "lesson_name": "human vision",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why is color vision important?",
+  "choices": {
+   "a": "to camouflage oneself to escape danger",
+   "b": "to find trees with green leaves",
+   "c": "to find ripe fruit to eat",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011025",
+  "lesson_id": "L_0555",
+  "lesson_name": "human vision",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why did three-dimensional vision evolve?",
+  "choices": {
+   "a": "it helped tree-living primates survive",
+   "b": "it helped primates move among the trees",
+   "c": "it helped primates judge distances",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011054",
+  "lesson_id": "L_0558",
+  "lesson_name": "importance of arthropods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "how many species of bees pollinate crops?",
+  "choices": {
+   "a": "about 25",
+   "b": "about 100",
+   "c": "about 350",
+   "d": "about 3,500"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011055",
+  "lesson_id": "L_0558",
+  "lesson_name": "importance of arthropods",
+  "split": "test",
+  "kind": "mc",
+  "stem": "approximately how many species of insects are edible?",
+  "choices": {
+   "a": "about 100",
+   "b": "about 200",
+   "c": "about 1,000",
+   "d": "about 2,000"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011059",
+  "lesson_id": "L_0559",
+  "lesson_name": "importance of biodiversity",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a lot of technology used by humans comes from observing organisms in the wild.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011073",
+  "lesson_id": "L_0560",
+  "lesson_name": "importance of birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what do many birds eat as food?",
+  "choices": {
+   "a": "insects",
+   "b": "small animals",
+   "c": "fruits",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011076",
+  "lesson_id": "L_0560",
+  "lesson_name": "importance of birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "birds farmed as food for humans includes",
+  "choices": {
+   "a": "ducks, geese, guineafowl, pheasants, and turkeys.",
+   "b": "mockingbirds, orioles, finches and robins.",
+   "c": "owls, eagles and hawks.",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011077",
+  "lesson_id": "L_0560",
+  "lesson_name": "importance of birds",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what makes bird droppings a good fertilizer?",
+  "choices": {
+   "a": "the high content of nitrogen, phosphate, and oxygen.",
+   "b": "the high content of carbon, nitrogen, and oxygen.",
+   "c": "the high content of nitrogen, sulfur, and phosphate.",
+   "d": "the high content of nitrogen, phosphate, and potassium."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011089",
+  "lesson_id": "L_0562",
+  "lesson_name": "importance of insects",
+  "split": "test",
+  "kind": "tf",
+  "stem": "one thing all insects have in common is that they fertilize soil.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011099",
+  "lesson_id": "L_0563",
+  "lesson_name": "importance of mammals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "zebra and wildebeest feed off each other on the african savannah.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011109",
+  "lesson_id": "L_0564",
+  "lesson_name": "importance of mollusks",
+  "split": "test",
+  "kind": "tf",
+  "stem": "red tide mollusks are especially good to eat, as the red elements add tremendous flavor.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011123",
+  "lesson_id": "L_0565",
+  "lesson_name": "importance of protists",
+  "split": "test",
+  "kind": "mc",
+  "stem": "medicines made from protists are used to treat",
+  "choices": {
+   "a": "ulcers",
+   "b": "arthritis",
+   "c": "high blood pressure",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011124",
+  "lesson_id": "L_0565",
+  "lesson_name": "importance of protists",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what type of mold serves as a model organism for scientific studies?",
+  "choices": {
+   "a": "a protozoan",
+   "b": "an algae",
+   "c": "a slime mold",
+   "d": "a water mold"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011127",
+  "lesson_id": "L_0565",
+  "lesson_name": "importance of protists",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which protists probably comprise the most important part of their food chain?",
+  "choices": {
+   "a": "plant-like protists",
+   "b": "animal-like protists",
+   "c": "fungi-like protists",
+   "d": "all protists"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011128",
+  "lesson_id": "L_0566",
+  "lesson_name": "importance of reptiles",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a lot of people believe reptiles taste good.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011135",
+  "lesson_id": "L_0566",
+  "lesson_name": "importance of reptiles",
+  "split": "test",
+  "kind": "mc",
+  "stem": "many people think this reptile makes a good soup?",
+  "choices": {
+   "a": "the green iguana",
+   "b": "the rattlesnake",
+   "c": "the turtle",
+   "d": "the frog"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011144",
+  "lesson_id": "L_0567",
+  "lesson_name": "importance of seedless plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is the greatest influence seedless plants have had on human society?",
+  "choices": {
+   "a": "the ability of seedless plants to be used as a food source.",
+   "b": "the use of seedless plants as medicine.",
+   "c": "the formation of coal millions of years ago.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011145",
+  "lesson_id": "L_0567",
+  "lesson_name": "importance of seedless plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what seedless plant is used as a metal polisher and abrasive cleanser?",
+  "choices": {
+   "a": "club moss",
+   "b": "horsetail",
+   "c": "whisk fern",
+   "d": "hornwort"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011199",
+  "lesson_id": "L_0573",
+  "lesson_name": "innate behavior of animals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "all members of a species, even if there are billions of members, all perform innate behaviors the same way.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011217",
+  "lesson_id": "L_0575",
+  "lesson_name": "insect reproduction and life cycle",
+  "split": "test",
+  "kind": "tf",
+  "stem": "most insects undergo complete metamorphosis.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011218",
+  "lesson_id": "L_0575",
+  "lesson_name": "insect reproduction and life cycle",
+  "split": "test",
+  "kind": "tf",
+  "stem": "all insects undergo some type of metamorphosis.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011223",
+  "lesson_id": "L_0575",
+  "lesson_name": "insect reproduction and life cycle",
+  "split": "test",
+  "kind": "mc",
+  "stem": "immature and adult stages have a different form, have different behaviors, and live in different habitats. this describes an insect that",
+  "choices": {
+   "a": "goes through incomplete metamorphosis.",
+   "b": "goes through complete metamorphosis.",
+   "c": "goes through either type of metamorphosis.",
+   "d": "does not go through metamorphosis."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011224",
+  "lesson_id": "L_0575",
+  "lesson_name": "insect reproduction and life cycle",
+  "split": "test",
+  "kind": "mc",
+  "stem": "nymphs occur in what insects?",
+  "choices": {
+   "a": "firebrats",
+   "b": "dragonflies",
+   "c": "moths",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011226",
+  "lesson_id": "L_0575",
+  "lesson_name": "insect reproduction and life cycle",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which insect goes through complete metamorphosis?",
+  "choices": {
+   "a": "silverfish",
+   "b": "grasshopper",
+   "c": "beetle",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011228",
+  "lesson_id": "L_0576",
+  "lesson_name": "insects",
+  "split": "test",
+  "kind": "tf",
+  "stem": "ants are winged insects.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011233",
+  "lesson_id": "L_0576",
+  "lesson_name": "insects",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which insects have the homing ability?",
+  "choices": {
+   "a": "ants",
+   "b": "termites",
+   "c": "bees",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011234",
+  "lesson_id": "L_0576",
+  "lesson_name": "insects",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which insects use ultrasonic clicks to communicate?",
+  "choices": {
+   "a": "fireflies",
+   "b": "cicadas",
+   "c": "moths",
+   "d": "bees"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011246",
+  "lesson_id": "L_0577",
+  "lesson_name": "introduction to ecology",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the snake obtains its energy from",
+  "choices": {
+   "a": "the mouse.",
+   "b": "the owl.",
+   "c": "the sun.",
+   "d": "the tree."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011248",
+  "lesson_id": "L_0578",
+  "lesson_name": "invertebrates",
+  "split": "test",
+  "kind": "tf",
+  "stem": "only some invertebrates have a backbone.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011254",
+  "lesson_id": "L_0578",
+  "lesson_name": "invertebrates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "lobsters, with jointed appendages, are from the phylum",
+  "choices": {
+   "a": "annelida.",
+   "b": "arthropoda.",
+   "c": "nematoda.",
+   "d": "echinodermata."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011307",
+  "lesson_id": "L_0584",
+  "lesson_name": "learned behavior of animals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "learning math by watching your teacher complete math problems is a type of insight learning.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011312",
+  "lesson_id": "L_0584",
+  "lesson_name": "learned behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "birds not being afraid of a scarecrow is a type of",
+  "choices": {
+   "a": "habituation.",
+   "b": "observational learning.",
+   "c": "conditioning.",
+   "d": "play."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011321",
+  "lesson_id": "L_0585",
+  "lesson_name": "levels of ecological organization",
+  "split": "test",
+  "kind": "mc",
+  "stem": "all of the fish in the monterey bay aquarium would represent",
+  "choices": {
+   "a": "a population.",
+   "b": "a community.",
+   "c": "an ecosystem.",
+   "d": "a biospbhere."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011351",
+  "lesson_id": "L_0588",
+  "lesson_name": "lizards and snakes",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is the significance of quadrate bones?",
+  "choices": {
+   "a": "these are movable bones that make it possible for lizards to regenerate lost limbs.",
+   "b": "these are movable bones that make it possible for snakes to glide along the ground.",
+   "c": "these are movable bones that make it possible for snakes and lizards to",
+   "d": "these are movable bones that make it possible that make it possible for snakes to shed their skin."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011355",
+  "lesson_id": "L_0588",
+  "lesson_name": "lizards and snakes",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the snakes digestive enzymes can dissolve and absorb everything except",
+  "choices": {
+   "a": "the preys hair and bones.",
+   "b": "the preys hair and claws.",
+   "c": "the preys teeth and bones.",
+   "d": "the preys bones and claws."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011386",
+  "lesson_id": "L_0592",
+  "lesson_name": "mammal characteristics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a whale is not a fish.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011404",
+  "lesson_id": "L_0593",
+  "lesson_name": "mammal classification",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is common among lions, wolves and polar bears?",
+  "choices": {
+   "a": "these mammals have continuously growing teeth.",
+   "b": "these mammals are carnivorous.",
+   "c": "these mammals eat earthworms and arthropods.",
+   "d": "these mammals have a thick nail rolled around their toe."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011411",
+  "lesson_id": "L_0594",
+  "lesson_name": "mammal reproduction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which statement is true concerning marsupials?",
+  "choices": {
+   "a": "marsupials are born blind and without fur.",
+   "b": "marsupials complete their development in their mothers pouch.",
+   "c": "newborn marsupials have strong forelimbs with claws.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011413",
+  "lesson_id": "L_0594",
+  "lesson_name": "mammal reproduction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following mammals are marsupials?",
+  "choices": {
+   "a": "gorillas and orangutans",
+   "b": "kangaroos, koalas, and opossums",
+   "c": "echidnas and platypuses",
+   "d": "elephant seals, elk and lions"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011414",
+  "lesson_id": "L_0594",
+  "lesson_name": "mammal reproduction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which mammals exhibit sexual dimorphism?",
+  "choices": {
+   "a": "gorillas and monkeys",
+   "b": "elephant seals and elk",
+   "c": "lions and tigers",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011422",
+  "lesson_id": "L_0595",
+  "lesson_name": "mass extinctions",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which order of events contributed to the extinction of the dinosaurs?",
+  "choices": {
+   "a": "climate change led to reduce sunlight, which led to reduce photosynthesis,",
+   "b": "climate change led to reduce photosynthesis, which led to reduce sunlight, which led to reduce food.",
+   "c": "reduced photosynthesis led to climate change, which led to reduce sunlight, which led to reduce food.",
+   "d": "reduced sunlight led to climate change, which led to reduce photosynthesis, which led to reduce food."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011452",
+  "lesson_id": "L_0598",
+  "lesson_name": "mendels pea plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "when mendel crossed the f! generation from his first experiment, what was the result?",
+  "choices": {
+   "a": "3 tall plants for every short one",
+   "b": "3 short plants for every tall one",
+   "c": "an equal number of short and tall plants",
+   "d": "all medium sized plants"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011454",
+  "lesson_id": "L_0598",
+  "lesson_name": "mendels pea plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "in a cross between purple flowered-plants and white flowered-plants, what was observed in the f2 generation?",
+  "choices": {
+   "a": "3 white plants for every purple plant",
+   "b": "3 purple plants for every white plant",
+   "c": "half white plants and half purple plants",
+   "d": "all blended-color lavender (light purple) plants"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011467",
+  "lesson_id": "L_0600",
+  "lesson_name": "microevolution and macroevolution",
+  "split": "test",
+  "kind": "tf",
+  "stem": "darwins finches define a single population of finches.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011473",
+  "lesson_id": "L_0600",
+  "lesson_name": "microevolution and macroevolution",
+  "split": "test",
+  "kind": "mc",
+  "stem": "two groups of individuals from the same species, separated for many years so they can no longer breed. this is an example of",
+  "choices": {
+   "a": "microevolution.",
+   "b": "macroevolution.",
+   "c": "minievolution.",
+   "d": "maxievolution."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011681",
+  "lesson_id": "L_0622",
+  "lesson_name": "origin of species",
+  "split": "test",
+  "kind": "tf",
+  "stem": "speciation is evolution.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011688",
+  "lesson_id": "L_0622",
+  "lesson_name": "origin of species",
+  "split": "test",
+  "kind": "mc",
+  "stem": "two groups of frogs that live in the same habitat but have different mating seasons is an example of",
+  "choices": {
+   "a": "natural selection.",
+   "b": "artificial selection.",
+   "c": "allopatric speciation.",
+   "d": "sympatric speciation."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011772",
+  "lesson_id": "L_0631",
+  "lesson_name": "plant characteristics",
+  "split": "test",
+  "kind": "tf",
+  "stem": "eukaryotes have cells with nuclei that contain dna and membrane-bound organelles.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011789",
+  "lesson_id": "L_0632",
+  "lesson_name": "plant classification",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following are examples of angiosperms?",
+  "choices": {
+   "a": "mosses, liverworts and hornworts",
+   "b": "magnolia trees, roses, tulips and tomatoes",
+   "c": "ferns, whisk ferns, club mosses and horsetails",
+   "d": "redwood, fir and cypress trees"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011796",
+  "lesson_id": "L_0633",
+  "lesson_name": "plant hormones",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which hormone is used by florists to prevent plants from aging?",
+  "choices": {
+   "a": "auxin",
+   "b": "cytokinin",
+   "c": "gibberellin",
+   "d": "ethylene"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011798",
+  "lesson_id": "L_0633",
+  "lesson_name": "plant hormones",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which hormone will act when water needs to be conserved?",
+  "choices": {
+   "a": "auxin",
+   "b": "abscisic acid",
+   "c": "cytokinin",
+   "d": "ethylene"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011801",
+  "lesson_id": "L_0634",
+  "lesson_name": "plant like protists",
+  "split": "test",
+  "kind": "tf",
+  "stem": "plant-like protists are the basis of food chains in the ocean.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011805",
+  "lesson_id": "L_0634",
+  "lesson_name": "plant like protists",
+  "split": "test",
+  "kind": "mc",
+  "stem": "plant-like protists are also known as",
+  "choices": {
+   "a": "algae.",
+   "b": "seaweed.",
+   "c": "kelp.",
+   "d": "diatoms"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011826",
+  "lesson_id": "L_0636",
+  "lesson_name": "plants adaptations for life on land",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is the difference in embryo development between plants and their protist ancestor?",
+  "choices": {
+   "a": "plants release their fertilized embryo into the water.",
+   "b": "the plant embryo develops inside the female after fertilization.",
+   "c": "the plant embryo is fertilized outside the female.",
+   "d": "none of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011856",
+  "lesson_id": "L_0639",
+  "lesson_name": "predation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following may be a keystone species?",
+  "choices": {
+   "a": "plants, because they are producers.",
+   "b": "wolves, because they control the deer and rabbit populations.",
+   "c": "rabbits, because they control the plant populations.",
+   "d": "deer, because they control the rabbit population."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011857",
+  "lesson_id": "L_0639",
+  "lesson_name": "predation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "leaf insects take on the appearance of a leaf. this is an example of",
+  "choices": {
+   "a": "parasitism.",
+   "b": "symbiosis.",
+   "c": "camouflage.",
+   "d": "mimicry."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011858",
+  "lesson_id": "L_0639",
+  "lesson_name": "predation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "some species of non-poisonous frogs have similar bright colors as poisonous frogs. this is an example of",
+  "choices": {
+   "a": "parasitism.",
+   "b": "symbiosis.",
+   "c": "camouflage.",
+   "d": "mimicry."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011859",
+  "lesson_id": "L_0639",
+  "lesson_name": "predation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what traits may help an organism be an effective hunter?",
+  "choices": {
+   "a": "camouflage",
+   "b": "speed",
+   "c": "good sense of smell and/or sight",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011908",
+  "lesson_id": "L_0644",
+  "lesson_name": "primates",
+  "split": "test",
+  "kind": "mc",
+  "stem": "differences between old world and new world monkeys includes",
+  "choices": {
+   "a": "the forming of pair bonds among old world species.",
+   "b": "the forming of pair bonds among new world species.",
+   "c": "sexual dimorphism among new world species.",
+   "d": "complex social interactions among new world species."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_011971",
+  "lesson_id": "L_0651",
+  "lesson_name": "protists nutrition",
+  "split": "test",
+  "kind": "tf",
+  "stem": "all protists need to obtain food for energy.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011975",
+  "lesson_id": "L_0651",
+  "lesson_name": "protists nutrition",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which protists have cells that perform all the functions necessary for life?",
+  "choices": {
+   "a": "animal-like protists",
+   "b": "plant-like protists",
+   "c": "fungi-like protists",
+   "d": "all protists"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_011979",
+  "lesson_id": "L_0651",
+  "lesson_name": "protists nutrition",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which protists can be parasites, harming their host as they obtain nutrients?",
+  "choices": {
+   "a": "animal-like protists",
+   "b": "fungi-like protists",
+   "c": "plant-like protists and fungi-like protists",
+   "d": "animal-like protists and fungi-like protists"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_011995",
+  "lesson_id": "L_0653",
+  "lesson_name": "punnett squares",
+  "split": "test",
+  "kind": "mc",
+  "stem": "of four possible offspring, how many will be tall?",
+  "choices": {
+   "a": "1",
+   "b": "2",
+   "c": "3",
+   "d": "4"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_011999",
+  "lesson_id": "L_0653",
+  "lesson_name": "punnett squares",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what percent of offspring from these parents will have blue eyes?",
+  "choices": {
+   "a": "0%",
+   "b": "25%",
+   "c": "50%",
+   "d": "100%"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012041",
+  "lesson_id": "L_0658",
+  "lesson_name": "reproductive behavior of animals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "display behaviors are used to defend territory.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012045",
+  "lesson_id": "L_0658",
+  "lesson_name": "reproductive behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following statements is true?",
+  "choices": {
+   "a": "many birds keep the same mate for an entire season.",
+   "b": "some birds stay as a couple for their entire lives.",
+   "c": "most birds have multiple partners each year.",
+   "d": "both (a) and (b) are correct."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012048",
+  "lesson_id": "L_0658",
+  "lesson_name": "reproductive behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "it what ways to animal parents care for their young?",
+  "choices": {
+   "a": "by feeding the young.",
+   "b": "by making a nest or other shelter.",
+   "c": "by protecting the young from predators.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012049",
+  "lesson_id": "L_0658",
+  "lesson_name": "reproductive behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is an example of a courtship behavior?",
+  "choices": {
+   "a": "displaying the bright red chest of a robin.",
+   "b": "pounding on their chests by gorillas.",
+   "c": "clashing antlers by male deers.",
+   "d": "all of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_012128",
+  "lesson_id": "L_0666",
+  "lesson_name": "role of amphibians",
+  "split": "test",
+  "kind": "mc",
+  "stem": "how many frogs are harvested each year as food for people?",
+  "choices": {
+   "a": "about 1,000,000",
+   "b": "about 100,000,000",
+   "c": "about 1,000,000,000",
+   "d": "about 1,000,000,000,000"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012151",
+  "lesson_id": "L_0669",
+  "lesson_name": "salamanders",
+  "split": "test",
+  "kind": "tf",
+  "stem": "many salamanders live in swamps, as there is plenty of plant life for them to eat.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012159",
+  "lesson_id": "L_0669",
+  "lesson_name": "salamanders",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is unique about the ribbed newt?",
+  "choices": {
+   "a": "has poison glands throughout its skin",
+   "b": "has claws and fangs for defense",
+   "c": "has tremendous speed due to well-developed muscles",
+   "d": "has needle-like rib tips that can pierce through its skin for defense"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012161",
+  "lesson_id": "L_0670",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "tf",
+  "stem": "scientists always exactly follow all the steps in the scientific method.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012165",
+  "lesson_id": "L_0670",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is the first step in the scientific method?",
+  "choices": {
+   "a": "make observations.",
+   "b": "communicate your results.",
+   "c": "form a hypothesis.",
+   "d": "analyze your results."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012166",
+  "lesson_id": "L_0670",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what is the last step in the scientific method?",
+  "choices": {
+   "a": "make observations.",
+   "b": "communicate your results.",
+   "c": "form a hypothesis.",
+   "d": "analyze your results."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012167",
+  "lesson_id": "L_0670",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is in the correct sequence?",
+  "choices": {
+   "a": "ask a question form a hypothesis draw conclusion make observations",
+   "b": "communicate results make observations form a hypothesis draw conclusion",
+   "c": "ask a question form a hypothesis test the hypothesis draw conclusion",
+   "d": "make observations ask a question draw conclusion - test the hypothesis"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_012171",
+  "lesson_id": "L_0671",
+  "lesson_name": "scientific theories",
+  "split": "test",
+  "kind": "tf",
+  "stem": "if only a little evidence disproves a scientific theory, the theory can still be accepted.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012175",
+  "lesson_id": "L_0671",
+  "lesson_name": "scientific theories",
+  "split": "test",
+  "kind": "mc",
+  "stem": "to collect evidence to support a hypothesis,",
+  "choices": {
+   "a": "scientists develop a theory.",
+   "b": "scientists do experiments.",
+   "c": "scientist follow the scientific law.",
+   "d": "all of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012176",
+  "lesson_id": "L_0671",
+  "lesson_name": "scientific theories",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is considered evidence?",
+  "choices": {
+   "a": "a direct, physical observation of something or a process over time.",
+   "b": "something measurable.",
+   "c": "the data resulting from an experiment.",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012185",
+  "lesson_id": "L_0672",
+  "lesson_name": "scientific ways of thinking",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following could be a scientific question?",
+  "choices": {
+   "a": "why does joey like pizza?",
+   "b": "what differs between the two environments where the lions live?",
+   "c": "why is mr. williams a boring teacher?",
+   "d": "all of the above could be scientific questions."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012205",
+  "lesson_id": "L_0674",
+  "lesson_name": "seeds and seed dispersal",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is a characteristic of a seed?",
+  "choices": {
+   "a": "some seeds have features that allow them to be carried long distances by wind.",
+   "b": "some seeds are embedded in fleshy fruits so they are eaten by animals.",
+   "c": "some seeds have adaptations so that they will be carried on the fur of an animal.",
+   "d": "all of the above are characteristics of seeds."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012269",
+  "lesson_id": "L_0681",
+  "lesson_name": "social behavior of animals",
+  "split": "test",
+  "kind": "tf",
+  "stem": "an ant colony may have over a billion ants.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012278",
+  "lesson_id": "L_0681",
+  "lesson_name": "social behavior of animals",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following statements is true?",
+  "choices": {
+   "a": "worker ants defend the colony against predators.",
+   "b": "young worker bees, having the most energy, leave the colony to fing food.",
+   "c": "most bees are drones that mate with the queen.",
+   "d": "all of the ants in the colony work together as a single unit."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012304",
+  "lesson_id": "L_0684",
+  "lesson_name": "structural evidence for evolution",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following are vestigial structures?",
+  "choices": {
+   "a": "the pelvic bones of a whale",
+   "b": "the eyes of cavefish",
+   "c": "the wings of ostriches and emus",
+   "d": "all of the above are vestigial structures."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012305",
+  "lesson_id": "L_0684",
+  "lesson_name": "structural evidence for evolution",
+  "split": "test",
+  "kind": "mc",
+  "stem": "bats, lions and whales are all mammals. homologous structures have a common function and suggest common ancestry. which of the following pairs of structures are homologous structures?",
+  "choices": {
+   "a": "bat wings and whale flippers",
+   "b": "bat wings and lion legs",
+   "c": "lion legs and whale flippers",
+   "d": "all of the above are homologous structures."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012316",
+  "lesson_id": "L_0685",
+  "lesson_name": "succession",
+  "split": "test",
+  "kind": "mc",
+  "stem": "after a forest fire,",
+  "choices": {
+   "a": "secondary succession occurs.",
+   "b": "fertilizer needs to be applied to the land.",
+   "c": "seeds need to be replanted.",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012334",
+  "lesson_id": "L_0687",
+  "lesson_name": "symbiotic relationships of fungi",
+  "split": "test",
+  "kind": "mc",
+  "stem": "how do fungi help ants and termites?",
+  "choices": {
+   "a": "fungi help ants and termites digest wood or leaves.",
+   "b": "fungi provide ants and termites with food,",
+   "c": "fungi decompose ants and termites.",
+   "d": "all of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012349",
+  "lesson_id": "L_0689",
+  "lesson_name": "terrestrial biomes",
+  "split": "test",
+  "kind": "tf",
+  "stem": "latitude, humidity, and elevation affect the type of terrestrial biome.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012366",
+  "lesson_id": "L_0690",
+  "lesson_name": "the biosphere",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what ranges from 11,000 meters below sea level to 15,000 meters above sea level?",
+  "choices": {
+   "a": "the lithosphere",
+   "b": "the atmosphere",
+   "c": "the hydrosphere",
+   "d": "the biosphere"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_012419",
+  "lesson_id": "L_0696",
+  "lesson_name": "tracing evolution",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the rate of evolution is usually very fast.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012450",
+  "lesson_id": "L_0699",
+  "lesson_name": "tropisms",
+  "split": "test",
+  "kind": "tf",
+  "stem": "plants respond to their environment by changing how they grow.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012458",
+  "lesson_id": "L_0699",
+  "lesson_name": "tropisms",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what causes roots to grow down?",
+  "choices": {
+   "a": "phototropism",
+   "b": "gravitropism",
+   "c": "thigmotropism",
+   "d": "chemotropism"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012464",
+  "lesson_id": "L_0700",
+  "lesson_name": "turtles",
+  "split": "test",
+  "kind": "mc",
+  "stem": "how do turtles remove the excess salt taken in from the water they drink?",
+  "choices": {
+   "a": "through their urine",
+   "b": "through their tears",
+   "c": "by evaporation",
+   "d": "they dont drink salt water"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012474",
+  "lesson_id": "L_0701",
+  "lesson_name": "types of archaea",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what type of archaea live in the guts of cows?",
+  "choices": {
+   "a": "halophiles",
+   "b": "thermophiles",
+   "c": "methanogens",
+   "d": "methanophiles"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_012490",
+  "lesson_id": "L_0703",
+  "lesson_name": "types of mollusks",
+  "split": "test",
+  "kind": "tf",
+  "stem": "living mollusks are divided into eight classes.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012525",
+  "lesson_id": "L_0706",
+  "lesson_name": "vascular seedless plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the leaf of a fern is known as a",
+  "choices": {
+   "a": "sporophyte.",
+   "b": "frond.",
+   "c": "ferntail.",
+   "d": "fern leaf."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012527",
+  "lesson_id": "L_0706",
+  "lesson_name": "vascular seedless plants",
+  "split": "test",
+  "kind": "mc",
+  "stem": "why are clubmosses called by that name?",
+  "choices": {
+   "a": "because of the club-like clusters of sporangia found on the plants.",
+   "b": "because of the club-like clusters of gametes found on the plants.",
+   "c": "because of the club-like clusters of sporophytes found on the plants.",
+   "d": "because of the club-like clusters of gametophytes found on the plants."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012533",
+  "lesson_id": "L_0707",
+  "lesson_name": "vertebrate characteristics",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what are the two members of class agnatha, the jawless fish?",
+  "choices": {
+   "a": "sharks and rays",
+   "b": "lampreys and hagfish",
+   "c": "tuna and salmon",
+   "d": "lancelets and tunicates"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012581",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Galileo found evidence to support Copernicus idea that",
+  "choices": {
+   "a": "objects with greater mass have a greater force of attraction.",
+   "b": "the sun is the center of the solar system.",
+   "c": "some elements are radioactive.",
+   "d": "the sun revolves around Earth."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012583",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "People began to study astronomy as early as",
+  "choices": {
+   "a": "3500 BC.",
+   "b": "350 BC.",
+   "c": "400 AD.",
+   "d": "1000 AD."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012590",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The first woman to win a Nobel prize in science was",
+  "choices": {
+   "a": "Maria Goeppert-Mayer.",
+   "b": "Ada Yonath.",
+   "c": "Marie Curie.",
+   "d": "Irene Joliot-Curie."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_012598",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Modern Western science began during the Scientific Revolution.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012605",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Science sometimes advances in big leaps.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012606",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Theories are unproven laws.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012619",
+  "lesson_id": "L_0712",
+  "lesson_name": "what is science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The Scientific Revolution began when computers were invented in the 1900s.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012628",
+  "lesson_id": "L_0713",
+  "lesson_name": "the scope of physical science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which question can be answered by physics concepts?",
+  "choices": {
+   "a": "How does a rainbow form?",
+   "b": "Why do fireworks explode?",
+   "c": "How do stalactites form?",
+   "d": "How do different cleaning products work?"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_012651",
+  "lesson_id": "L_0713",
+  "lesson_name": "the scope of physical science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Physical science is unrelated to our daily lives.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_012655",
+  "lesson_id": "L_0713",
+  "lesson_name": "the scope of physical science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Physics concepts include motion, forces, and energy.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_013371",
+  "lesson_id": "L_0730",
+  "lesson_name": "pressure of fluids",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Assume that you apply 10 Pa of pressure to the head of a thumbtack. How much pressure will the point of the tack apply to a corkboard?",
+  "choices": {
+   "a": "0 Pa",
+   "b": "less than 10 Pa",
+   "c": "exactly 10 Pa",
+   "d": "more than 10 Pa"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_013379",
+  "lesson_id": "L_0730",
+  "lesson_name": "pressure of fluids",
+  "split": "test",
+  "kind": "mc",
+  "stem": "When the same amount of pressure acts over a larger area, it exerts",
+  "choices": {
+   "a": "a greater force.",
+   "b": "a smaller force.",
+   "c": "the same force.",
+   "d": "a weaker force."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_013388",
+  "lesson_id": "L_0730",
+  "lesson_name": "pressure of fluids",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Pressure is a force that is exerted only by fluids.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_013393",
+  "lesson_id": "L_0730",
+  "lesson_name": "pressure of fluids",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Pascals law explains how a hydraulic lift works.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_013398",
+  "lesson_id": "L_0730",
+  "lesson_name": "pressure of fluids",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Particles of a fluid always move from an area of lower pressure to an area of higher pressure.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_013406",
+  "lesson_id": "L_0730",
+  "lesson_name": "pressure of fluids",
+  "split": "test",
+  "kind": "tf",
+  "stem": "In a hydraulic car lift, more pressure is applied to the hydraulic fluid than the fluid applies to the car.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014054",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The last step in most scientific investigations is",
+  "choices": {
+   "a": "making a model.",
+   "b": "analyzing the evidence.",
+   "c": "testing the hypothesis.",
+   "d": "communicating the results."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014058",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Any information that is gathered with the senses is",
+  "choices": {
+   "a": "a fact.",
+   "b": "evidence.",
+   "c": "an observation.",
+   "d": "an investigation."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014059",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "A student did an experiment to test the hypothesis that salt water freezes at a lower temperature than pure water. What is the independent variable in this experiment?",
+  "choices": {
+   "a": "temperature of water",
+   "b": "salt content of water",
+   "c": "amount of water",
+   "d": "freezing point of water"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014064",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "tf",
+  "stem": "All questions can be answered by scientific research.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014095",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "In any experiment, there must be at least two",
+  "choices": {
+   "a": "controls.",
+   "b": "variables.",
+   "c": "hypotheses.",
+   "d": "replications."
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014097",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "How can scientists communicate their results?",
+  "choices": {
+   "a": "publish them in peer-reviewed journals",
+   "b": "present them at scientific meetings",
+   "c": "write them up in magazine articles",
+   "d": "do all of the above"
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014098",
+  "lesson_id": "L_0745",
+  "lesson_name": "scientific investigation",
+  "split": "test",
+  "kind": "mc",
+  "stem": "Which of the following is an ethical rule for scientific research?",
+  "choices": {
+   "a": "Experiments cannot use human subjects.",
+   "b": "Research cannot be done on animals.",
+   "c": "Any risks of the research must be made publi",
+   "d": "Results should be published only if they support the hypothesis."
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_014102",
+  "lesson_id": "L_0746",
+  "lesson_name": "science skills",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The volume of a liquid is best measured with a(n)",
+  "choices": {
+   "a": "metric ruler.",
+   "b": "beam balance.",
+   "c": "thermometer.",
+   "d": "graduated cylinder."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014131",
+  "lesson_id": "L_0746",
+  "lesson_name": "science skills",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The mean gives you an idea of the typical measurement in a set of data.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_014132",
+  "lesson_id": "L_0746",
+  "lesson_name": "science skills",
+  "split": "test",
+  "kind": "tf",
+  "stem": "You need to wear goggles in the lab only when you are using hazardous chemicals.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014135",
+  "lesson_id": "L_0746",
+  "lesson_name": "science skills",
+  "split": "test",
+  "kind": "tf",
+  "stem": "A kilometer equals 100 meters.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_014137",
+  "lesson_id": "L_0746",
+  "lesson_name": "science skills",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The cubic meter is the basic SI unit for",
+  "choices": {
+   "a": "length.",
+   "b": "width.",
+   "c": "mass.",
+   "d": "volume."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_014148",
+  "lesson_id": "L_0747",
+  "lesson_name": "technology",
+  "split": "test",
+  "kind": "tf",
+  "stem": "The technological design process is similar to scientific investigation.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_015168",
+  "lesson_id": "L_0770",
+  "lesson_name": "behavior of gases",
+  "split": "test",
+  "kind": "mc",
+  "stem": "The pressure of Earths atmosphere is",
+  "choices": {
+   "a": "the same everywhere on Earths surface.",
+   "b": "greater at higher altitudes.",
+   "c": "14.7 lb/in2 at sea level.",
+   "d": "none of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_015176",
+  "lesson_id": "L_0770",
+  "lesson_name": "behavior of gases",
+  "split": "test",
+  "kind": "mc",
+  "stem": "To decrease the pressure exerted by a gas, you could",
+  "choices": {
+   "a": "increase its temperature.",
+   "b": "increase its volume.",
+   "c": "increase its energy.",
+   "d": "two of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_015188",
+  "lesson_id": "L_0770",
+  "lesson_name": "behavior of gases",
+  "split": "test",
+  "kind": "tf",
+  "stem": "Gas bubbles in water get bigger when they are under less pressure.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_015195",
+  "lesson_id": "L_0770",
+  "lesson_name": "behavior of gases",
+  "split": "test",
+  "kind": "tf",
+  "stem": "As the volume of a gas increases, its pressure decreases.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016139",
+  "lesson_id": "L_0795",
+  "lesson_name": "air pressure and altitude",
+  "split": "test",
+  "kind": "mc",
+  "stem": "when you inhale",
+  "choices": {
+   "a": "the diaphragm contracts.",
+   "b": ".the rib cage contracts.",
+   "c": "the lungs contract.",
+   "d": "two of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_016140",
+  "lesson_id": "L_0795",
+  "lesson_name": "air pressure and altitude",
+  "split": "test",
+  "kind": "mc",
+  "stem": "when you exhale",
+  "choices": {
+   "a": "the diaphragm contracts.",
+   "b": "the rib cage expands.",
+   "c": "the lungs contract.",
+   "d": "two of the above"
+  },
+  "answer": "c"
+ },
+ {
+  "qid": "NDQ_016179",
+  "lesson_id": "L_0799",
+  "lesson_name": "amontonss law",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following units could be used to measure the pressure of a gas?",
+  "choices": {
+   "a": "pounds per inch",
+   "b": "newtons per square meter",
+   "c": "kilograms per square meter",
+   "d": "none of the above"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016261",
+  "lesson_id": "L_0807",
+  "lesson_name": "bernoullis law",
+  "split": "test",
+  "kind": "tf",
+  "stem": "when air is moving more quickly, its pressure is greater.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_016575",
+  "lesson_id": "L_0839",
+  "lesson_name": "communication in science",
+  "split": "test",
+  "kind": "tf",
+  "stem": "scientists add to the body of scientific knowledge by communicating their findings.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017187",
+  "lesson_id": "L_0900",
+  "lesson_name": "field study",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a field study might identify problems for follow-up investigations by laboratory experiments.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017190",
+  "lesson_id": "L_0900",
+  "lesson_name": "field study",
+  "split": "test",
+  "kind": "tf",
+  "stem": "scientists who do field studies do not need to make careful measurements.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_017272",
+  "lesson_id": "L_0909",
+  "lesson_name": "gases",
+  "split": "test",
+  "kind": "tf",
+  "stem": "a gas always spreads out to fill all available space.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017278",
+  "lesson_id": "L_0909",
+  "lesson_name": "gases",
+  "split": "test",
+  "kind": "tf",
+  "stem": "the atmosphere exerts pressure only downward toward earths surface.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_017280",
+  "lesson_id": "L_0909",
+  "lesson_name": "gases",
+  "split": "test",
+  "kind": "mc",
+  "stem": "air pressure at sea level is closest to",
+  "choices": {
+   "a": "80 mb.",
+   "b": "110 mb.",
+   "c": "810 mb.",
+   "d": "1010 mb."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_017362",
+  "lesson_id": "L_0918",
+  "lesson_name": "history of science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the person who introduced the idea of empiricism to science was",
+  "choices": {
+   "a": "aristotle.",
+   "b": "geber.",
+   "c": "copernicus.",
+   "d": "einstein."
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017370",
+  "lesson_id": "L_0918",
+  "lesson_name": "history of science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "einstein explained gravity as a property of",
+  "choices": {
+   "a": "space and time.",
+   "b": "matter and energy.",
+   "c": "mass and distance.",
+   "d": "none of the above"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_017926",
+  "lesson_id": "L_0974",
+  "lesson_name": "oceanic pressure",
+  "split": "test",
+  "kind": "mc",
+  "stem": "the depth of the water at the place described in question 6 is",
+  "choices": {
+   "a": "500 meters.",
+   "b": "700 meters.",
+   "c": "900 meters.",
+   "d": "11000 meters."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_018291",
+  "lesson_id": "L_1011",
+  "lesson_name": "scientific experiments",
+  "split": "test",
+  "kind": "tf",
+  "stem": "there must be at least two variables in a scientific experiment.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_018314",
+  "lesson_id": "L_1013",
+  "lesson_name": "scientific induction",
+  "split": "test",
+  "kind": "mc",
+  "stem": "which of the following is an example of deductive reasoning?",
+  "choices": {
+   "a": "every dog ive ever seen is black, so all dogs must be black.",
+   "b": "all the girls i know like the color pink, so all girls must like the color pink.",
+   "c": "these 10 books are heavy, so all books must be heavy.",
+   "d": "dogs are animals with fur, so my cousins dog fido must have fur."
+  },
+  "answer": "d"
+ },
+ {
+  "qid": "NDQ_018349",
+  "lesson_id": "L_1017",
+  "lesson_name": "scientific process",
+  "split": "test",
+  "kind": "tf",
+  "stem": "scientific investigations are usually very organized and methodical.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "a"
+ },
+ {
+  "qid": "NDQ_018350",
+  "lesson_id": "L_1017",
+  "lesson_name": "scientific process",
+  "split": "test",
+  "kind": "tf",
+  "stem": "if evidence from a scientific investigation cannot answer the research question, it is useless.",
+  "choices": {
+   "a": "true",
+   "b": "false"
+  },
+  "answer": "b"
+ },
+ {
+  "qid": "NDQ_018623",
+  "lesson_id": "L_1044",
+  "lesson_name": "technology and science",
+  "split": "test",
+  "kind": "mc",
+  "stem": "what did galileo discover with his telescope?",
+  "choices": {
+   "a": "hills and valleys on the moon",
+   "b": "spots on the sun",
+   "c": "moons of jupiter",
+   "d": "all of the above"
+  },
+  "answer": "d"
+ }
+]

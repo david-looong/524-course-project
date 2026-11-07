@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data and caches are downloaded/regenerated, not committed
+data/tqa/
+data/cache/
+
+# Raw result dumps can get large; commit summaries instead
+results/**/*.jsonl
+!results/.gitkeep
+
+Project Plan.pdf
