@@ -1,0 +1,29 @@
+{
+ "retriever": "dense",
+ "chunking": "topic",
+ "n_chunks": 5001,
+ "n_questions": 500,
+ "query_choices": true,
+ "embed_model": "BAAI/bge-small-en-v1.5",
+ "recall@1": {
+  "mean": 0.53,
+  "lo": 0.484,
+  "hi": 0.574
+ },
+ "recall@3": {
+  "mean": 0.762,
+  "lo": 0.724,
+  "hi": 0.8
+ },
+ "recall@5": {
+  "mean": 0.84,
+  "lo": 0.808,
+  "hi": 0.87
+ },
+ "recall@10": {
+  "mean": 0.92,
+  "lo": 0.898,
+  "hi": 0.942
+ },
+ "mrr": 0.6670142857142858
+}

@@ -98,12 +98,30 @@ weak topics with 0.925 precision. The adaptive policy needs **1.54** help turns 
 for the fixed ladder, and recovers the planted help level for 95% of students (the fixed ladder recovers 100%, because
 it tries every level). These numbers come from a simulation whose rules we wrote; present them as a sanity check of the mechanism, not evidence about real students.
 
+### Dense vs. BM25 (2026-11-08, test_500, topic chunks, bge-small-en-v1.5)
+
+| Retriever and query | R@1 | R@3 | R@5 | R@10 | MRR |
+|---|---|---|---|---|---|
+| BM25, question + options | 0.632 | 0.822 | 0.870 | 0.916 | 0.735 |
+| Dense, question + options | 0.530 | 0.762 | 0.840 | 0.920 | 0.667 |
+| BM25, question only | 0.528 | 0.720 | 0.792 | 0.870 | 0.644 |
+| Dense, question only | 0.488 | 0.708 | 0.796 | 0.902 | 0.622 |
+
+- At R@3 with options, the 95% CIs overlap (BM25 0.786-0.856, dense 0.724-0.800). We have not run a paired test.
+- Agreement at top 3: both hit 354, only BM25 57, only dense 27, neither 62. The union is 87.6%, using up to 6 passages.
+- R@3 by question type: multiple choice is BM25 0.844, dense 0.768. True/false is BM25 0.791, dense 0.754.
+- BM25 fails on word sense ("poles" retrieves magnetic poles; "mold" retrieves fossil molds).
+- **Lesson-level recall probably understates retrieval quality.** TQA has overlapping textbooks, so the same fact can appear in several lessons. In 15 shared misses, most retrieved titles looked able to answer the question, and dense looked better than BM25. This is from titles only; `miss_labels.csv` (30 misses, 60 passage sets) will measure it.
+- Decision: do not pick a retriever from recall alone. Run both through question answering.
+
 ### Known caveats to address in the report
 
 - In experiment 2, the synthetic student is always wrong. With a profile, repeated misses in a lesson push the tutor toward full explanations. That changes the move mix between conditions, so compare judge scores within each move as well as overall.
 - `rag_profile` changes two things at once: profile text in the prompt, and adaptive move choice. If there's time, add a variant with the profile in the prompt but fixed move choice, to separate the two.
 - Concept grounding is a proxy (TQA has no labelled misconceptions). The judge plus hand labels are the main evidence for diagnosis quality.
 - Qwen3-4B runs in fp16 on the T4. If outputs come out garbled, switch to `--load-in-4bit` and record that in the report.
+- Lesson-level gold penalizes correct content from another lesson. This affects recall@k, `concept_grounding` in `judge.py`, and the judge's reference passage, which always comes from the gold lesson.
+- `run_retrieval_eval.py` output filenames omit the embedding model, so a second model overwrites the first. Fix this before comparing models.
 
 ## Team and ownership
 
@@ -123,7 +141,7 @@ Presentation date: _fill in_.
 
 | Days | David | Claudia | Laura | Casey |
 |---|---|---|---|---|
-| 1-3 (Nov 8-10) | ~~TQA loader, BM25 index~~ (done); dense retriever on Colab | ~~Two chunking strategies~~ (done); try one more (e.g. 256-word windows, or topic + adjunct) | Prompts for the 5 moves; check the move rules in `policy.py` | ~~Accuracy, recall@k scripts, fixed sample~~ (done); decide the judge backend |
+| 1-3 (Nov 8-10) | ~~TQA loader, BM25 index~~ (done); ~~dense retriever on Colab~~ (done) | ~~Two chunking strategies~~ (done); try one more (e.g. 256-word windows, or topic + adjunct) | Prompts for the 5 moves; check the move rules in `policy.py` | ~~Accuracy, recall@k scripts, fixed sample~~ (done); decide the judge backend |
 | 4-6 (Nov 11-13) | Run experiment 1b (all retrieval conditions) on Colab | Compare chunking by recall (1a, dense + hybrid) | Diagnosis prompt; tune prompts on `val_300` | Review 1b results, bootstrap comparisons |
 | 7-9 (Nov 14-16) | Connect the tutor loop, run experiment 2 | Error analysis: missed retrieval vs. context ignored | Personas and the simulated student run; demo script | Run experiment 2 summaries |
 | 10-11 (Nov 17-18) | Freeze code, finish README | Figures for retrieval | Demo dry run | LLM judge + 50 hand labels, agreement (experiment 3) |
