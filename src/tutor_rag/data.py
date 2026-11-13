@@ -47,7 +47,7 @@ class Question:
     lesson_id: str
     lesson_name: str
     split: str
-    kind: str  # "mc" or "tf"
+    kind: str  # TQA: "mc" or "tf"; canonical open-ended tutor scenarios: "open"
     stem: str
     choices: Dict[str, str]  # letter -> text, e.g. {"a": "solid Earth.", ...}
     answer: str  # correct letter

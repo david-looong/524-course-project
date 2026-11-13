@@ -8,12 +8,14 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List, Optional, Sequence
+from typing import TYPE_CHECKING, Dict, List, Optional, Sequence
 
-import numpy as np
+if TYPE_CHECKING:
+    import numpy as np
 
 from . import config
 from .chunking import Chunk
@@ -72,9 +74,11 @@ class BM25Retriever(Retriever):
         self.bm25 = BM25Okapi([tokenize(c.as_passage()) for c in chunks])
 
     def scores(self, query: str) -> np.ndarray:
+        import numpy as np
         return np.asarray(self.bm25.get_scores(tokenize(query)))
 
     def retrieve(self, query, k, question=None):
+        import numpy as np
         s = self.scores(query)
         top = np.argsort(-s)[:k]
         return [Hit(self.chunks[i], float(s[i])) for i in top]
@@ -83,20 +87,30 @@ class BM25Retriever(Retriever):
 class DenseRetriever(Retriever):
     name = "dense"
 
-    def __init__(self, chunks: List[Chunk], model_name: str = config.EMBED_MODEL,
-                 batch_size: int = 64, cache_dir: Path = config.CACHE_DIR, device: Optional[str] = None):
+    def __init__(self, chunks: List[Chunk], model_name: Optional[str] = None,
+                 batch_size: int = 64, cache_dir: Path = config.CACHE_DIR, device: Optional[str] = None,
+                 offline: bool = config.OFFLINE, prefix_model: str = config.EMBED_PREFIX_MODEL):
+        requested = model_name or config.LOCAL_EMBED_PATH or config.EMBED_MODEL
+        source = config.resolve_resource(requested, "embedding", offline)
+        prefix_id = requested if requested in PREFIXES else prefix_model
+        if prefix_id not in PREFIXES:
+            raise ValueError(f"No prefixes registered for {prefix_id}; configure prefix_model explicitly")
         from sentence_transformers import SentenceTransformer
 
         self.chunks = chunks
-        self.model = SentenceTransformer(model_name, device=device)
-        self.q_prefix, self.p_prefix = PREFIXES.get(model_name, ("", ""))
-        if model_name not in PREFIXES:
-            print(f"[dense] no prefixes registered for {model_name}; check its model card")
-        self.emb = self._load_or_embed(model_name, batch_size, Path(cache_dir))
+        self.model = SentenceTransformer(source, device=device, local_files_only=offline,
+                                         trust_remote_code=False)
+        # Local directory names must not silently remove the model's query prefix.
+        self.q_prefix, self.p_prefix = PREFIXES.get(prefix_id, ("", ""))
+        self.emb = self._load_or_embed(source, batch_size, Path(cache_dir))
 
     def _load_or_embed(self, model_name, batch_size, cache_dir: Path) -> np.ndarray:
-        key = hashlib.md5((model_name + "|".join(c.chunk_id for c in self.chunks)).encode()).hexdigest()[:12]
-        path = cache_dir / f"emb_{model_name.replace('/', '_')}_{key}.npy"
+        import numpy as np
+        # Include passage contents and prefixes, not only IDs.
+        payload = [model_name, self.q_prefix, self.p_prefix,
+                   [(c.chunk_id, c.as_passage()) for c in self.chunks]]
+        key = hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:20]
+        path = cache_dir / f"emb_{key}.npy"
         if path.exists():
             return np.load(path)
         emb = self.model.encode([self.p_prefix + c.as_passage() for c in self.chunks],

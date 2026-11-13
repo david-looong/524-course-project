@@ -1,4 +1,4 @@
-"""Write the fixed evaluation sample everyone uses (commit the output file).
+"""Generate evaluation samples locally; use --out to update a versioned reference.
 
     python scripts/make_sample.py --n 500 --split test
 """
@@ -19,7 +19,7 @@ def main():
     args = ap.parse_args()
     _, questions = load_tqa()
     qs = sample_questions(questions, args.n, split=args.split, seed=args.seed)
-    out = args.out or config.SAMPLES_DIR / f"{args.split}_{args.n}.json"
+    out = args.out or config.DATA_DIR / "samples" / f"{args.split}_{args.n}.json"
     save_sample(qs, out)
     print(f"{len(qs)} questions ({sum(q.kind == 'mc' for q in qs)} mc, {sum(q.kind == 'tf' for q in qs)} tf) -> {out}")
 

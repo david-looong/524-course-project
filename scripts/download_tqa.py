@@ -3,7 +3,7 @@
 The zip is mostly diagram images, which this project does not use. Python's zipfile can read
 a remote zip if we give it a seekable file object that fetches byte ranges on demand.
 
-    python scripts/download_tqa.py            # -> data/tqa/{train,val,test}/*.json
+    python scripts/download_tqa.py            # -> scratch/data/tqa/{train,val,test}/*.json
 """
 from __future__ import annotations
 

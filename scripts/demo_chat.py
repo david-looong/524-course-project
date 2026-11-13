@@ -32,18 +32,17 @@ def main():
 
     for q in qs:
         print(f"\n{q.stem}\n{q.format_choices()}")
-        last_help = None  # help level given before this attempt, if any
+        previous_intervention = None
         while True:
             ans = input("your answer> ").strip().lower()[:1]
             if ans not in q.choices:
                 continue
-            turn = tutor.step_batch([(q, ans)], profile)[0]
-            if last_help is not None:
-                profile.record_help_outcome(last_help, turn.correct)
+            turn = tutor.step(q, ans, profile, is_retry=previous_intervention is not None,
+                              intervention_id=previous_intervention)
             print(f"\n[tutor | {turn.move}] {turn.response}")
             if turn.correct or turn.move == "explanation":
                 break
-            last_help = turn.help_level
+            previous_intervention = turn.intervention_id
             if input("try again? [y/n]> ").strip().lower() != "y":
                 break
     print("\nProfile:\n" + profile.summary())

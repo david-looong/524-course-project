@@ -1,9 +1,9 @@
 """Experiment 3: LLM-as-judge on tutor responses, plus a hand-labeling sheet and judge-human agreement.
 
-    python scripts/run_judge.py results/tutor/rag_bm25.jsonl                  # judge (default: Claude API)
-    python scripts/run_judge.py results/tutor/rag_bm25.jsonl --backend hf --model Qwen/Qwen3-8B
-    python scripts/run_judge.py results/tutor/rag_bm25.jsonl --export-hand-labels 50
-    python scripts/run_judge.py results/tutor/rag_bm25.jsonl --agreement results/judge/hand_labels.csv
+    python scripts/run_judge.py scratch/results/tutor/rag_bm25.jsonl                  # judge (default: Claude API)
+    python scripts/run_judge.py scratch/results/tutor/rag_bm25.jsonl --backend hf --model /path/to/local/judge
+    python scripts/run_judge.py scratch/results/tutor/rag_bm25.jsonl --export-hand-labels 50
+    python scripts/run_judge.py scratch/results/tutor/rag_bm25.jsonl --agreement scratch/results/judge/hand_labels.csv
 """
 import argparse
 import csv

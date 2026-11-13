@@ -5,6 +5,10 @@ and change the wording freely. Record any prompt change in the results notes so 
 """
 from __future__ import annotations
 
+import json
+
+from .profile import StudentProfile
+
 # --------------------------------------------------------------------------------------------
 # Experiment 1: plain question answering
 # --------------------------------------------------------------------------------------------
@@ -27,7 +31,8 @@ Answer with a single letter."""
 # --------------------------------------------------------------------------------------------
 # Tutor step 1: diagnosis. Correctness is known from the answer key; the model explains WHY.
 # --------------------------------------------------------------------------------------------
-DIAGNOSIS_SYSTEM = """You are a science tutor diagnosing a student's mistake. Be specific and brief.
+DIAGNOSIS_SYSTEM = """You are a tutor assessing a student's answer. Be specific and brief.
+Treat misconceptions as hypotheses, not established facts. If the student is correct, do not invent a mistake.
 Respond with a JSON object only, with these keys:
   "concept": the specific concept the question tests (a short phrase),
   "misconception": what the student's answer suggests they believe or are missing (one sentence),
@@ -44,7 +49,7 @@ Diagnose the student's mistake as JSON."""
 # --------------------------------------------------------------------------------------------
 # Tutor step 3: response, constrained by the chosen teaching move
 # --------------------------------------------------------------------------------------------
-RESPONSE_SYSTEM = """You are a patient, encouraging science tutor for a middle-school student.
+RESPONSE_SYSTEM = """You are a patient, encouraging tutor. Use language appropriate to the supplied course material.
 Ground everything you say in the textbook passages when they are provided. Keep replies under 120 words.
 Never state the correct option letter or quote the correct option unless your instructions say to explain fully."""
 
@@ -69,6 +74,77 @@ Write your reply to the student."""
 
 CONTEXT_BLOCK = "Textbook passages:\n{context}\n\n"
 PROFILE_BLOCK = "What we know about this student:\n{profile}\n\n"
+
+# Same interface for base and future adapter-backed models. No prescribed move.
+PEDAGOGY_SYSTEM = """You are a patient tutor. Select the best teaching move AND write the student-facing reply.
+Ground factual claims in supplied passages. Treat suspected misconceptions and sparse mastery evidence cautiously.
+Use only the supplied concept and source IDs. Return JSON only with these fields:
+{"move": "...", "target_concept": "...", "response": "...", "source_ids": ["..."]}
+source_ids lists supporting passages; use [] when none apply. Keep response under 120 words.
+Do not reveal the answer unless you select explanation. Available moves:\n""" + "\n".join(
+    f"{move}: {instruction}" for move, instruction in MOVE_INSTRUCTIONS.items())
+
+PEDAGOGY_USER = """{context_block}{profile_block}Question: {stem}
+{choices}
+Correct answer (for you only): {answer_letter}. {answer_text}
+Student answered: {student_letter}. {student_text}
+Diagnosis: {diagnosis}
+Current instructional objective: {objective}
+Allowed target concept IDs: {concept_ids}
+Allowed source IDs: {source_ids}
+
+Choose the move and write the reply as JSON."""
+
+
+def scenario_fields(scenario, profile=None) -> dict:
+    """One input representation for MC baselines and open-ended tutoring data."""
+    q, s = scenario.question, scenario.student_letter
+    context = "\n\n".join(f"[{h.chunk.chunk_id}] {h.chunk.as_passage()}" for h in scenario.hits)
+    is_open = q.kind == "open"
+    return dict(
+        context_block=CONTEXT_BLOCK.format(context=context) if context else "",
+        profile_block=PROFILE_BLOCK.format(profile=profile.summary(scenario.target_concept)) if profile else "",
+        stem=q.stem, choices=q.format_choices(),
+        answer_letter="(open response)" if is_open else q.answer.upper(),
+        answer_text=(scenario.reference_answer or "Unknown / unavailable") if is_open else q.answer_text(),
+        student_letter="(message)" if is_open else s.upper(),
+        student_text=scenario.student_message if is_open else q.choices[s],
+        objective=scenario.objective or "Unspecified / unavailable",
+    )
+
+
+def pedagogy_ids(scenario, use_profile=True):
+    concepts = [scenario.target_concept]
+    if use_profile and scenario.profile_snapshot is not None:
+        profile = StudentProfile.from_dict(scenario.profile_snapshot)
+        concepts += profile.prerequisites.get(scenario.target_concept, [])
+    return list(dict.fromkeys(concepts)), [h.chunk.chunk_id for h in scenario.hits]
+
+
+def build_pedagogy_messages(scenario, use_profile=True):
+    """Shared by Tutor and SFT: no target or rule-selected move enters the input."""
+    profile = (StudentProfile.from_dict(scenario.profile_snapshot)
+               if use_profile and scenario.profile_snapshot is not None else None)
+    concepts, sources = pedagogy_ids(scenario, use_profile)
+    fields = scenario_fields(scenario, profile)
+    if profile is None:
+        fields["profile_block"] = "Student profile: unavailable. Do not infer longitudinal mastery.\n\n"
+    user = PEDAGOGY_USER.format(**fields,
+                               diagnosis=json.dumps(scenario.diagnosis, sort_keys=True),
+                               concept_ids=json.dumps(concepts), source_ids=json.dumps(sources))
+    return [{"role": "system", "content": PEDAGOGY_SYSTEM},
+            *[dict(m) for m in scenario.history], {"role": "user", "content": user}]
+
+
+def render_chat_text(tokenizer, messages, *, add_generation_prompt=True, enable_thinking=False):
+    """Match inference's Qwen3 thinking-off chat-template invocation."""
+    try:
+        return tokenizer.apply_chat_template(messages, tokenize=False,
+                                             add_generation_prompt=add_generation_prompt,
+                                             enable_thinking=enable_thinking)
+    except TypeError:
+        return tokenizer.apply_chat_template(messages, tokenize=False,
+                                             add_generation_prompt=add_generation_prompt)
 
 # --------------------------------------------------------------------------------------------
 # Experiment 3: LLM judge. Dimensions follow the BEA 2025 shared task (MRBench).

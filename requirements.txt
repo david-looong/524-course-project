@@ -4,7 +4,7 @@ rank_bm25>=0.2.2
 tqdm>=4.66
 
 # Dense retrieval
-sentence-transformers>=3.0
+sentence-transformers>=3.4  # local_files_only loading
 
 # Local LLM (Colab T4). Qwen3 needs transformers >= 4.51.
 torch>=2.2
@@ -14,6 +14,9 @@ bitsandbytes>=0.43   # only needed with --load-in-4bit
 
 # Optional: API judge / reference model
 anthropic>=0.40
+
+# Optional, only for loading an already provisioned LoRA adapter (no trainer yet)
+# peft>=0.15
 
 # Tests
 pytest>=7

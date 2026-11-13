@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from typing import Callable, Dict, List, Optional
 
-from . import config
+from . import config, prompts
 
 Message = Dict[str, str]  # {"role": "system"|"user"|"assistant", "content": str}
 _THINK = re.compile(r"<think>.*?</think>", re.S)
@@ -34,18 +34,34 @@ class HFChatLLM(ChatLLM):
     Thinking mode is disabled via the chat template to save tokens.
     """
 
-    def __init__(self, model_id: str = config.TUTOR_MODEL, load_in_4bit: bool = False,
-                 batch_size: int = 8, enable_thinking: bool = False):
+    def __init__(self, model_id: Optional[str] = None, load_in_4bit: bool = False,
+                 batch_size: int = 8, enable_thinking: bool = False,
+                 offline: bool = config.OFFLINE,
+                 adapter_path: Optional[str] = None):
+        model_id = config.resolve_resource(model_id or config.LOCAL_MODEL_PATH or config.TUTOR_MODEL,
+                                           "model", offline)
+        if adapter_path is not None:
+            adapter_path = config.validate_local_resource(adapter_path, "adapter")
+            try:
+                from peft import PeftModel
+            except ImportError as exc:
+                raise ImportError("Loading a LoRA adapter requires the optional peft package; "
+                                  "use adapter_path=None for the base model.") from exc
+        if batch_size < 1:
+            raise ValueError("batch_size must be positive")
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
-        self.name = model_id
+        self.name = model_id + (f"+adapter:{adapter_path}" if adapter_path else "")
+        self.adapter_path = adapter_path
         self.batch_size = batch_size
         self.enable_thinking = enable_thinking
-        self.tok = AutoTokenizer.from_pretrained(model_id, padding_side="left")
+        self.tok = AutoTokenizer.from_pretrained(model_id, padding_side="left",
+                                                local_files_only=offline, trust_remote_code=False)
         if self.tok.pad_token is None:
             self.tok.pad_token = self.tok.eos_token
-        kw = {"device_map": "auto"}
+        kw = {"device_map": "auto", "local_files_only": offline,
+              "trust_remote_code": False, "use_safetensors": True}
         if load_in_4bit:
             from transformers import BitsAndBytesConfig
 
@@ -54,14 +70,13 @@ class HFChatLLM(ChatLLM):
         else:
             kw["torch_dtype"] = torch.float16
         self.model = AutoModelForCausalLM.from_pretrained(model_id, **kw).eval()
+        if adapter_path is not None:
+            self.model = PeftModel.from_pretrained(self.model, adapter_path,
+                                                  local_files_only=True, is_trainable=False).eval()
         self._torch = torch
 
     def _render(self, msgs: List[Message]) -> str:
-        try:
-            return self.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True,
-                                                enable_thinking=self.enable_thinking)
-        except TypeError:  # non-Qwen templates don't take enable_thinking
-            return self.tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+        return prompts.render_chat_text(self.tok, msgs, enable_thinking=self.enable_thinking)
 
     def generate(self, conversations, max_new_tokens=256, temperature=0.0):
         outs: List[str] = []
@@ -87,7 +102,10 @@ class AnthropicChatLLM(ChatLLM):
     another model instead of failing the run.
     """
 
-    def __init__(self, model: str = config.JUDGE_MODEL):
+    def __init__(self, model: str = config.JUDGE_MODEL, offline: bool = config.OFFLINE):
+        if offline:
+            raise ValueError("Anthropic API is disabled in strict offline mode. "
+                             "Use scripted/HF with local resources, or explicitly set offline=False.")
         import anthropic
 
         self.client = anthropic.Anthropic()

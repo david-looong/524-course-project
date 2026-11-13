@@ -1,16 +1,61 @@
-__pycache__/
-*.pyc
-*.egg-info/
+# Local supporting work and development instructions
+/scratch/
+AGENTS.md
+/PLAN.md
+/PROJECT_CONTEXT.md
+/DATA_PREPARATION.md
+/MATHDIAL_AUDIT.md
+/*_PLAN.md
+/*_CONTEXT.md
+/*_AUDIT.md
+/*_PREPARATION.md
+/CODEX*.md
+/Project Plan.pdf
+
+# External inputs and generated outputs; retain only fixed evaluation references
+/data/*
+!/data/samples/
+/data/samples/*
+!/data/samples/test_500.json
+!/data/samples/val_300.json
+/results/
+/models/
+/adapters/
+/checkpoints/
+/logs/
+/runs/
+/wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+pytorch_model*.bin
+adapter_model*.bin
+*.log
+
+# Python environments, build products, and caches
 .venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+build/
+dist/
 .ipynb_checkpoints/
 .DS_Store
 
-# Data and caches are downloaded/regenerated, not committed
-data/tqa/
-data/cache/
-
-# Raw result dumps can get large; commit summaries instead
-results/**/*.jsonl
-!results/.gitkeep
-
-Project Plan.pdf
+# Credentials and machine-local environment files
+.env
+.env.*
+!.env.example
+.envrc
+.aws/
+credentials*.json
+service_account*.json

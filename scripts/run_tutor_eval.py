@@ -35,9 +35,26 @@ def main():
     ap.add_argument("--backend", default="hf", choices=["hf", "anthropic", "scripted"])
     ap.add_argument("--load-in-4bit", action="store_true")
     ap.add_argument("--batch-size", type=int, default=8)
+    ap.add_argument("--model", default=None, help="explicit local model path in offline mode")
+    ap.add_argument("--adapter-path", default=config.LORA_ADAPTER_PATH, help="local LoRA directory")
+    ap.add_argument("--policy-mode", choices=config.POLICY_MODES, default="rule")
+    ap.add_argument("--evaluation-condition", choices=tuple(config.EVALUATION_CONDITIONS), default=None,
+                    help="future 2x2 factors; fixes RAG on and overrides --condition")
     ap.add_argument("--limit", type=int, default=200, help="tutor turns are slower than QA; 200 is plenty")
     ap.add_argument("--seed", type=int, default=config.SEED)
     args = ap.parse_args()
+
+    factors = config.EVALUATION_CONDITIONS.get(args.evaluation_condition)
+    adapter = args.adapter_path
+    if factors:
+        args.condition = "rag"
+        adapter = adapter if factors["use_adapter"] else None
+        if factors["use_adapter"] and not adapter:
+            ap.error("fine-tuned condition requires --adapter-path (local LoRA snapshot)")
+    if adapter and args.backend != "hf":
+        ap.error("LoRA adapters require --backend hf")
+    if factors and factors["use_adapter"] and args.backend != "hf":
+        ap.error("fine-tuned conditions require --backend hf")
 
     lessons, _ = load_tqa()
     chunks = build_chunks(lessons, args.chunking)
@@ -46,21 +63,31 @@ def main():
     items = [(q, rng.choice(q.distractors)) for q in qs]  # same wrong answers for every condition
 
     retriever = build_retriever(args.retriever, chunks) if args.condition != "no_retrieval" else None
-    llm_kw = {"load_in_4bit": args.load_in_4bit, "batch_size": args.batch_size} if args.backend == "hf" else {}
-    tutor = Tutor(build_llm(args.backend, **llm_kw), retriever, args.k, args.condition)
+    llm_kw = {"load_in_4bit": args.load_in_4bit, "batch_size": args.batch_size,
+              "adapter_path": adapter} if args.backend == "hf" else {}
+    if args.model:
+        llm_kw["model" if args.backend == "anthropic" else "model_id"] = args.model
+    tutor = Tutor(build_llm(args.backend, **llm_kw), retriever, args.k, args.condition,
+                  policy_mode=args.policy_mode, use_profile=factors["use_profile"] if factors else None)
     # One synthetic student; questions are ordered by lesson so the profile builds up within a lesson.
-    profile = StudentProfile("distractor_student") if args.condition == "rag_profile" else None
+    profile = StudentProfile("distractor_student") if tutor.use_profile else None
     turns = tutor.step_batch(items, profile)
 
     grounding = concept_grounding(turns, {q.qid: q for q in qs}, BM25Retriever(chunks))
-    rows = [dict(t.to_dict(), concept_grounding=g) for t, g in zip(turns, grounding)]
+    rows = [dict(t.to_dict(), concept_grounding=g, evaluation_condition=args.evaluation_condition,
+                 model=tutor.llm.name) for t, g in zip(turns, grounding)]
     summary = {
         "condition": args.condition, "retriever": args.retriever if retriever else None, "k": args.k,
         "n": len(rows), "diagnosis_parsed": sum(bool(t.diagnosis) for t in turns) / len(turns),
         "concept_grounding@3": bootstrap_ci(grounding),
         "moves": dict(collections.Counter(t.move for t in turns)),
+        "policy_mode": args.policy_mode, "evaluation_condition": args.evaluation_condition,
+        "model": tutor.llm.name, "adapter_path": adapter, "use_profile": tutor.use_profile,
+        "fallbacks": sum(t.fallback_used for t in turns),
     }
-    tag = args.condition + (f"_{args.retriever}" if retriever else "")
+    tag = (args.evaluation_condition or args.condition) + (f"_{args.retriever}" if retriever else "")
+    if args.policy_mode != "rule" or adapter:
+        tag += "_" + args.policy_mode + ("_adapter" if adapter else "")
     _common.write_jsonl(rows, config.RESULTS_DIR / "tutor" / f"{tag}.jsonl")
     if profile:
         profile.save(config.RESULTS_DIR / "tutor" / f"{tag}_profile.json")
