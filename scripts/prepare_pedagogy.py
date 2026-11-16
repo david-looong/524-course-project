@@ -14,6 +14,11 @@ from tutor_rag.sft_format import format_example, load_local_tokenizer, tokenize_
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     commands = ap.add_subparsers(dest="command", required=True)
+    development = commands.add_parser("development", help="tiny unreviewed development-only candidate exports")
+    development.add_argument("--input", type=Path, required=True, help="existing MathDial candidates.jsonl")
+    development.add_argument("--output-dir", type=Path, required=True, help="fresh directory under scratch/")
+    development.add_argument("--train-limit", type=int, default=8)
+    development.add_argument("--validation-limit", type=int, default=2)
     convert = commands.add_parser("mathdial", help="convert local release JSONL; quarantine ambiguous targets")
     convert.add_argument("--input", type=Path, required=True)
     convert.add_argument("--split", choices=["train", "validation", "test"], required=True)
@@ -45,6 +50,11 @@ def main(argv=None):
     verify.add_argument("--output", type=Path, help="optional tokenized JSONL (labels include -100)")
     args = ap.parse_args(argv)
     try:
+        if args.command == "development":
+            from tutor_rag.training import prepare_development_data
+            report = prepare_development_data(args.input, args.output_dir, args.train_limit, args.validation_limit)
+            print(json.dumps(report, indent=2))
+            return 0
         inputs = [args.input] if args.command == "mathdial" else args.input + args.held_out
         if args.command == "mathdial" and args.mapping_overrides:
             inputs.append(args.mapping_overrides)

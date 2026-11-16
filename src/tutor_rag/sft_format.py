@@ -33,7 +33,8 @@ def format_example(record, *, use_profile=True, allow_fixtures=False, allow_unre
         "split": record["split"], "use_profile": use_profile,
         "prompt_messages": prompt_messages, "target_text": target_text,
         "messages": prompt_messages + [{"role": "assistant", "content": target_text}],
-        "training_eligible": (record["split"] == "train" and not synthetic and record["review_status"] == "approved"
+        "training_eligible": (record["split"] == "train" and not synthetic and not record.get("development_only")
+                              and record["review_status"] == "approved"
                               and record["provenance"]["schema_verified"]
                               and record["provenance"]["license"]["name"] is not None),
     }

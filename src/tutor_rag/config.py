@@ -1,6 +1,7 @@
 """Shared paths and defaults. Change values here, not inside scripts, so every run uses the same settings."""
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -50,6 +51,15 @@ EVALUATION_CONDITIONS = {
     "finetuned_no_profile": {"use_adapter": True, "use_profile": False},
     "finetuned_profile": {"use_adapter": True, "use_profile": True},
 }
+
+
+def select_device(torch):
+    """Prefer CUDA, then Apple MPS, otherwise CPU; no model allocation."""
+    cuda = getattr(torch, "cuda", None)
+    if cuda is not None and cuda.is_available():
+        return "cuda"
+    mps = getattr(getattr(torch, "backends", None), "mps", None)
+    return "mps" if mps is not None and mps.is_available() else "cpu"
 
 
 def validate_local_resource(source, kind: str) -> str:
@@ -126,3 +136,24 @@ def resolve_resource(source, kind: str, offline: bool = OFFLINE) -> str:
     if offline or Path(source).expanduser().exists() or source.startswith(("/", "~", ".")):
         return validate_local_resource(source, kind)
     return source
+
+
+def validate_adapter_base(adapter_path, model_path):
+    """Check provenance from this trainer; externally provisioned adapters still work."""
+    provenance = Path(adapter_path) / "training_provenance.json"
+    if not provenance.is_file():
+        return
+    try:
+        recorded = json.loads(provenance.read_text())
+        fingerprints = {"config.json": recorded["model_config_sha256"],
+                        **recorded["base_tokenizer_sha256"]}
+        if not {"config.json", "tokenizer.json"}.issubset(fingerprints) or any(
+                name not in {"config.json", "tokenizer.json", "tokenizer_config.json", "chat_template.jinja"}
+                or not isinstance(value, str) or len(value) != 64 for name, value in fingerprints.items()):
+            raise ValueError("invalid snapshot fingerprints")
+    except (ValueError, KeyError, TypeError) as exc:
+        raise ValueError(f"Invalid adapter training provenance at {provenance}: {exc}") from exc
+    for name, expected in fingerprints.items():
+        path = Path(model_path) / name
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Adapter/base mismatch for {name}; use the exact base snapshot recorded in {provenance}")

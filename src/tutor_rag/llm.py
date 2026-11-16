@@ -27,12 +27,7 @@ class ChatLLM:
 
 
 class HFChatLLM(ChatLLM):
-    """Qwen3 on a Colab T4.
-
-    T4 has no fast bf16, so we load in fp16 (4B params ~ 8 GB, fits in 16 GB).
-    If outputs look degenerate (fp16 overflow), pass load_in_4bit=True instead.
-    Thinking mode is disabled via the chat template to save tokens.
-    """
+    """Local Qwen3: CUDA fp16, then MPS/CPU fp32; optional CUDA-only 4-bit loading."""
 
     def __init__(self, model_id: Optional[str] = None, load_in_4bit: bool = False,
                  batch_size: int = 8, enable_thinking: bool = False,
@@ -42,6 +37,7 @@ class HFChatLLM(ChatLLM):
                                            "model", offline)
         if adapter_path is not None:
             adapter_path = config.validate_local_resource(adapter_path, "adapter")
+            config.validate_adapter_base(adapter_path, model_id)
             try:
                 from peft import PeftModel
             except ImportError as exc:
@@ -52,6 +48,9 @@ class HFChatLLM(ChatLLM):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
+        self.device = config.select_device(torch)
+        if load_in_4bit and self.device != "cuda":
+            raise ValueError("4-bit loading requires CUDA; use ordinary loading on MPS/CPU")
         self.name = model_id + (f"+adapter:{adapter_path}" if adapter_path else "")
         self.adapter_path = adapter_path
         self.batch_size = batch_size
@@ -60,7 +59,7 @@ class HFChatLLM(ChatLLM):
                                                 local_files_only=offline, trust_remote_code=False)
         if self.tok.pad_token is None:
             self.tok.pad_token = self.tok.eos_token
-        kw = {"device_map": "auto", "local_files_only": offline,
+        kw = {"device_map": {"": "cuda:0" if self.device == "cuda" else self.device}, "local_files_only": offline,
               "trust_remote_code": False, "use_safetensors": True}
         if load_in_4bit:
             from transformers import BitsAndBytesConfig
@@ -68,7 +67,7 @@ class HFChatLLM(ChatLLM):
             kw["quantization_config"] = BitsAndBytesConfig(
                 load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
         else:
-            kw["torch_dtype"] = torch.float16
+            kw["torch_dtype"] = torch.float16 if self.device == "cuda" else torch.float32
         self.model = AutoModelForCausalLM.from_pretrained(model_id, **kw).eval()
         if adapter_path is not None:
             self.model = PeftModel.from_pretrained(self.model, adapter_path,
@@ -80,6 +79,7 @@ class HFChatLLM(ChatLLM):
 
     def generate(self, conversations, max_new_tokens=256, temperature=0.0):
         outs: List[str] = []
+        self.last_raw_outputs = []
         for i in range(0, len(conversations), self.batch_size):
             prompts = [self._render(m) for m in conversations[i:i + self.batch_size]]
             enc = self.tok(prompts, return_tensors="pt", padding=True).to(self.model.device)
@@ -91,7 +91,9 @@ class HFChatLLM(ChatLLM):
             with self._torch.no_grad():
                 ids = self.model.generate(**enc, **gen_kw)
             for row in ids[:, enc["input_ids"].shape[1]:]:
-                outs.append(_THINK.sub("", self.tok.decode(row, skip_special_tokens=True)).strip())
+                decoded = self.tok.decode(row, skip_special_tokens=True)
+                self.last_raw_outputs.append(decoded)
+                outs.append(_THINK.sub("", decoded).strip())
         return outs
 
 

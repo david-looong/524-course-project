@@ -6,16 +6,16 @@ tqdm>=4.66
 # Dense retrieval
 sentence-transformers>=3.4  # local_files_only loading
 
-# Local LLM (Colab T4). Qwen3 needs transformers >= 4.51.
+# Local LLM (Colab T4). Keep aligned with the validated training extra.
 torch>=2.2
-transformers>=4.51
+transformers>=4.51,<5
 accelerate>=0.30
 bitsandbytes>=0.43   # only needed with --load-in-4bit
 
 # Optional: API judge / reference model
 anthropic>=0.40
 
-# Optional, only for loading an already provisioned LoRA adapter (no trainer yet)
+# Optional: LoRA training/adapter loading (pip install -e '.[training]')
 # peft>=0.15
 
 # Tests

@@ -94,7 +94,7 @@ class ResourceTests(OfflineTests):
                 return result
             return SimpleNamespace(from_pretrained=f)
 
-        modules = {"torch": SimpleNamespace(float16="fp16"),
+        modules = {"torch": SimpleNamespace(float16="fp16", float32="fp32"),
                    "transformers": SimpleNamespace(AutoTokenizer=load("tokenizer", tok),
                                                     AutoModelForCausalLM=load("model", base)),
                    "peft": SimpleNamespace(PeftModel=load("adapter", base))}
