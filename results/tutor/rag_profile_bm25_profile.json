@@ -1,0 +1,401 @@
+{
+ "student_id": "distractor_student",
+ "concepts": {
+  "L_0001": {
+   "name": "the nature of science",
+   "attempts": 2,
+   "correct": 0,
+   "consecutive_misses": 2,
+   "misconceptions": [
+    "The student believes that a theory in science is something that is unlikely and not a fact.",
+    "The student believes that a scientific hypothesis must be proven true rather than being testable and potentially false"
+   ]
+  },
+  "L_0027": {
+   "name": "storms",
+   "attempts": 3,
+   "correct": 0,
+   "consecutive_misses": 3,
+   "misconceptions": [
+    "The student believes that only hail is a feature of strong thunderstorms, ignoring the possibility of other common features like heavy rain and high winds.",
+    "The student believes that thunder is caused by clouds rubbing together, which is a misconception about the actual mechanism of thunder formation.",
+    "The student believes that tornadoes can only form in the presence of thunderstorms, which is incorrect as tornadoes form at the front of severe thunderstorms, not that there are no tornadoes without thunderstorms."
+   ]
+  },
+  "L_0028": {
+   "name": "weather forecasting",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "the student believes only satellites collect weather data in the atmosphere"
+   ]
+  },
+  "L_0101": {
+   "name": "blizzards",
+   "attempts": 2,
+   "correct": 0,
+   "consecutive_misses": 2,
+   "misconceptions": [
+    "The student believes blizzards are part of hurricanes instead of mid-latitude cyclones.",
+    "The student believes that a moisture-filled air mass moving over cold land does not lead to heavy snowfall, contradicting the process of lake-effect snow."
+   ]
+  },
+  "L_0164": {
+   "name": "extinction and radiation of life",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes only niche filling occurred after the dinosaurs went extinct, ignoring the broader evolutionary changes like adaptive radiation and dominance of mammals."
+   ]
+  },
+  "L_0195": {
+   "name": "history of paleozoic life",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that the Permian extinction was the only mass extinction in the Paleozoic Era, which is incorrect as there were other mass extinctions during this period."
+   ]
+  },
+  "L_0353": {
+   "name": "weather maps",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that barometric pressure at elevation is shown graphically on a weather map, but they incorrectly chose height of cloud base as the answer, suggesting they may not understand what is typically displayed on weather maps."
+   ]
+  },
+  "L_0357": {
+   "name": "wind power",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that gravity, not convection, is responsible for creating wind."
+   ]
+  },
+  "L_0359": {
+   "name": "scientific ways of thinking",
+   "attempts": 2,
+   "correct": 0,
+   "consecutive_misses": 2,
+   "misconceptions": [
+    "The student believes that scientific knowledge is theoretical rather than evolving.",
+    "The student believes that scientific knowledge is theoretical rather than evolving, which may lead them to incorrectly assess the importance of a questioning attitude in scientific thinking."
+   ]
+  },
+  "L_0361": {
+   "name": "the scientific method",
+   "attempts": 2,
+   "correct": 0,
+   "consecutive_misses": 2,
+   "misconceptions": [
+    "The student believes a scientific hypothesis must be true rather than testable and falsifiable.",
+    "The student believes that experimental results agreeing with predictions prove the hypothesis is a theory rather than providing support for it."
+   ]
+  },
+  "L_0365": {
+   "name": "evolution and classification of plants",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that a dominant sporophyte generation is important because it needs less water, but the correct reason is that it has a back-up copy of each gene."
+   ]
+  },
+  "L_0366": {
+   "name": "plant responses and special adaptations",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes aquatic plants need a thick cuticle to waterproof their stems and leaves, which is incorrect as the text states they do not need such adaptations."
+   ]
+  },
+  "L_0367": {
+   "name": "what are animals",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that not all animals have internal digestion, possibly confusing animals with other heterotrophs like fungi."
+   ]
+  },
+  "L_0372": {
+   "name": "insects and other arthropods",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that insects are not the majority of all known organisms."
+   ]
+  },
+  "L_0373": {
+   "name": "echinoderms and invertebrate chordates",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only the dorsal hollow nerve cord is a characteristic of chordates, ignoring the other traits like post-anal tail, pharyngeal slits, and notochord."
+   ]
+  },
+  "L_0380": {
+   "name": "primates",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that human beings are the only primates capable of making and using tools, which is incorrect."
+   ]
+  },
+  "L_0381": {
+   "name": "understanding animal behavior",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only mammals make and use tools to solve problems, ignoring the example of birds like crows in the textbook passages."
+   ]
+  },
+  "L_0414": {
+   "name": "flow of energy",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that there are often more than four trophic levels in a food chain or food web."
+   ]
+  },
+  "L_0416": {
+   "name": "ecosystem change",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that climax communities are the same for all ecosystems, which is incorrect as the passage states they can vary based on climate."
+   ]
+  },
+  "L_0429": {
+   "name": "mendels discoveries",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that Mendels discoveries do not form the basis of genetics."
+   ]
+  },
+  "L_0430": {
+   "name": "introduction to genetics",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that all traits Mendel studied are polygenic, when in fact Mendel studied traits that follow simple Mendelian patterns."
+   ]
+  },
+  "L_0431": {
+   "name": "advances in genetics",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes the polymerase chain reaction is not a technique for making many copies of a gene."
+   ]
+  },
+  "L_0438": {
+   "name": "archaea",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that archaeans do not make up a significant portion of Earth's total mass of living things."
+   ]
+  },
+  "L_0448": {
+   "name": "animal like protists",
+   "attempts": 2,
+   "correct": 0,
+   "consecutive_misses": 2,
+   "misconceptions": [
+    "The student believes that ciliates move using a tail that rotates in a propeller-like fashion, when in fact flagellates do.",
+    "The student believes that the foot, a structure associated with mollusks, is used for movement by amoebas, which are animal-like protists."
+   ]
+  },
+  "L_0450": {
+   "name": "arachnids",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only the trachea is a breathing system for arachnids, ignoring the book lung option."
+   ]
+  },
+  "L_0452": {
+   "name": "arthropods",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that 'arthropods' solely refers to jointed legs, ignoring the broader definition that includes jointed appendages of various types."
+   ]
+  },
+  "L_0463": {
+   "name": "bird reproduction",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes only the amnion is present in a bird egg, ignoring the other features described in the passage."
+   ]
+  },
+  "L_0464": {
+   "name": "birds",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that flightless birds evolved solely due to living on isolated islands, ignoring other possible reasons like lack of predators or limited resources."
+   ]
+  },
+  "L_0526": {
+   "name": "frogs and toads",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only webbed finger-like parts are a characteristic of adult frogs, ignoring the other features listed in the textbook."
+   ]
+  },
+  "L_0555": {
+   "name": "human vision",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that color vision is primarily for finding trees with green leaves rather than for identifying ripe fruit."
+   ]
+  },
+  "L_0558": {
+   "name": "importance of arthropods",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only a small number of insect species are edible, missing the information that over 1,900 edible insect species exist."
+   ]
+  },
+  "L_0560": {
+   "name": "importance of birds",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that birds only eat insects and not other types of food."
+   ]
+  },
+  "L_0562": {
+   "name": "importance of insects",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that not all insects fertilize the soil, contradicting the textbook passage that states all insects fertilize the soil with nutrients from their droppings."
+   ]
+  },
+  "L_0566": {
+   "name": "importance of reptiles",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that the statement 'a lot of people believe reptiles taste good' is false, suggesting they may not understand that personal beliefs about taste can vary and are not necessarily based on objective truth."
+   ]
+  },
+  "L_0600": {
+   "name": "microevolution and macroevolution",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that all finches on the Galpagos Islands constitute a single population, not recognizing that populations are defined as groups of organisms of the same species living in the same area."
+   ]
+  },
+  "L_0633": {
+   "name": "plant hormones",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes auxin is responsible for conserving water, but abscisic acid is the correct hormone for this function."
+   ]
+  },
+  "L_0639": {
+   "name": "predation",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that leaf insects mimicking leaves is a form of parasitism, rather than recognizing it as camouflage."
+   ]
+  },
+  "L_0651": {
+   "name": "protists nutrition",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes only plant-like protists perform all the functions necessary for life, ignoring that all protists, regardless of type, must perform these functions."
+   ]
+  },
+  "L_0653": {
+   "name": "punnett squares",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only one of the four possible offspring will be tall, instead of recognizing that three out of four should be tall based on Mendel's laws"
+   ]
+  },
+  "L_0671": {
+   "name": "scientific theories",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that evidence is only something measurable, ignoring the broader definition that includes direct observations and experimental data."
+   ]
+  },
+  "L_0712": {
+   "name": "what is science",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes Maria Goeppert-Mayer was the first woman to win a Nobel prize, but she was not."
+   ]
+  },
+  "L_0745": {
+   "name": "scientific investigation",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that only publishing in peer-reviewed journals is a way for scientists to communicate their results, ignoring other methods like presenting at meetings or writing articles."
+   ]
+  },
+  "L_0974": {
+   "name": "oceanic pressure",
+   "attempts": 1,
+   "correct": 0,
+   "consecutive_misses": 1,
+   "misconceptions": [
+    "The student believes that the depth of the water is related to the photic zone rather than the aphotic zone where extreme pressure exists."
+   ]
+  }
+ },
+ "help_stats": {},
+ "max_misconceptions": 3
+}

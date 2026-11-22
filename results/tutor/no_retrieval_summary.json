@@ -1,0 +1,15 @@
+{
+ "condition": "no_retrieval",
+ "retriever": null,
+ "k": 3,
+ "n": 50,
+ "diagnosis_parsed": 1.0,
+ "concept_grounding@3": {
+  "mean": 0.8,
+  "lo": 0.68,
+  "hi": 0.9
+ },
+ "moves": {
+  "socratic_question": 50
+ }
+}

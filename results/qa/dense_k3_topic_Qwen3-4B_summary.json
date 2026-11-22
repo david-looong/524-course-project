@@ -1,0 +1,17 @@
+{
+ "retriever": "dense",
+ "k": 3,
+ "chunking": "topic",
+ "model": "Qwen/Qwen3-4B",
+ "n": 500,
+ "accuracy": {
+  "mean": 0.866,
+  "lo": 0.836,
+  "hi": 0.896
+ },
+ "unparsed": 0,
+ "accuracy_mc": 0.8442906574394463,
+ "accuracy_tf": 0.8957345971563981,
+ "accuracy_when_gold_retrieved": 0.8740157480314961,
+ "accuracy_when_gold_missed": 0.8403361344537815
+}
