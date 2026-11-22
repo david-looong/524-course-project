@@ -112,6 +112,7 @@ it tries every level). These numbers come from a simulation whose rules we wrote
 - R@3 by question type: multiple choice is BM25 0.844, dense 0.768. True/false is BM25 0.791, dense 0.754.
 - BM25 fails on word sense ("poles" retrieves magnetic poles; "mold" retrieves fossil molds).
 - **Lesson-level recall probably understates retrieval quality.** TQA has overlapping textbooks, so the same fact can appear in several lessons. In 15 shared misses, most retrieved titles looked able to answer the question, and dense looked better than BM25. This is from titles only; `miss_labels.csv` (30 misses, 60 passage sets) will measure it.
+- **Update (2026-11-22, Qwen3-4B question answering):** retrieval misses do not change accuracy. On the 62 questions both retrievers missed, accuracy is 0.887 with no retrieval, 0.871 with BM25 and 0.887 with dense. These questions are easier than average (0.887 vs. 0.792 overall with no retrieval): retrieval fails mostly on general-knowledge questions the model already answers correctly. So the overall gain from retrieval comes from questions where the gold lesson was found. The higher accuracy on dense's own misses (0.840 vs. BM25's 0.798) reflects a different, easier question set, not more useful passages.
 - Decision: do not pick a retriever from recall alone. Run both through question answering.
 
 ### Known caveats to address in the report
