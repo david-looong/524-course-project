@@ -41,7 +41,7 @@ def main():
 
     lessons, _ = load_tqa()
     chunks = build_chunks(lessons, args.chunking)
-    qs = sorted(load_sample(args.sample)[: args.limit], key=lambda q: (q.lesson_id, q.qid))
+    qs = sorted(load_sample(args.sample, limit=args.limit), key=lambda q: (q.lesson_id, q.qid))
     rng = random.Random(args.seed)
     items = [(q, rng.choice(q.distractors)) for q in qs]  # same wrong answers for every condition
 

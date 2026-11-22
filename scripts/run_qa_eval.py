@@ -31,7 +31,7 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     args = ap.parse_args()
 
-    qs = load_sample(args.sample)[: args.limit]
+    qs = load_sample(args.sample, limit=args.limit)
     lessons, _ = load_tqa()
     retriever = build_retriever(args.retriever, build_chunks(lessons, args.chunking))
     llm_kw = {}

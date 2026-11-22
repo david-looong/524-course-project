@@ -144,6 +144,14 @@ def save_sample(qs: List[Question], path: Path) -> None:
         json.dump([asdict(q) for q in qs], f, indent=1)
 
 
-def load_sample(path: Path) -> List[Question]:
+def load_sample(path: Path, limit: Optional[int] = None, seed: int = config.SEED) -> List[Question]:
+    """Load a fixed sample. With `limit`, take a seeded random subset (the same one on every run).
+
+    Samples are stored sorted by qid, and qids follow lesson order, so slicing the first N
+    would return only a handful of lessons.
+    """
     with open(path) as f:
-        return [Question(**d) for d in json.load(f)]
+        qs = [Question(**d) for d in json.load(f)]
+    if limit is not None and limit < len(qs):
+        qs = sorted(random.Random(seed).sample(qs, limit), key=lambda q: q.qid)
+    return qs
