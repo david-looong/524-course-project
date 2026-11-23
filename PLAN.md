@@ -19,7 +19,7 @@ improve its ability to diagnose and address student errors, compared with an ung
 | # | Decision | Why |
 |---|---|---|
 | 1 | **Domain: TQA (middle-school science), not history.** | TQA gives free automatic scoring: multiple-choice answers, a gold lesson per question for retrieval scoring, and wrong options to stand in for student mistakes. History would mean building that ourselves (2-3 days of a 14-day budget). The tutor design doesn't depend on the subject, so Laura's history examples still work in the presentation to explain the teaching approach. |
-| 2 | **No fine-tuning or RL.** Listed as future work. | No tutoring-dialogue training data for our domain, a free T4, and no time to evaluate a trained model. Everything is done by prompting. |
+| 2 | **No fine-tuning or RL in the reported results.** Fine-tuning is explored as a prototype on the `finetuning` branch (Claudia: MathDial data pipeline, LoRA/QLoRA trainer, base vs. fine-tuned comparison setup) and presented as work in progress. RL stays future work. | All reported results use prompting only. No adapter has been trained yet: training needs human-reviewed examples, and MathDial is math tutoring while our tutor teaches science. The prototype is included if a trained adapter and a comparison are ready before the report. |
 | 3 | **No GraphRAG, hierarchical RAG or multi-hop retrieval.** | TQA's lesson and topic structure is already a natural two-level hierarchy. The chunking comparison is fixed windows vs. one chunk per topic section. |
 | 4 | One small open model (**Qwen3-4B**, thinking mode off) for every tutor condition. | Retrieval and profile are then the only variables. Thinking off saves T4 time. |
 | 5 | Diagnosis and response are **separate model calls**. | Each can be scored and debugged on its own. |
@@ -74,9 +74,9 @@ Code map: `src/tutor_rag/` (`tutor.py` ties it together). See the [README](READM
 
 | # | Experiment | Measures | Status |
 |---|---|---|---|
-| 1a | Retrieval: BM25 / dense / hybrid × chunking | Lesson recall@1, 3, 5, 10 and MRR, with bootstrap 95% CIs | BM25 done; dense and hybrid to run |
-| 1b | Question answering: none / BM25 / dense / oracle, k = 1, 3, 5 | Accuracy (with CI), split by question type and by whether the gold lesson was retrieved | To run on Colab |
-| 2 | Tutor diagnosis on simulated mistakes (a wrong option is the student's answer): no retrieval / RAG / RAG + profile | Concept grounding@3 (does the diagnosed concept lead back to the gold lesson? an automatic **proxy**), share of diagnoses that parse, distribution of moves | To run |
+| 1a | Retrieval: BM25 / dense / hybrid × chunking | Lesson recall@1, 3, 5, 10 and MRR, with bootstrap 95% CIs | BM25 and dense done on topic chunks; hybrid and dense on other chunkings to run |
+| 1b | Question answering: none / BM25 / dense / oracle, k = 1, 3, 5 | Accuracy (with CI), split by question type and by whether the gold lesson was retrieved | k = 3 done (Qwen3-4B, all 500 questions): none 0.792, BM25 0.876, dense 0.866, oracle 0.876; both retrievers beat none at p < 0.001. k = 1 and 5 to run |
+| 2 | Tutor diagnosis on simulated mistakes (a wrong option is the student's answer): no retrieval / RAG / RAG + profile | Concept grounding@3 (does the diagnosed concept lead back to the gold lesson? an automatic **proxy**), share of diagnoses that parse, distribution of moves | Pilot done (50 questions, BM25): all diagnoses parse; concept grounding 0.80 / 0.82 / 0.80, no difference. Full 200-question run to do |
 | 3 | Teaching quality: LLM judge on the experiment 2 responses | Four dimensions following the BEA 2025 shared task (MRBench): mistake identified, accurate and grounded, doesn't reveal the answer, actionable. Judge vs. hand labels on 50 items (agreement, Cohen's kappa) | To run |
 | 4 | Simulated students (no model needed) | Precision of recovered weak topics; how often the planted help level is recovered; help turns per miss, adaptive vs. fixed ladder | First run done |
 | — | Error analysis | Missed retrieval vs. context ignored vs. misread question (compare oracle and BM25 runs, read 30 failures) | After 1b |
@@ -138,15 +138,15 @@ Everyone works on the slides, the demo and the report in the last three days.
 ## Schedule
 
 Day 1 = Sun Nov 8. **Feature freeze at the end of day 9 (Mon Nov 16).** After that it's experiments and writing only.
-Presentation date: _fill in_.
+Presentation date: Tuesday, Nov 24
 
 | Days | David | Claudia | Laura | Casey |
 |---|---|---|---|---|
-| 1-3 (Nov 8-10) | ~~TQA loader, BM25 index~~ (done); ~~dense retriever on Colab~~ (done) | ~~Two chunking strategies~~ (done); try one more (e.g. 256-word windows, or topic + adjunct) | Prompts for the 5 moves; check the move rules in `policy.py` | ~~Accuracy, recall@k scripts, fixed sample~~ (done); decide the judge backend |
-| 4-6 (Nov 11-13) | Run experiment 1b (all retrieval conditions) on Colab | Compare chunking by recall (1a, dense + hybrid) | Diagnosis prompt; tune prompts on `val_300` | Review 1b results, bootstrap comparisons |
-| 7-9 (Nov 14-16) | Connect the tutor loop, run experiment 2 | Error analysis: missed retrieval vs. context ignored | Personas and the simulated student run; demo script | Run experiment 2 summaries |
-| 10-11 (Nov 17-18) | Freeze code, finish README | Figures for retrieval | Demo dry run | LLM judge + 50 hand labels, agreement (experiment 3) |
-| 12-14 (Nov 19-21) | Everyone: slides, live demo, report draft (ACL format, max 5 pages) | | | |
+| 1-3 (Nov 8-10) | ~~TQA loader, BM25 index~~ (done); ~~dense retriever on Colab~~ (done) | ~~Two chunking strategies~~ (done); try one more (e.g. 256-word windows, or topic + adjunct) (not done) | Prompts for the 5 moves; check the move rules in `policy.py` (no prompt or rule changes committed yet) | ~~Accuracy, recall@k scripts, fixed sample~~ (done); decide the judge backend |
+| 4-6 (Nov 11-13) | ~~Run experiment 1b (all retrieval conditions) on Colab~~ (done Nov 22: none / BM25 / dense / oracle at k = 3 on all 500 questions, paired tests, shared-miss check; k = 1 and 5 still to run). Also fixed `--limit` to take a seeded random subset | Compare chunking by recall (1a, dense + hybrid) (not done). Instead started fine-tuning on the `finetuning` branch (Nov 13): MathDial conversion and review tools, training-data validation, SFT formatting with assistant-only loss masking | Diagnosis prompt; tune prompts on `val_300` | Review 1b results, bootstrap comparisons |
+| 7-9 (Nov 14-16) | ~~Connect the tutor loop~~ (done); experiment 2 pilot done Nov 22 (50 questions, three conditions, BM25). Full run (200 questions) still to do for the report | Error analysis: missed retrieval vs. context ignored (not done; `miss_labels.csv` still unlabeled). Added a LoRA/QLoRA trainer and a base vs. fine-tuned comparison setup on `finetuning` (Nov 16). No adapter trained yet: training needs human-reviewed examples | Personas and the simulated student run; demo script | Run experiment 2 summaries |
+| 10-11 (Nov 17-18) | Freeze code, finish README (Colab notebooks and result summaries committed Nov 22) | Figures for retrieval | Demo dry run | LLM judge + 50 hand labels, agreement (experiment 3) |
+| 12-14 (Nov 19-21) | Everyone: slides, live demo, report draft (ACL format, max 5 pages) | | Slides (in progress) | |
 
 **If time runs short:** experiments 1a and 1b alone (retrieval and question answering with error analysis) are a
 complete project. Experiment 2 is the next priority, then 3, then the simulation.
@@ -154,7 +154,7 @@ complete project. Experiment 2 is the next priority, then 3, then the simulation
 ## Open decisions
 
 1. **Judge model.** The code defaults to the Claude API (`claude-opus-5-5` in `config.py`, a few dollars for ~600 judgments, needs an `ANTHROPIC_API_KEY`). The alternative is a larger open model on Colab, which is tight on a T4. Decide by day 3.
-2. **Presentation date**, to fix the schedule above.
+2. ~~**Presentation date**, to fix the schedule above.~~ Resolved: Tuesday, Nov 24.
 3. **TQA license** check before submission.
 4. Whether to run the extra variant that separates the profile text from adaptive move choice (see caveats).
 
