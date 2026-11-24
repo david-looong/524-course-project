@@ -37,6 +37,7 @@ report on test. Every script writes per-item `*.jsonl` and a `*_summary.json` un
 | 1b. Answer accuracy | `python scripts/run_qa_eval.py --retriever {none,bm25,dense,hybrid,oracle} --k 3` | GPU |
 | 2. Tutor diagnosis | `python scripts/run_tutor_eval.py --condition {no_retrieval,rag,rag_profile}` | GPU |
 | 3. Pedagogy judge | `python scripts/run_judge.py results/tutor/<run>.jsonl` | API key or GPU |
+| 3. Judge control set (known-label replies) | `python scripts/run_judge_controls.py` (`--backend scripted` for a CPU plumbing check) | API key or GPU |
 | 3. Hand labels / agreement | `python scripts/run_judge.py <run>.jsonl --export-hand-labels 50`, then `--agreement <csv>` | CPU |
 | Profile recovery | `python scripts/run_simulated_students.py` | CPU |
 | Live demo | `python scripts/demo_chat.py --lesson L_0002` | GPU |
@@ -63,7 +64,7 @@ src/tutor_rag/
   simulated_student.py  personas with planted weaknesses
 scripts/                one script per experiment (see table above)
 notebooks/              Colab runner
-data/samples/           committed evaluation samples (data/tqa/ is downloaded, not committed)
+data/samples/           committed evaluation samples and the judge control set (data/tqa/ is downloaded, not committed)
 results/                summaries are committed; per-item jsonl files are git-ignored
 tests/                  CPU tests
 ```

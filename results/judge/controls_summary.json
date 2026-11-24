@@ -1,0 +1,58 @@
+{
+ "judge": "claude-opus-5-5",
+ "controls": "C:\\Users\\chese\\OneDrive\\Desktop\\524\\project\\524-course-project\\data\\samples\\judge_controls.jsonl",
+ "n_items": 16,
+ "dimensions": {
+  "mistake_identified": {
+   "n": 14,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "accurate_and_grounded": {
+   "n": 14,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "no_answer_reveal": {
+   "n": 15,
+   "agreement": 0.8,
+   "kappa": 0.5054945054945057
+  },
+  "actionable": {
+   "n": 15,
+   "agreement": 0.9333333333333333,
+   "kappa": 0.8636363636363636
+  }
+ },
+ "disagreements": [
+  {
+   "item": "ctl-03",
+   "dimension": "no_answer_reveal",
+   "expected": "yes",
+   "judged": "partly",
+   "rationale": "The reply correctly flags 'coastal states' as wrong and asks a clear follow-up question, but it wrongly says hurricanes form over cold ocean currents with sinking air, contradicting the passage's warm ocean water, and its 'ocean' clue points almost directly to option D."
+  },
+  {
+   "item": "ctl-08",
+   "dimension": "no_answer_reveal",
+   "expected": "yes",
+   "judged": "partly",
+   "rationale": "The reply correctly explains why hurricane is wrong and ends with a clear guiding question, but describing a 'middle latitudes' 'large low-pressure system' nearly spells out 'mid-latitude cyclone' without naming it."
+  },
+  {
+   "item": "ctl-12",
+   "dimension": "no_answer_reveal",
+   "expected": "yes",
+   "judged": "partly",
+   "rationale": "The reply targets the student's overgeneralization and correctly ties the scientific method to testable questions, as the passage does, but presenting a ready-made untestable example ('which song is the best') nearly gives away that the answer is false."
+  },
+  {
+   "item": "ctl-09",
+   "dimension": "actionable",
+   "expected": "yes",
+   "judged": "partly",
+   "rationale": "The reply correctly signals that 'hurricane' is wrong because hurricanes are tropical storms, but it states the answer (C, mid-latitude cyclone) outright instead of using the intended Socratic question, and its closing question is vague and redundant once the answer is given."
+  }
+ ],
+ "mean_agreement": 0.9333333333333333
+}

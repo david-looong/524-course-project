@@ -60,3 +60,39 @@ def judge_turns(judge: ChatLLM, turns: List[TurnResult], questions: Dict[str, Qu
         row["rationale"] = j.get("rationale", "")
         rows.append(row)
     return rows
+
+
+def compare_labels(judged: List[dict], expected: List[dict]) -> dict:
+    """Judge rows vs. reference labels on the same items, in the same order.
+
+    Used for the judge control set (hand-written replies with known labels) and reusable for the
+    50-item hand-label sheet. `expected` rows hold a subset of DIMENSIONS; dimensions a row omits are
+    not scored for that item. Returns per-dimension agreement and kappa plus every disagreement.
+    """
+    from .metrics import cohen_kappa
+
+    if len(judged) != len(expected):
+        raise ValueError(f"{len(judged)} judged rows vs {len(expected)} expected rows")
+    out: dict = {"n_items": len(judged), "dimensions": {}, "disagreements": []}
+    for dim in DIMENSIONS:
+        pairs = []
+        for i, (j, e) in enumerate(zip(judged, expected)):
+            want = (e.get("expected") or e).get(dim)  # nested (control file) or flat labels
+            if want in (None, ""):
+                continue
+            got = j.get(dim)
+            pairs.append((want, got))
+            if want != got:
+                out["disagreements"].append({
+                    "item": e.get("control_id", e.get("qid", i)), "dimension": dim,
+                    "expected": want, "judged": got, "rationale": j.get("rationale", ""),
+                })
+        if not pairs:
+            continue
+        a, b = zip(*pairs)
+        agree = sum(x == y for x, y in pairs) / len(pairs)
+        kappa = cohen_kappa(a, [y or "none" for y in b]) if len(set(a)) > 1 else None
+        out["dimensions"][dim] = {"n": len(pairs), "agreement": agree, "kappa": kappa}
+    scored = [d["agreement"] for d in out["dimensions"].values()]
+    out["mean_agreement"] = sum(scored) / len(scored) if scored else None
+    return out
