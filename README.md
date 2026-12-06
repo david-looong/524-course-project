@@ -64,9 +64,10 @@ on existing runs instead of regenerating them, point `TUTOR_RESULTS_DIR` at the 
 | Retrieval recall@k and MRR (BM25, dense; topic, topic + adjunct and window chunks; with and without answer options) | `results/retrieval/*_summary.json` | `run_retrieval_eval.py`; dense runs in `COSC_524_Course_Project.ipynb` |
 | BM25 vs. dense agreement and shared misses (retrieval) | `results/retrieval/miss_labels.csv` | BM25-vs-dense cells in `COSC_524_Course_Project.ipynb` |
 | Question-answering accuracy (none / BM25 / dense / oracle, k = 3, Qwen3-4B, 500 questions) | `results/qa/*_summary.json` | `run_qa_eval.py`, cell 2 of `COSC_524_Qwen.ipynb` |
-| Paired tests and the shared-miss accuracy check | `results/qa/qa_comparison_summary.json` once generated | `summarize_qa.py` (originally cell 5 of `COSC_524_Qwen.ipynb`) |
+| Paired tests and the shared-miss accuracy check | `results/qa/qa_comparison_summary.json` | `summarize_qa.py`, cell 10 of `COSC_524_Qwen.ipynb` (first computed in cell 5) |
 | Oracle error types (62 hand-labeled errors) | `results/qa/oracle_errors.csv` | `oracle_errors.py export`, then labeled by hand (one labeler, with a justification per row); `oracle_errors.py tally` prints the table |
 | Tutor pilot (50 questions, three conditions) | `results/tutor/*_summary.json` | `run_tutor_eval.py --limit 50`, cell 4 of `COSC_524_Qwen.ipynb` |
+| Tutor full run (200 questions from 122 lessons, three conditions; the input to the LLM judge) | `results/tutor_full200/*_summary.json` | `run_tutor_eval.py --limit 200` with `TUTOR_RESULTS_DIR` set to a separate folder, cells 11–12 of `COSC_524_Qwen.ipynb` |
 | Judge validation on 16 known-label replies | `results/judge/controls_summary.json` | `run_judge_controls.py` with the Claude API judge |
 | Simulated students (profile recovery, help turns) | `results/simulated/summary.json` | `run_simulated_students.py` |
 

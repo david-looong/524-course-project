@@ -1,0 +1,18 @@
+{
+ "condition": "rag_profile",
+ "retriever": "bm25",
+ "k": 3,
+ "n": 200,
+ "diagnosis_parsed": 1.0,
+ "concept_grounding@3": {
+  "mean": 0.78,
+  "lo": 0.72,
+  "hi": 0.835
+ },
+ "moves": {
+  "socratic_question": 122,
+  "hint_1": 51,
+  "hint_2": 21,
+  "explanation": 6
+ }
+}

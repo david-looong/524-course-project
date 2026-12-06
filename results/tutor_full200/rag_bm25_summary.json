@@ -1,0 +1,15 @@
+{
+ "condition": "rag",
+ "retriever": "bm25",
+ "k": 3,
+ "n": 200,
+ "diagnosis_parsed": 1.0,
+ "concept_grounding@3": {
+  "mean": 0.77,
+  "lo": 0.71,
+  "hi": 0.825
+ },
+ "moves": {
+  "socratic_question": 200
+ }
+}

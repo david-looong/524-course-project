@@ -1,0 +1,65 @@
+{
+ "model": "Qwen3-4B",
+ "n": 500,
+ "baselines": {
+  "mc": {
+   "always": "d",
+   "accuracy": 0.3391003460207612
+  },
+  "tf": {
+   "always": "a",
+   "accuracy": 0.5497630331753555
+  }
+ },
+ "conditions": {
+  "none": {
+   "accuracy": {
+    "mean": 0.792,
+    "lo": 0.756,
+    "hi": 0.828
+   },
+   "unparsed": 0,
+   "accuracy_mc": 0.7716262975778547,
+   "accuracy_tf": 0.8199052132701422
+  },
+  "bm25": {
+   "accuracy": {
+    "mean": 0.876,
+    "lo": 0.848,
+    "hi": 0.904
+   },
+   "unparsed": 2,
+   "accuracy_mc": 0.8512110726643599,
+   "accuracy_tf": 0.909952606635071,
+   "p_vs_none": 0.0001999600079984003
+  },
+  "dense": {
+   "accuracy": {
+    "mean": 0.866,
+    "lo": 0.836,
+    "hi": 0.896
+   },
+   "unparsed": 0,
+   "accuracy_mc": 0.8442906574394463,
+   "accuracy_tf": 0.8957345971563981,
+   "p_vs_none": 0.0001999600079984003
+  },
+  "oracle": {
+   "accuracy": {
+    "mean": 0.876,
+    "lo": 0.848,
+    "hi": 0.904
+   },
+   "unparsed": 0,
+   "accuracy_mc": 0.8615916955017301,
+   "accuracy_tf": 0.8957345971563981,
+   "p_vs_none": 0.0001999600079984003
+  }
+ },
+ "shared_misses": {
+  "n": 62,
+  "none": 0.8870967741935484,
+  "bm25": 0.8709677419354839,
+  "dense": 0.8870967741935484
+ }
+}
