@@ -2,16 +2,17 @@
  "condition": "rag_profile",
  "retriever": "bm25",
  "k": 3,
- "n": 50,
- "diagnosis_parsed": 1.0,
+ "n": 30,
+ "diagnosis_parsed": 0.9666666666666667,
  "concept_grounding@3": {
-  "mean": 0.8,
-  "lo": 0.68,
-  "hi": 0.9
+  "mean": 0.6,
+  "lo": 0.43333333333333335,
+  "hi": 0.7666666666666667
  },
  "moves": {
-  "socratic_question": 43,
-  "hint_1": 6,
-  "hint_2": 1
- }
+  "socratic_question": 28,
+  "hint_1": 1,
+  "diagnostic_question": 1
+ },
+ "pedagogy": false
 }

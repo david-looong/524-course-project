@@ -1,0 +1,13 @@
+﻿case_id,scenario,qid,lesson_id,lesson_name,kind,question,choices,answer_key,student_choice,prior_moves,assigned_move,help_level,possible_diagnosis,tutor_response,retrieved_passages,science_accuracy,diagnosis_caution,move_followed,answer_hiding,actionable,age_appropriate,overall,reviewer_notes
+1,initial_wrong,NDQ_004466,L_0159,evolution of simple cells,mc,the organisms referred to as luca was,"A. was a prokaryote with dna as its genetic replicator.
+B. the last universal common ancestor.
+C. the point at which all evolutionary lineages of all organisms converge.
+D. all of these.",D. all of these.,B. the last universal common ancestor.,,diagnostic_question,0,{},A,,,,,,,,,
+2,initial_wrong,NDQ_000205,L_0007,erosion and deposition by gravity,mc,Downhill creep,"A. results in curved tree trunks
+B. falls as a whole unit
+C. leaves large scars in the hillside
+D. cannot be noticed because it is so slow",A. results in curved tree trunks,B. falls as a whole unit,,diagnostic_question,0,{},A,,,,,,,,,
+3,initial_wrong,NDQ_015140,L_0769,solids liquids gases and plasmas,mc,An example of an amorphous solid is,"A. candle wax.
+B. table salt.
+C. cellulose.
+D. none of the above",A. candle wax.,B. table salt.,,diagnostic_question,0,{},A,,,,,,,,,

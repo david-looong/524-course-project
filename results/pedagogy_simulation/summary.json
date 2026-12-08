@@ -1,0 +1,191 @@
+{
+ "config": {
+  "seed": 524,
+  "replicates": 10
+ },
+ "questions_per_student": 40,
+ "groups": {
+  "all": {
+   "fixed": {
+    "students": 70,
+    "initial_errors": 813,
+    "help_turns_per_error": 2.4009840098400983,
+    "retry_resolution": 0.948339483394834,
+    "explanation_rate": 0.2878228782287823,
+    "weak_precision": 0.7428571428571429
+   },
+   "legacy_adaptive": {
+    "students": 70,
+    "initial_errors": 813,
+    "help_turns_per_error": 1.5781057810578105,
+    "retry_resolution": 0.9102091020910209,
+    "explanation_rate": 0.36531365313653136,
+    "weak_precision": 0.7428571428571429
+   },
+   "refined_adaptive": {
+    "students": 70,
+    "initial_errors": 813,
+    "help_turns_per_error": 2.227552275522755,
+    "retry_resolution": 0.959409594095941,
+    "explanation_rate": 0.25953259532595324,
+    "weak_precision": 0.7428571428571429
+   }
+  },
+  "fast_learner": {
+   "fixed": {
+    "students": 10,
+    "initial_errors": 105,
+    "help_turns_per_error": 1.0476190476190477,
+    "retry_resolution": 1.0,
+    "explanation_rate": 0.0,
+    "weak_precision": 0.7
+   },
+   "legacy_adaptive": {
+    "students": 10,
+    "initial_errors": 105,
+    "help_turns_per_error": 1.0476190476190477,
+    "retry_resolution": 1.0,
+    "explanation_rate": 0.0,
+    "weak_precision": 0.7
+   },
+   "refined_adaptive": {
+    "students": 10,
+    "initial_errors": 105,
+    "help_turns_per_error": 1.0476190476190477,
+    "retry_resolution": 1.0,
+    "explanation_rate": 0.0,
+    "weak_precision": 0.7
+   }
+  },
+  "frequent_guesser": {
+   "fixed": {
+    "students": 10,
+    "initial_errors": 203,
+    "help_turns_per_error": 1.9852216748768472,
+    "retry_resolution": 0.9655172413793104,
+    "explanation_rate": 0.09359605911330049,
+    "weak_precision": 0.3
+   },
+   "legacy_adaptive": {
+    "students": 10,
+    "initial_errors": 203,
+    "help_turns_per_error": 1.625615763546798,
+    "retry_resolution": 0.8817733990147784,
+    "explanation_rate": 0.2413793103448276,
+    "weak_precision": 0.3
+   },
+   "refined_adaptive": {
+    "students": 10,
+    "initial_errors": 203,
+    "help_turns_per_error": 1.7684729064039408,
+    "retry_resolution": 0.9802955665024631,
+    "explanation_rate": 0.06896551724137931,
+    "weak_precision": 0.3
+   }
+  },
+  "independent_learner": {
+   "fixed": {
+    "students": 10,
+    "initial_errors": 29,
+    "help_turns_per_error": 1.0,
+    "retry_resolution": 1.0,
+    "explanation_rate": 0.0,
+    "weak_precision": 0.7
+   },
+   "legacy_adaptive": {
+    "students": 10,
+    "initial_errors": 29,
+    "help_turns_per_error": 1.0,
+    "retry_resolution": 1.0,
+    "explanation_rate": 0.0,
+    "weak_precision": 0.7
+   },
+   "refined_adaptive": {
+    "students": 10,
+    "initial_errors": 29,
+    "help_turns_per_error": 1.0,
+    "retry_resolution": 1.0,
+    "explanation_rate": 0.0,
+    "weak_precision": 0.7
+   }
+  },
+  "original": {
+   "fixed": {
+    "students": 20,
+    "initial_errors": 209,
+    "help_turns_per_error": 2.1961722488038276,
+    "retry_resolution": 0.9521531100478469,
+    "explanation_rate": 0.1722488038277512,
+    "weak_precision": 0.85
+   },
+   "legacy_adaptive": {
+    "students": 20,
+    "initial_errors": 209,
+    "help_turns_per_error": 1.6220095693779903,
+    "retry_resolution": 0.9665071770334929,
+    "explanation_rate": 0.21052631578947367,
+    "weak_precision": 0.85
+   },
+   "refined_adaptive": {
+    "students": 20,
+    "initial_errors": 209,
+    "help_turns_per_error": 1.9521531100478469,
+    "retry_resolution": 0.9617224880382775,
+    "explanation_rate": 0.13875598086124402,
+    "weak_precision": 0.85
+   }
+  },
+  "persistent_misconception": {
+   "fixed": {
+    "students": 10,
+    "initial_errors": 112,
+    "help_turns_per_error": 3.2232142857142856,
+    "retry_resolution": 0.9107142857142857,
+    "explanation_rate": 0.33035714285714285,
+    "weak_precision": 0.95
+   },
+   "legacy_adaptive": {
+    "students": 10,
+    "initial_errors": 112,
+    "help_turns_per_error": 2.0,
+    "retry_resolution": 0.7678571428571429,
+    "explanation_rate": 0.4732142857142857,
+    "weak_precision": 0.95
+   },
+   "refined_adaptive": {
+    "students": 10,
+    "initial_errors": 112,
+    "help_turns_per_error": 2.8125,
+    "retry_resolution": 0.9464285714285714,
+    "explanation_rate": 0.23214285714285715,
+    "weak_precision": 0.95
+   }
+  },
+  "prerequisite_gap": {
+   "fixed": {
+    "students": 10,
+    "initial_errors": 155,
+    "help_turns_per_error": 3.806451612903226,
+    "retry_resolution": 0.9032258064516129,
+    "explanation_rate": 0.9161290322580645,
+    "weak_precision": 0.85
+   },
+   "legacy_adaptive": {
+    "students": 10,
+    "initial_errors": 155,
+    "help_turns_per_error": 1.6193548387096774,
+    "retry_resolution": 0.896774193548387,
+    "explanation_rate": 0.9741935483870968,
+    "weak_precision": 0.85
+   },
+   "refined_adaptive": {
+    "students": 10,
+    "initial_errors": 155,
+    "help_turns_per_error": 3.806451612903226,
+    "retry_resolution": 0.9032258064516129,
+    "explanation_rate": 0.9161290322580645,
+    "weak_precision": 0.85
+   }
+  }
+ }
+}

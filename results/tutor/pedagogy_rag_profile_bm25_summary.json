@@ -1,0 +1,16 @@
+{
+ "condition": "rag_profile",
+ "retriever": "bm25",
+ "k": 3,
+ "n": 30,
+ "diagnosis_parsed": 1.0,
+ "concept_grounding@3": {
+  "mean": 0.7333333333333333,
+  "lo": 0.5666666666666667,
+  "hi": 0.8666666666666667
+ },
+ "moves": {
+  "socratic_question": 30
+ },
+ "pedagogy": true
+}

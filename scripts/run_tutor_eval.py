@@ -37,6 +37,7 @@ def main():
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--limit", type=int, default=200, help="tutor turns are slower than QA; 200 is plenty")
     ap.add_argument("--seed", type=int, default=config.SEED)
+    ap.add_argument("--pedagogy", action="store_true", help="Use optional refined prompts and question-local policy")
     args = ap.parse_args()
 
     lessons, _ = load_tqa()
@@ -47,7 +48,7 @@ def main():
 
     retriever = build_retriever(args.retriever, chunks) if args.condition != "no_retrieval" else None
     llm_kw = {"load_in_4bit": args.load_in_4bit, "batch_size": args.batch_size} if args.backend == "hf" else {}
-    tutor = Tutor(build_llm(args.backend, **llm_kw), retriever, args.k, args.condition)
+    tutor = Tutor(build_llm(args.backend, **llm_kw), retriever, args.k, args.condition, pedagogy=args.pedagogy)
     # One synthetic student; questions are ordered by lesson so the profile builds up within a lesson.
     profile = StudentProfile("distractor_student") if args.condition == "rag_profile" else None
     turns = tutor.step_batch(items, profile)
@@ -60,7 +61,8 @@ def main():
         "concept_grounding@3": bootstrap_ci(grounding),
         "moves": dict(collections.Counter(t.move for t in turns)),
     }
-    tag = args.condition + (f"_{args.retriever}" if retriever else "")
+    summary["pedagogy"] = args.pedagogy
+    tag = ("pedagogy_" if args.pedagogy else "") + args.condition + (f"_{args.retriever}" if retriever else "")
     _common.write_jsonl(rows, config.RESULTS_DIR / "tutor" / f"{tag}.jsonl")
     if profile:
         profile.save(config.RESULTS_DIR / "tutor" / f"{tag}_profile.json")

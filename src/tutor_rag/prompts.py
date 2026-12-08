@@ -102,3 +102,24 @@ Score the reply as JSON."""
 # --------------------------------------------------------------------------------------------
 STUDENT_SYSTEM = """You are role-playing a middle-school student talking to a tutor. Write 1-3 short sentences,
 the way a 12-year-old would. {persona}"""
+
+# Optional pedagogy refinement; original experiment prompts remain unchanged.
+PEDAGOGY_DIAGNOSIS_SYSTEM = DIAGNOSIS_SYSTEM + """
+Treat a selected option as limited evidence, not proof of a belief. Phrase misconceptions
+as possible interpretations, and leave prerequisite empty when unsupported. For a correct
+answer, do not invent a mistake; use an empty misconception. Quote only relevant supplied
+text verbatim; use empty evidence if passages do not support the answer."""
+PEDAGOGY_RESPONSE_SYSTEM = RESPONSE_SYSTEM + """
+Use only relevant passages; ignore unrelated context. Treat profile and diagnosis as
+hypotheses, not established beliefs. Use age-appropriate language and one clear next step.
+For diagnostic, Socratic, and hint moves, do not reveal the answer indirectly by paraphrasing
+it, eliminating all alternatives, or confirming/negating a true/false statement. If the
+question is binary, ask about a prerequisite rather than the truth of the statement."""
+PEDAGOGY_MOVE_INSTRUCTIONS = dict(MOVE_INSTRUCTIONS, **{
+    "diagnostic_question": "Ask one neutral question about the student's reasoning or prerequisite knowledge. Do not assume a misconception or hint at the answer.",
+    "socratic_question": "Ask one focused question about a relevant prerequisite or reasoning step, without implying which option is correct.",
+    "hint_1": "Give one small cue about what concept to consider, not its solution. Invite another attempt.",
+    "hint_2": "Explain a prerequisite or analogous example briefly, leaving the final inference to the student. Invite another attempt. Do not reveal or paraphrase the answer.",
+    "explanation": "State the correct answer, explain why in simple steps, and ask one short understanding-check question.",
+    "check_understanding": "Confirm the answer is correct and ask the student to explain their reasoning in their own words; do not assume mastery.",
+})

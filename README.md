@@ -100,3 +100,7 @@ tests/                  CPU tests
 ## Team
 
 Casey Collins, Claudia Levi, David Long, Laura Smith. Per-member contributions are listed in the final report.
+
+### Optional pedagogy supplement (Laura)
+
+See [PEDAGOGY_README.md](PEDAGOGY_README.md) for the additive policy, prompt and persona refinement, CPU simulation, and optional Colab validation. Original experiment commands continue to use the legacy behavior.
