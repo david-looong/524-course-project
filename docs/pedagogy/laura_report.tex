@@ -1,0 +1,128 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,top=.8in,bottom=.85in,left=.8in,right=.8in,columnsep=.27in]{geometry}
+\usepackage{times,amsmath,booktabs,tabularx,url,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\title{\vspace{-1.4em}\bf Retrieval-Augmented Tutoring for Middle-School Science:\\ Pedagogical Design and Adaptive Scaffolding}
+\author{Laura Smith \\ COSC 524, University of Tennessee, Knoxville \\ \small Team report working draft for review}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Retrieval-augmented language models can answer textbook questions, but effective tutoring also requires responding appropriately to student errors. We examine a middle-school science tutor based on Qwen3-4B and the Textbook Question Answering dataset. The existing system combines retrieval, misconception diagnosis, and a lesson-level student profile with a rule-based assistance ladder. Original project results show an improvement in question-answering accuracy with retrieval, but little difference in an automatic proxy for concept diagnosis. We extend the tutoring component with optional question-local scaffolding and five additional simulated student profiles. Across 70 synthetic students, the refined policy resolves 95.9\% of initial errors versus 91.0\% with the original adaptive policy, while using more help turns. These simulations characterize policy behavior rather than actual learning gains. Revised language-model prompts are provided but require further validation.
+\end{abstract}
+\section{Introduction}
+A conventional question-answering model is designed to produce a correct response. For educational applications, however, providing the correct answer immediately may remove an opportunity for a student to reason through a problem. A tutoring system should additionally identify possible gaps in understanding, provide useful feedback, and adapt the level of assistance to the student. Retrieval can supply textbook-specific information, but factual grounding alone does not determine the pedagogical quality of a response.
+
+This project investigates whether course-material retrieval and a simple student profile improve a language model's ability to diagnose and address student errors. We distinguish three objectives: retrieving relevant course content, answering questions correctly, and producing assistance appropriate to the student's needs. Laura's contribution focuses on the third objective, including the theoretical basis for tutoring prompts, the assistance-selection policy, and controlled student simulations.
+\section{Pedagogical foundations}
+\paragraph{Instructional scaffolding.} Wood et al. (1976) describe tutoring as assistance that enables learners to complete tasks beyond their independent ability. The tutor therefore begins with limited guidance and increases support as needed instead of automatically giving the solution. Van de Pol et al. (2010) identify contingency, fading, and transfer of responsibility as central characteristics of scaffolding. In our implementation, contingency corresponds to responding to student performance; fading is approximated by resetting the assistance ladder after successful attempts and selecting the lowest historically effective assistance level. These are operational approximations, not direct measurements of the underlying pedagogical constructs.
+
+\paragraph{Formative assessment.} Black and Wiliam (1998) emphasize using assessment information to inform instruction. Our diagnostic step uses an incorrect response as evidence about what the student might misunderstand. A selected distractor can also result from guessing or careless reading, so an inferred misconception is treated as a hypothesis rather than an established belief in the refined prompts.
+
+\paragraph{Self-explanation and questioning.} Chi et al. (1989) analyze self-explanations during problem solving and their relationship to understanding. The tutor asks students who answer correctly to explain their reasoning in their own words. For incorrect answers, Socratic-style questions and progressively more informative hints encourage students to construct the answer themselves. The model is instructed to use accessible language appropriate for middle-school learners and to provide one actionable next step. The design is inspired by this literature; our experiments do not directly test self-explanation effectiveness or long-term knowledge transfer.
+\clearpage
+\section{System and original evaluation}
+\subsection{Dataset and retrieval}
+The project uses the Textbook Question Answering (TQA) dataset (Kembhavi et al., 2017), retaining text-only multiple-choice and true/false questions. Questions have a gold lesson identifier, rather than a gold topic or misconception label. The committed validation and test samples contain 300 and 500 questions, respectively. The existing retrieval experiments compare topic-based and fixed-window chunks, BM25 and dense retrieval, and queries with or without answer options. The tutor uses Qwen3-4B through prompting, not fine-tuning or reinforcement learning.
+
+For question answering, the model produces an option letter, which can be compared with the answer key. For tutor responses, retrieval additionally includes the selected distractor and correct answer in the query. This is appropriate to an answer-key-aware tutor, but differs from ordinary retrieval without access to the solution. The retrieved passages are used in diagnosis and response prompts.
+\subsection{Tutor architecture}
+The original tutor separates diagnosis and response generation into two language-model calls. The first receives the question, student answer, correct answer and available passages. It returns a structured JSON diagnosis with a concept, potential misconception, prerequisite and supporting evidence. The profile is updated before a teaching move is selected. The second call generates a student-facing response constrained by the selected move.
+
+For each lesson $l$, the profile stores the number of attempts $n_l$, correct answers $c_l$, consecutive mistakes and recent misconception descriptions. Its smoothed mastery estimate is
+\[
+\widehat{m}_l=\frac{c_l+1}{n_l+2}.
+\]
+The preferred help level is the lowest level with at least three observed uses and an observed success rate of at least 0.5, defaulting to zero when none qualifies. The original adaptive policy begins at the preferred level and escalates according to consecutive lesson-level misses. The available moves are diagnostic questioning, Socratic questioning, two hint levels, full explanation, and checking understanding after a correct answer.
+\subsection{Original results}
+Table 1 summarizes the project's existing question-answering and retrieval measurements. The sparse topic retriever with answer options attains 82.2\% lesson recall at three retrieved passages. Both BM25 and dense retrieval improve the recorded QA accuracy relative to the ungrounded baseline. Oracle context matches BM25 accuracy in the provided summaries. These findings concern answer accuracy, not pedagogical quality.
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Condition & Recall@3 & QA acc.\\
+\midrule
+No retrieval & -- & 79.2\\
+BM25 topic & 82.2 & 87.6\\
+Dense topic & 76.2 & 86.6\\
+Oracle & -- & 87.6\\
+\bottomrule
+\end{tabular}
+\par\smallskip\textbf{Table 1:} Original test results (\%, $n=500$).
+\end{center}
+The original tutor experiment uses 200 questions in each of three conditions, with a seeded incorrect option as the simulated student response. Without a profile, the policy always selects a Socratic question for these incorrect responses. With a profile, the move distribution includes 122 Socratic questions, 51 small hints, 21 stronger hints, and six full explanations.
+
+Diagnosis parsing succeeds for all 600 turns. Concept grounding@3, defined as whether BM25 retrieval using the generated diagnosis returns a chunk from the gold lesson, is 77\%, 77\%, and 78\% for no retrieval, RAG, and RAG with profile, respectively. The reported bootstrap intervals overlap substantially. This proxy cannot establish that a misconception was correctly diagnosed. The profile condition also changes the teaching policy, so differences between its responses and the RAG-only condition cannot be attributed solely to the profile text.
+
+The original simulated-student experiment includes 20 personas. The adaptive policy averages 1.54 help turns per mistake compared with 2.11 for the fixed ladder, while both recover planted weak lessons with mean precision of 92.5\%. This motivates an extension that examines whether efficiency trades off against successful retries or premature explanations.
+\clearpage
+\section{Optional pedagogy refinement}
+We retain the original implementation as the default and expose the changes as a separate opt-in mode. The revised diagnosis prompt requests tentative interpretations, avoids inventing a misconception when the student is correct, and requires that evidence quotes be supported by relevant passages. The response prompt explicitly prohibits revealing answers by paraphrase, eliminating every incorrect option, or directly resolving true/false statements when a hint is intended. A stronger hint instead explains a prerequisite or analogous example, leaving the final inference to the student. These are prompt-level constraints rather than guaranteed output properties.
+
+The refined policy distinguishes question-local errors from lesson-level errors. It starts with a Socratic question or small hint, with a diagnostic question when the initial diagnosis is incomplete. Let $e$ be the number of incorrect attempts on the current question, and $h$ the preferred help level. For $1\leq e\leq3$, the selected help level is
+\[
+\min(\min(h,1)+e-1,\min(e,2)).
+\]
+At the fourth incorrect attempt, or upon an explicit request, a full explanation is permitted. This prevents a history of mistakes in a lesson from immediately exposing the answer to a new question. Correct answers receive an understanding check; retries do not contribute to first-attempt mastery. The interactive demo supports an explicit explanation request without recording a fabricated attempt. The model does not automatically evaluate the student's free-text understanding check.
+\subsection{Expanded simulation}
+The simulation extends the original persona generator rather than replacing it. Five additional types vary the probabilities of first-attempt success and retry success above or below a planted effective help level: fast learners, frequent guessers, persistent misconceptions, prerequisite gaps, and independent learners. These labels describe synthetic probability profiles, not cognitive models. For example, persistent misconceptions are modeled through lower success probabilities rather than explicit belief representations.
+
+We use 70 synthetic students (20 original-style plus 10 of each new type), each answering 40 questions drawn from ten lessons in the committed validation sample. Each student has two planted weak lessons. We compare the fixed ladder, the legacy adaptive policy and the refined adaptive policy using the same question sequence and question-specific random seed. There are 2,800 initial attempts and 813 initial errors per policy; all retries stop on success or after a full explanation. We report pooled help turns per initial error, the fraction of errors resolved, and the fraction receiving a full explanation. Weak-topic precision is calculated per student and averaged.
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Policy & Turns & Resolved & Explained\\
+\midrule
+Fixed & 2.40 & 94.8 & 28.8\\
+Legacy adaptive & 1.58 & 91.0 & 36.5\\
+Refined adaptive & 2.23 & 95.9 & 26.0\\
+\bottomrule
+\end{tabular}
+\par\smallskip\textbf{Table 2:} Expanded validation simulation. Resolution and explanation rates in percent.
+\end{center}
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Persona & Fixed & Legacy & Refined\\
+\midrule
+Original-style & 95.2 & 96.7 & 96.2\\
+Fast learner & 100.0 & 100.0 & 100.0\\
+Frequent guesser & 96.6 & 88.2 & 98.0\\
+Persistent error & 91.1 & 76.8 & 94.6\\
+Prerequisite gap & 90.3 & 89.7 & 90.3\\
+Independent & 100.0 & 100.0 & 100.0\\
+\bottomrule
+\end{tabular}
+\par\smallskip\textbf{Table 3:} Error resolution by persona (\%).
+\end{center}
+Compared with the original adaptive policy, the refined policy raises simulated resolution by 4.9 percentage points and lowers explanation frequency by 10.6 points, at a cost of 0.65 additional help turns per error. The largest resolution difference occurs in the persistent-error group, while fast and independent learners show no difference. The prerequisite-gap group requires substantial assistance regardless of policy. All policies achieve the same mean weak-lesson precision (74.3\%) because their first-attempt responses are matched. The lower precision relative to the original experiment should not be treated as deterioration: the samples, persona mix and protocol differ. These descriptive results demonstrate a trade-off under the assumed simulator rather than statistical evidence of real learning improvement.
+\clearpage
+\section{Evaluation limitations and next steps}
+\paragraph{Language-model behavior.} The project's tutor rubric is inspired by the pedagogical dimensions studied in the BEA 2025 shared task. It assesses mistake identification, scientific accuracy and grounding, avoidance of premature answer disclosure, and actionability. The existing judge controls contain 16 items. Agreement on answer non-disclosure is 80\% (Cohen's $\kappa=0.505$), compared with 100\% for mistake identification and grounding on their scored items. Actionability agreement is 93.3\%. These limited controls do not establish agreement on actual tutor responses.
+
+An example in the original RAG-plus-profile log (NDQ\_000037) is intended as a small hint but tells the student that a hypothesis does not need to be proven true. Because the question is binary, this effectively exposes the answer. This motivates stricter prompting and separate assessment of implicit leakage. A complete comparison of the new and original language-model responses has not been run. The supplementary Colab notebook supports paired 30-question validation runs and exports a review worksheet. Human review should check both answer leakage and the usefulness of the next step, including comparisons within matching teaching moves. The validation experiment mixes prompt and policy changes; it does not isolate the effect of individual prompt edits.
+
+\paragraph{Student simulation.} The probability-based students have planted response patterns rather than genuine knowledge, motivation, or misconceptions. Retry probabilities depend on help level, not the generated response's accuracy. A correct guess is indistinguishable from understanding, and repeated correct guesses are not evidence of learning. The evaluation does not test retention or transfer to unseen topics. Because the simulation ends after a full explanation, policies that provide explanations earlier have fewer opportunities for successful retries; resolution and turn counts are therefore affected by the stopping rule. The refined policy deliberately permits more opportunities before terminating, making the observed advantage partly a consequence of that design. Human studies, delayed tests, and alternative simulator assumptions are needed before claiming pedagogical benefits.
+
+\section{Conclusion and contributions}
+The existing results indicate that textbook retrieval improves question answering, while the diagnostic grounding proxy does not clearly distinguish tutor conditions. Adaptive assistance changes the mix of tutoring moves and can reduce help turns. Our optional refinement shows that efficiency can conflict with avoiding early answer disclosure and with successful retries in a controlled simulation. It preserves the original reported experiments and provides a reproducible extension for further evaluation.
+
+The project plan assigns retrieval and integration to David Long, chunking research to Claudia Levi, evaluation to Casey Collins, and tutoring methodology, prompts, teaching rules and student simulation to Laura Smith. This draft emphasizes Laura's contribution; the team should verify the final attribution, update any newer experiments, and merge the text into the official submission template.
+\section*{References}
+\small
+Black, P. and Wiliam, D. (1998). Assessment and classroom learning. \textit{Assessment in Education}, 5(1), 7--74. \href{https://doi.org/10.1080/0969595980050102}{doi:10.1080/0969595980050102}.
+
+Chi, M. T. H., Bassok, M., Lewis, M. W., Reimann, P., and Glaser, R. (1989). Self-explanations: How students study and use examples in learning to solve problems. \textit{Cognitive Science}, 13(2), 145--182. \href{https://doi.org/10.1207/s15516709cog1302_1}{doi:10.1207/s15516709cog1302\_1}.
+
+Kembhavi, A. et al. (2017). Are you smarter than a sixth grader? Textbook question answering for multimodal machine comprehension. \textit{CVPR}. \href{https://openaccess.thecvf.com/content_cvpr_2017/html/Kembhavi_Are_You_Smarter_CVPR_2017_paper.html}{CVF open access}.
+
+Van de Pol, J., Volman, M., and Beishuizen, J. (2010). Scaffolding in teacher--student interaction: A decade of research. \textit{Educational Psychology Review}, 22, 271--296. \href{https://doi.org/10.1007/s10648-010-9127-6}{doi:10.1007/s10648-010-9127-6}.
+
+Wood, D., Bruner, J. S., and Ross, G. (1976). The role of tutoring in problem solving. \textit{Journal of Child Psychology and Psychiatry}, 17(2), 89--100. \href{https://doi.org/10.1111/j.1469-7610.1976.tb00381.x}{doi:10.1111/j.1469-7610.1976.tb00381.x}.
+
+\textit{Findings of the BEA 2025 Shared Task on Pedagogical Ability Assessment of AI-powered Tutors}. (2025). \href{https://aclanthology.org/2025.bea-1.77/}{ACL Anthology, 2025.bea-1.77}.
+\end{document}

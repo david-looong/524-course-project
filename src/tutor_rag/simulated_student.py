@@ -74,3 +74,19 @@ def make_personas(lesson_ids: List[str], n: int = 5, n_weak: int = 2, seed: int 
 def recovery_scores(planted: Set[str], predicted: List[str]) -> Dict[str, float]:
     hit = len(planted & set(predicted))
     return {"precision": hit / max(len(predicted), 1), "recall": hit / max(len(planted), 1)}
+
+
+def make_behavioral_personas(lesson_ids: List[str], n_weak: int = 2,
+                             seed: int = 0, replicates: int = 5) -> List[Persona]:
+    """Additional controlled probability profiles; original personas are untouched."""
+    rng = random.Random(seed)
+    specs = [
+        ("fast_learner", 0, .85, .30, .95, .15),
+        ("frequent_guesser", 1, .45, .35, .55, .35),
+        ("persistent_misconception", 2, .85, .10, .60, .05),
+        ("prerequisite_gap", 3, .75, .15, .85, .05),
+        ("independent_learner", 0, .97, .70, .95, .20),
+    ]
+    return [Persona(f"{name}_{i}", set(rng.sample(sorted(lesson_ids), n_weak)),
+                    level, strong, weak, helped, unhelped, name.replace('_', ' '))
+            for name, level, strong, weak, helped, unhelped in specs for i in range(replicates)]

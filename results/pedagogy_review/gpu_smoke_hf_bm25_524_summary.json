@@ -1,0 +1,15 @@
+{
+ "sample": "/home/lsmit248/524-course-project/data/samples/val_300.json",
+ "backend": "hf",
+ "retriever": "bm25",
+ "seed": 524,
+ "k": 3,
+ "n": 3,
+ "scenario_counts": {
+  "initial_wrong": 3
+ },
+ "assigned_moves": {
+  "socratic_question": 3
+ },
+ "limitations": "Staged repeats use assumed prior moves; not real dialogues. Scripted backend is only an integration test, not tutoring quality evidence."
+}

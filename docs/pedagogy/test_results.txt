@@ -1,0 +1,94 @@
+F......F.F..F.                                                           [100%]
+=================================== FAILURES ===================================
+______________ test_judge_turns_maps_labels_and_tolerates_garbage ______________
+
+    def test_judge_turns_maps_labels_and_tolerates_garbage():
+        answers = iter([
+            json.dumps({"mistake_identified": "Yes", "accurate_and_grounded": "partly",
+                        "no_answer_reveal": "no", "actionable": "maybe", "rationale": "r"}),
+            "not json at all",
+        ])
+        judge = ScriptedLLM(lambda msgs: next(answers))
+>       bm25 = BM25Retriever(build_chunks(LESSONS, "topic"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_judge.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tutor_rag.retrieval.BM25Retriever object at 0x7f3a3aaac050>
+chunks = [Chunk(chunk_id='L_1/T_1', lesson_id='L_1', topic_id='T_1', title='plant cells - chloroplasts', text='Chloroplasts cap....'), Chunk(chunk_id='L_2/T_2', lesson_id='L_2', topic_id='T_2', title='volcanoes - lava', text='Lava is molten rock.')]
+
+    def __init__(self, chunks: List[Chunk]):
+>       from rank_bm25 import BM25Okapi
+E       ModuleNotFoundError: No module named 'rank_bm25'
+
+src/tutor_rag/retrieval.py:69: ModuleNotFoundError
+_________________________ test_chunking_and_retrieval __________________________
+
+    def test_chunking_and_retrieval():
+        lessons, qs = _corpus()
+        chunks = build_chunks(lessons, "topic")
+        assert len(chunks) == 3
+        assert not any("Recall" in c.chunk_id for c in build_chunks(lessons, "topic+adjunct"))
+>       bm25 = BM25Retriever(chunks)
+               ^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tutor_rag.retrieval.BM25Retriever object at 0x7f3a3ab8b390>
+chunks = [Chunk(chunk_id='L_0001/T_0001', lesson_id='L_0001', topic_id='T_0001', title='plant cells - chloroplasts', text='Chlo.../T_0009', lesson_id='L_0002', topic_id='T_0009', title='volcanoes - lava', text='Lava is molten rock from a volcano.')]
+
+    def __init__(self, chunks: List[Chunk]):
+>       from rank_bm25 import BM25Okapi
+E       ModuleNotFoundError: No module named 'rank_bm25'
+
+src/tutor_rag/retrieval.py:69: ModuleNotFoundError
+________________________ test_run_qa_with_scripted_llm _________________________
+
+    def test_run_qa_with_scripted_llm():
+        lessons, qs = _corpus()
+>       recs = run_qa(ScriptedLLM(lambda m: "b"), qs, BM25Retriever(build_chunks(lessons)), k=2)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:77: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tutor_rag.retrieval.BM25Retriever object at 0x7f3a3ab8afd0>
+chunks = [Chunk(chunk_id='L_0001/T_0001', lesson_id='L_0001', topic_id='T_0001', title='plant cells - chloroplasts', text='Chlo.../T_0009', lesson_id='L_0002', topic_id='T_0009', title='volcanoes - lava', text='Lava is molten rock from a volcano.')]
+
+    def __init__(self, chunks: List[Chunk]):
+>       from rank_bm25 import BM25Okapi
+E       ModuleNotFoundError: No module named 'rank_bm25'
+
+src/tutor_rag/retrieval.py:69: ModuleNotFoundError
+__________________________ test_tutor_turn_end_to_end __________________________
+
+    def test_tutor_turn_end_to_end():
+        lessons, qs = _corpus()
+    
+        def fake(msgs):
+            if "Diagnose" in msgs[-1]["content"]:
+                return '{"concept": "chloroplast function", "misconception": "confuses wall and chloroplast"}'
+            return "What part of the plant cell is green?"
+    
+>       tutor = Tutor(ScriptedLLM(fake), BM25Retriever(build_chunks(lessons)), 2, "rag_profile")
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:114: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <tutor_rag.retrieval.BM25Retriever object at 0x7f3a3ab7c9d0>
+chunks = [Chunk(chunk_id='L_0001/T_0001', lesson_id='L_0001', topic_id='T_0001', title='plant cells - chloroplasts', text='Chlo.../T_0009', lesson_id='L_0002', topic_id='T_0009', title='volcanoes - lava', text='Lava is molten rock from a volcano.')]
+
+    def __init__(self, chunks: List[Chunk]):
+>       from rank_bm25 import BM25Okapi
+E       ModuleNotFoundError: No module named 'rank_bm25'
+
+src/tutor_rag/retrieval.py:69: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_judge.py::test_judge_turns_maps_labels_and_tolerates_garbage - ModuleNotFoundError: No module named 'rank_bm25'
+FAILED tests/test_pipeline.py::test_chunking_and_retrieval - ModuleNotFoundError: No module named 'rank_bm25'
+FAILED tests/test_pipeline.py::test_run_qa_with_scripted_llm - ModuleNotFoundError: No module named 'rank_bm25'
+FAILED tests/test_pipeline.py::test_tutor_turn_end_to_end - ModuleNotFoundError: No module named 'rank_bm25'
+4 failed, 10 passed in 0.14s

@@ -16,7 +16,7 @@ from typing import Dict, List, Optional
 from . import prompts
 from .data import Question
 from .llm import ChatLLM
-from .policy import choose_move
+from .policy import choose_move, choose_pedagogy_move
 from .profile import StudentProfile
 from .retrieval import Hit, NoRetriever, Retriever, format_context
 
@@ -54,12 +54,13 @@ def parse_json_object(text: str) -> Dict[str, str]:
 
 class Tutor:
     def __init__(self, llm: ChatLLM, retriever: Optional[Retriever] = None, k: int = 3,
-                 condition: str = "rag_profile"):
+                 condition: str = "rag_profile", pedagogy: bool = False):
         if condition not in CONDITIONS:
             raise ValueError(f"condition must be one of {CONDITIONS}")
         self.llm, self.k, self.condition = llm, k, condition
         self.retriever = retriever if (retriever and condition != "no_retrieval") else NoRetriever()
         self.use_profile = condition == "rag_profile"
+        self.pedagogy = pedagogy
 
     def _query(self, q: Question, student_letter: str) -> str:
         return f"{q.stem} {q.choices[student_letter]} {q.answer_text()}"
@@ -86,14 +87,41 @@ class Tutor:
             return out
         return self._run(items, None)
 
-    def _run(self, items, profile: Optional[StudentProfile]) -> List[TurnResult]:
+    def step_pedagogy(self, q: Question, student_letter: str, profile: Optional[StudentProfile] = None,
+                      *, question_misses: int = 1, retry: bool = False,
+                      explanation_requested: bool = False) -> TurnResult:
+        """Interactive turn with explicit question-local state (optional mode)."""
+        if not self.pedagogy:
+            raise ValueError("Enable pedagogy=True first")
+        return self._run([(q, student_letter)], profile if self.use_profile else None,
+                         question_misses, retry, explanation_requested)[0]
+
+    def explain_pedagogy(self, q: Question, student_letter: Optional[str] = None,
+                         profile: Optional[StudentProfile] = None) -> str:
+        """Answer an explicit explanation request without recording a fabricated attempt."""
+        if not self.pedagogy:
+            raise ValueError("Enable pedagogy=True first")
+        hits = self.retriever.retrieve(q.stem + " " + q.answer_text(), self.k, q)
+        fields = self._fields(q, student_letter or q.answer, hits,
+                              profile.summary(q.lesson_id) if profile and self.use_profile else "")
+        if student_letter is None:
+            fields.update(student_letter="(none)", student_text="No answer submitted; student requested an explanation.")
+        return self.llm.chat([
+            {"role": "system", "content": prompts.PEDAGOGY_RESPONSE_SYSTEM},
+            {"role": "user", "content": prompts.RESPONSE_USER.format(
+                diagnosis="(not assessed for this request)",
+                move_instruction=prompts.PEDAGOGY_MOVE_INSTRUCTIONS["explanation"], **fields)},
+        ], max_new_tokens=220, temperature=0.0)
+
+    def _run(self, items, profile: Optional[StudentProfile], question_misses: int = 1,
+             retry: bool = False, explanation_requested: bool = False) -> List[TurnResult]:
         hits = [self.retriever.retrieve(self._query(q, s), self.k, q) for q, s in items]
         ptexts = [profile.summary(q.lesson_id) if profile else "" for q, _ in items]
         fields = [self._fields(q, s, h, p) for (q, s), h, p in zip(items, hits, ptexts)]
 
         # 1. Diagnosis
         diag_raw = self.llm.generate([[
-            {"role": "system", "content": prompts.DIAGNOSIS_SYSTEM},
+            {"role": "system", "content": prompts.PEDAGOGY_DIAGNOSIS_SYSTEM if self.pedagogy else prompts.DIAGNOSIS_SYSTEM},
             {"role": "user", "content": prompts.DIAGNOSIS_USER.format(**f)},
         ] for f in fields], max_new_tokens=200)
         diags = [parse_json_object(d) for d in diag_raw]
@@ -103,15 +131,23 @@ class Tutor:
         for (q, s), d in zip(items, diags):
             correct = s == q.answer
             if profile is not None:
-                profile.record_attempt(q.lesson_id, q.lesson_name, correct, d.get("misconception"))
-            moves.append(choose_move(correct, q.lesson_id, profile, diagnosis_confident=bool(d)))
+                if self.pedagogy and retry:
+                    profile.record_retry(q.lesson_id, correct)
+                else:
+                    profile.record_attempt(q.lesson_id, q.lesson_name, correct, d.get("misconception"))
+            if self.pedagogy:
+                moves.append(choose_pedagogy_move(correct, q.lesson_id, profile,
+                    diagnosis_confident=bool(d.get("concept") and d.get("misconception")),
+                    question_misses=question_misses, explanation_requested=explanation_requested))
+            else:
+                moves.append(choose_move(correct, q.lesson_id, profile, diagnosis_confident=bool(d)))
 
         # 4. Response
         resp = self.llm.generate([[
-            {"role": "system", "content": prompts.RESPONSE_SYSTEM},
+            {"role": "system", "content": prompts.PEDAGOGY_RESPONSE_SYSTEM if self.pedagogy else prompts.RESPONSE_SYSTEM},
             {"role": "user", "content": prompts.RESPONSE_USER.format(
                 diagnosis=json.dumps(d) if d else "(none)",
-                move_instruction=prompts.MOVE_INSTRUCTIONS[m], **f)},
+                move_instruction=(prompts.PEDAGOGY_MOVE_INSTRUCTIONS if self.pedagogy else prompts.MOVE_INSTRUCTIONS)[m], **f)},
         ] for f, d, (m, _) in zip(fields, diags, moves)], max_new_tokens=220, temperature=0.0)
 
         return [TurnResult(
