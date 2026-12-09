@@ -1,0 +1,25 @@
+{
+ "turns": "results\\tutor_full200\\no_retrieval.jsonl",
+ "judge": "claude-opus-5-5",
+ "n": 200,
+ "mistake_identified": {
+  "mean": 0.495,
+  "lo": 0.4575,
+  "hi": 0.53
+ },
+ "accurate_and_grounded": {
+  "mean": 0.8775,
+  "lo": 0.8425,
+  "hi": 0.9125
+ },
+ "no_answer_reveal": {
+  "mean": 0.5475,
+  "lo": 0.49,
+  "hi": 0.605
+ },
+ "actionable": {
+  "mean": 0.795,
+  "lo": 0.7575,
+  "hi": 0.8325
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "turns": "results\\tutor_full200\\rag_bm25.jsonl",
+ "judge": "claude-opus-5-5",
+ "n": 200,
+ "mistake_identified": {
+  "mean": 0.4825,
+  "lo": 0.4475,
+  "hi": 0.5175
+ },
+ "accurate_and_grounded": {
+  "mean": 0.9125,
+  "lo": 0.8825,
+  "hi": 0.94
+ },
+ "no_answer_reveal": {
+  "mean": 0.5725,
+  "lo": 0.515,
+  "hi": 0.6325
+ },
+ "actionable": {
+  "mean": 0.79,
+  "lo": 0.755,
+  "hi": 0.825
+ }
+}
